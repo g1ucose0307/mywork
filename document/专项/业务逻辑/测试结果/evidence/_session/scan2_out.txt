@@ -1,0 +1,9 @@
+YESNO idx=11227304
+NORMAL..............CONTROLLER_TABLEMONITOR_TABLE...........YESNO...................DYNAMICSTATICENDURANCEUNDEFINED..... ...........OFFSTAND
+ENABLED idx=11488851
+r in the position feedforward signal.          ..INTEGRATOR_ENABLED_WITH_PRESSURE        ....ON_OFF_TYPE                             OFF    
+NOT_AVAILABLE idx=11733749
+-.......*.......+......................PARAMETER_IO.CHANNEL_NOT_AVAILABLE..............................PARAMETER_IO.CURRENT_PARAMETER_NOT_FO
+SmarTESTRtfeConfig idx=-1
+Node Number idx=-1
+hw_config idx=-1

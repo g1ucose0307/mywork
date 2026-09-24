@@ -1,0 +1,71 @@
+﻿ControlType.Window | SmartBAR [Default] - SmarTEST | x=-11 y=-11 w=2582 h=1550
+  ControlType.Pane |  | x=0 y=34 w=2560 h=28
+    ControlType.Pane |  | x=2211 y=36 w=349 h=26
+    ControlType.Pane |  | x=11 y=36 w=2183 h=26
+  ControlType.Pane | For Help, press F1 | x=0 y=1503 w=2560 h=25
+  ControlType.Pane | SmartBAR Info | x=0 y=62 w=2560 h=69
+    ControlType.Pane | SmartBAR Info | x=0 y=62 w=2560 h=70
+      ControlType.Pane |  | x=29 y=67 w=2526 h=54
+      ControlType.Pane |  | x=39 y=77 w=48 h=48
+      ControlType.Pane | Operator View | x=129 y=72 w=810 h=24
+      ControlType.Pane | Manage your test | x=129 y=99 w=810 h=29
+      ControlType.Pane |  | x=1753 y=96 w=800 h=32
+        ControlType.Pane | rtfe | x=1781 y=96 w=772 h=32
+        ControlType.Pane |  | x=1753 y=96 w=24 h=32
+      ControlType.Pane |  | x=944 y=96 w=798 h=32
+        ControlType.Pane | dynamic_smoke | x=972 y=96 w=770 h=32
+        ControlType.Pane |  | x=944 y=96 w=24 h=32
+      ControlType.Pane | Selected Hardware: | x=1748 y=72 w=808 h=58
+      ControlType.Pane | Selected Test: | x=939 y=72 w=806 h=58
+  ControlType.Pane | Messages Window | x=0 y=1057 w=2560 h=446
+    ControlType.Pane | Messages Window | x=0 y=1055 w=2560 h=447
+      ControlType.Pane |  | x=29 y=1066 w=2526 h=431
+        ControlType.Pane |  | x=33 y=1099 w=2518 h=394
+          ControlType.Pane |  | x=33 y=1137 w=2518 h=356
+            ControlType.Pane |  | x=34 y=1138 w=2492 h=28
+          ControlType.Pane | Clear | x=2439 y=1099 w=112 h=38
+          ControlType.Pane | Copy | x=2327 y=1099 w=112 h=38
+  ControlType.Pane | SmartBAR | x=0 y=131 w=127 h=926
+    ControlType.Pane | SmartBAR Window | x=-2 y=133 w=130 h=924
+      ControlType.Pane | Overview | x=3 y=162 w=114 h=87
+      ControlType.Pane | Select TEST | x=3 y=255 w=114 h=87
+      ControlType.Pane | Select RTFE | x=3 y=342 w=114 h=87
+      ControlType.Pane | Select Controllers | x=3 y=429 w=114 h=87
+      ControlType.Pane | Select I/O Boards | x=3 y=516 w=114 h=87
+      ControlType.Pane | Calibrate Controllers | x=3 y=603 w=114 h=87
+      ControlType.Pane | Setup Safeguarding | x=3 y=690 w=114 h=87
+      ControlType.Pane | Tune Controllers | x=3 y=777 w=114 h=87
+      ControlType.Pane | Define Spectrum | x=3 y=864 w=114 h=87
+      ControlType.Pane | Operate Test | x=3 y=957 w=114 h=87
+  ControlType.Pane | SmartBAR View | x=127 y=131 w=2433 h=926
+    ControlType.Pane | Operator View | x=127 y=131 w=2433 h=926
+      ControlType.Pane |  | x=140 y=144 w=2407 h=900
+        ControlType.Pane |  | x=1348 y=142 w=1201 h=904
+          ControlType.Pane | SmartBARPageOperatorView2 | x=1348 y=601 w=1201 h=445
+            ControlType.Pane |  | x=1351 y=642 w=1195 h=401
+              ControlType.Pane |  | x=1351 y=642 w=1195 h=321
+              ControlType.Pane |  | x=1349 y=967 w=1199 h=78
+            ControlType.Pane | Menu | x=1367 y=604 w=112 h=38
+            ControlType.Pane | ResetScale | x=1479 y=604 w=138 h=38
+            ControlType.Pane | AutoScale | x=1617 y=604 w=132 h=38
+            ControlType.Pane | Freeze | x=1749 y=604 w=128 h=38
+            ControlType.Pane | EU        - engineering units | x=1877 y=604 w=60 h=26
+            ControlType.Pane |  | x=1351 y=604 w=16 h=38
+          ControlType.Pane | SmartBARPageOperatorView1 | x=1348 y=142 w=1201 h=447
+            ControlType.Pane |  | x=1351 y=183 w=1195 h=403
+              ControlType.Pane |  | x=1351 y=183 w=1195 h=323
+              ControlType.Pane |  | x=1349 y=510 w=1199 h=78
+            ControlType.Pane | Menu | x=1367 y=145 w=112 h=38
+            ControlType.Pane | ResetScale | x=1479 y=145 w=138 h=38
+            ControlType.Pane | AutoScale | x=1617 y=145 w=132 h=38
+            ControlType.Pane | Freeze | x=1749 y=145 w=128 h=38
+            ControlType.Pane | EU        - engineering units | x=1877 y=145 w=60 h=26
+            ControlType.Pane |  | x=1351 y=145 w=16 h=38
+        ControlType.Pane |  | x=138 y=142 w=1202 h=904
+          ControlType.Pane |  | x=136 y=599 w=1206 h=449
+            ControlType.Pane |  | x=743 y=599 w=599 h=449
+              ControlType.Pane |  | x=743 y=599 w=573 h=30
+            ControlType.Pane |  | x=134 y=597 w=604 h=453
+          ControlType.Pane |  | x=136 y=140 w=1206 h=451
+            ControlType.Pane |  | x=136 y=140 w=1206 h=451
+

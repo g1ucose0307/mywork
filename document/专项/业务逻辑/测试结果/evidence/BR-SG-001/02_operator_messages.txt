@@ -1,0 +1,2 @@
+ALERT: RTFE has terminated the session, Fatal RTFE harddisk problem: check harddisk or use -save configuration-
+Go-Online command is terminated. Fatal error found in test configuration. Please check the Operator Messages, correct test settings and try again.

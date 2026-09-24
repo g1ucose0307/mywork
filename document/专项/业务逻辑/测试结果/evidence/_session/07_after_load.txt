@@ -1,0 +1,57 @@
+﻿ControlType.Window | SmartBAR - SmarTEST | x=355 y=198 w=1705 h=1017
+  ControlType.Window | Start Test | x=859 y=566 w=697 h=280
+    ControlType.Pane | 确定 | x=1253 y=775 w=125 h=40
+    ControlType.Pane | 取消 | x=1390 y=775 w=125 h=40
+    ControlType.Pane |  | x=905 y=651 w=48 h=48
+    ControlType.Pane | Test is Locked
+Please verify whether the test is running, and otherwise continue.
+Remove Lock? | x=965 y=651 w=528 h=72
+  ControlType.Pane |  | x=366 y=243 w=1683 h=28
+    ControlType.Pane |  | x=1700 y=245 w=349 h=26
+    ControlType.Pane |  | x=377 y=245 w=1306 h=26
+  ControlType.Pane | For Help, press F1 | x=366 y=1179 w=1683 h=25
+  ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=69
+    ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=70
+      ControlType.Pane |  | x=395 y=276 w=1649 h=54
+      ControlType.Pane |  | x=405 y=286 w=48 h=48
+      ControlType.Pane | Select Test | x=495 y=281 w=517 h=24
+      ControlType.Pane | Select a test to Manage | x=495 y=308 w=517 h=29
+      ControlType.Pane |  | x=1534 y=305 w=508 h=32
+        ControlType.Pane |  | x=1576 y=305 w=466 h=32
+        ControlType.Pane |  | x=1534 y=305 w=38 h=32
+      ControlType.Pane |  | x=1017 y=305 w=506 h=32
+        ControlType.Pane |  | x=1059 y=305 w=464 h=32
+        ControlType.Pane |  | x=1017 y=305 w=38 h=32
+      ControlType.Pane | Selected Hardware: | x=1529 y=281 w=516 h=58
+      ControlType.Pane | Selected Test: | x=1012 y=281 w=514 h=58
+  ControlType.Pane | SmartBAR | x=366 y=340 w=127 h=839
+    ControlType.Pane | SmartBAR Window | x=364 y=342 w=130 h=837
+      ControlType.Pane | Overview | x=369 y=371 w=114 h=79
+      ControlType.Pane | Select TEST | x=369 y=456 w=114 h=79
+      ControlType.Pane | Select RTFE | x=369 y=535 w=114 h=79
+      ControlType.Pane | Select Controllers | x=369 y=614 w=114 h=79
+      ControlType.Pane | Select I/O Boards | x=369 y=693 w=114 h=79
+      ControlType.Pane | Calibrate Controllers | x=369 y=772 w=114 h=79
+      ControlType.Pane | Setup Safeguarding | x=369 y=851 w=114 h=79
+      ControlType.Pane | Tune Controllers | x=369 y=930 w=114 h=79
+      ControlType.Pane | Define Spectrum | x=369 y=1009 w=114 h=79
+      ControlType.Pane | Operate Test | x=369 y=1094 w=114 h=79
+  ControlType.Pane | SmartBAR View | x=493 y=340 w=1556 h=839
+    ControlType.Pane | Select Test | x=493 y=340 w=1556 h=839
+      ControlType.Pane | Rigs | x=506 y=353 w=40 h=24
+      ControlType.Pane | Rigs | x=506 y=383 w=379 h=732
+        ControlType.Pane |  | x=508 y=385 w=375 h=30
+      ControlType.Pane | Create | x=623 y=1121 w=128 h=38
+      ControlType.Pane | Delete | x=757 y=1121 w=128 h=38
+      ControlType.Pane | Configurations | x=891 y=353 w=135 h=24
+      ControlType.Pane | Configurations | x=891 y=383 w=379 h=732
+        ControlType.Pane |  | x=893 y=385 w=375 h=30
+      ControlType.Pane | Create | x=1008 y=1121 w=128 h=38
+      ControlType.Pane | Delete | x=1142 y=1121 w=128 h=38
+      ControlType.Pane | Tests | x=1276 y=353 w=49 h=24
+      ControlType.Pane | Tests | x=1276 y=383 w=759 h=732
+        ControlType.Pane |  | x=1278 y=385 w=755 h=30
+      ControlType.Pane | Create | x=1639 y=1121 w=128 h=38
+      ControlType.Pane | Delete | x=1773 y=1121 w=128 h=38
+      ControlType.Pane | Load | x=1907 y=1121 w=128 h=38
+

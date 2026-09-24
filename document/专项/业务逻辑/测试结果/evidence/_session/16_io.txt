@@ -1,0 +1,56 @@
+﻿ControlType.Window | SmartBAR - SmarTEST | x=355 y=198 w=1705 h=1017
+  ControlType.Pane |  | x=366 y=243 w=1683 h=28
+    ControlType.Pane |  | x=1700 y=245 w=349 h=26
+    ControlType.Pane |  | x=377 y=245 w=1306 h=26
+  ControlType.Pane | For Help, press F1 | x=366 y=1179 w=1683 h=25
+  ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=69
+    ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=70
+      ControlType.Pane |  | x=395 y=276 w=1649 h=54
+      ControlType.Pane |  | x=405 y=286 w=48 h=48
+      ControlType.Pane | Select Controllers | x=495 y=281 w=517 h=24
+      ControlType.Pane | Drag RTFE Controllers to the Control System | x=495 y=308 w=517 h=29
+      ControlType.Pane |  | x=1534 y=305 w=508 h=32
+        ControlType.Pane | rtfe | x=1576 y=305 w=466 h=32
+        ControlType.Pane |  | x=1534 y=305 w=38 h=32
+      ControlType.Pane |  | x=1017 y=305 w=506 h=32
+        ControlType.Pane | dynamic_test | x=1059 y=305 w=464 h=32
+        ControlType.Pane |  | x=1017 y=305 w=38 h=32
+      ControlType.Pane | Selected Hardware: | x=1529 y=281 w=516 h=58
+      ControlType.Pane | Selected Test: | x=1012 y=281 w=514 h=58
+  ControlType.Pane | SmartBAR | x=366 y=340 w=127 h=839
+    ControlType.Pane | SmartBAR Window | x=364 y=342 w=130 h=837
+      ControlType.Pane | Overview | x=369 y=371 w=114 h=79
+      ControlType.Pane | Select TEST | x=369 y=456 w=114 h=79
+      ControlType.Pane | Select RTFE | x=369 y=535 w=114 h=79
+      ControlType.Pane | Select Controllers | x=369 y=614 w=114 h=79
+      ControlType.Pane | Select I/O Boards | x=369 y=693 w=114 h=79
+      ControlType.Pane | Calibrate Controllers | x=369 y=772 w=114 h=79
+      ControlType.Pane | Setup Safeguarding | x=369 y=851 w=114 h=79
+      ControlType.Pane | Tune Controllers | x=369 y=930 w=114 h=79
+      ControlType.Pane | Define Spectrum | x=369 y=1009 w=114 h=79
+      ControlType.Pane | Operate Test | x=369 y=1094 w=114 h=79
+  ControlType.Pane | SmartBAR View | x=493 y=340 w=1556 h=839
+    ControlType.Pane | Select Controllers | x=493 y=340 w=1556 h=839
+      ControlType.Pane | Hardware | x=506 y=353 w=279 h=24
+      ControlType.Pane |  | x=506 y=383 w=279 h=739
+      ControlType.Pane | Save Configuration | x=581 y=1128 w=204 h=38
+      ControlType.Pane | Add Controllers
+> | x=791 y=554 w=196 h=55
+      ControlType.Pane | Synchronize Names
+< | x=791 y=829 w=196 h=55
+      ControlType.Pane | Synchronize Names
+> | x=791 y=939 w=196 h=55
+      ControlType.Pane | Control Groups | x=993 y=353 w=1043 h=24
+      ControlType.Pane |  | x=993 y=383 w=1043 h=131
+      ControlType.Pane | Add Control Group | x=1699 y=520 w=203 h=38
+      ControlType.Pane | Delete | x=1908 y=520 w=128 h=38
+      ControlType.Pane | Controllers for Control Group:  | x=993 y=564 w=275 h=24
+      ControlType.Pane |  | x=1268 y=564 w=768 h=24
+        ControlType.Pane | ControlGroup_1 | x=1296 y=564 w=740 h=24
+        ControlType.Pane |  | x=1268 y=564 w=24 h=24
+      ControlType.Pane |  | x=993 y=594 w=1043 h=527
+        ControlType.Pane |  | x=995 y=596 w=1039 h=30
+      ControlType.Pane | Advanced Properties | x=1513 y=1127 w=215 h=38
+      ControlType.Pane | Add Controller | x=1734 y=1127 w=168 h=38
+      ControlType.Pane | Delete | x=1908 y=1127 w=128 h=38
+

@@ -1,0 +1,13 @@
+source: C:\FcsTests\dynamic_test\diary\DIARY_2026-09-07_18.40.16_V71.DIARY.001
+record size: 1880 bytes, 21 records
+
+2026-09-07 18:40:16.797 | ACS_UI | UNKNOWN USER | SmarTEST Host application started. version v2023.1.4-b170
+2026-09-07 18:40:44.649 | ADMIN | Geng | USER INPUT | Go Online | Connecting to 10.30.208.220
+2026-09-07 18:40:44.764 | DSS | Geng | ALERT | RTFE has terminated the session, Fatal RTFE harddisk problem: check harddisk or use -save configuration-
+2026-09-07 18:40:44.807 | ADMIN | Geng | Connection change initiated by system | Go Offline | Disconnecting from hardware
+2026-09-07 18:40:44.820 | ACU | Geng | ALERT | Go-Online command is terminated. Fatal error found in test configuration.
+2026-09-07 18:41:11 / 18:45:53 / 19:02:04 | same Go Online -> harddisk ALERT -> Go Offline pattern repeated
+2026-09-07 19:02:34.846 | ACS_UI | Geng | Monitor group SharedMemory_1 found in test.
+2026-09-07 19:04:20.171 | ADMIN | Geng | USER INPUT | Go Online | Connecting to 10.30.208.220
+2026-09-07 19:04:20.414 | ADMIN | Geng | Go Offline
+2026-09-07 19:04:20.435 | ACU | Geng | Go-Online command is terminated. Fatal error found in test configuration.

@@ -1,0 +1,65 @@
+﻿ControlType.Window | SmartBAR - SmarTEST | x=355 y=198 w=1705 h=1017
+  ControlType.Pane | Operate the current test.
+The control panel will be displayed | x=426 y=1171 w=313 h=53
+  ControlType.Pane |  | x=366 y=243 w=1683 h=28
+    ControlType.Pane |  | x=1700 y=245 w=349 h=26
+    ControlType.Pane |  | x=377 y=245 w=1306 h=26
+  ControlType.Pane | For Help, press F1 | x=366 y=1179 w=1683 h=25
+  ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=69
+    ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=70
+      ControlType.Pane |  | x=395 y=276 w=1649 h=54
+      ControlType.Pane |  | x=405 y=286 w=48 h=48
+      ControlType.Pane | Operator View | x=495 y=281 w=517 h=24
+      ControlType.Pane | Manage your test | x=495 y=308 w=517 h=29
+      ControlType.Pane |  | x=1534 y=305 w=508 h=32
+        ControlType.Pane | rtfe | x=1576 y=305 w=466 h=32
+        ControlType.Pane |  | x=1534 y=305 w=38 h=32
+      ControlType.Pane |  | x=1017 y=305 w=506 h=32
+        ControlType.Pane | dynamic_test | x=1059 y=305 w=464 h=32
+        ControlType.Pane |  | x=1017 y=305 w=38 h=32
+      ControlType.Pane | Selected Hardware: | x=1529 y=281 w=516 h=58
+      ControlType.Pane | Selected Test: | x=1012 y=281 w=514 h=58
+  ControlType.Pane | SmartBAR | x=366 y=340 w=127 h=839
+    ControlType.Pane | SmartBAR Window | x=364 y=342 w=130 h=837
+      ControlType.Pane | Overview | x=369 y=371 w=114 h=79
+      ControlType.Pane | Select TEST | x=369 y=456 w=114 h=79
+      ControlType.Pane | Select RTFE | x=369 y=535 w=114 h=79
+      ControlType.Pane | Select Controllers | x=369 y=614 w=114 h=79
+      ControlType.Pane | Select I/O Boards | x=369 y=693 w=114 h=79
+      ControlType.Pane | Calibrate Controllers | x=369 y=772 w=114 h=79
+      ControlType.Pane | Setup Safeguarding | x=369 y=851 w=114 h=79
+      ControlType.Pane | Tune Controllers | x=369 y=930 w=114 h=79
+      ControlType.Pane | Define Spectrum | x=369 y=1009 w=114 h=79
+      ControlType.Pane | Operate Test | x=369 y=1094 w=114 h=79
+  ControlType.Pane | SmartBAR View | x=493 y=340 w=1556 h=839
+    ControlType.Pane | Operator View | x=493 y=340 w=1556 h=839
+      ControlType.Pane |  | x=506 y=353 w=1530 h=813
+        ControlType.Pane |  | x=1276 y=351 w=762 h=817
+          ControlType.Pane | SmartBARPageOperatorView2 | x=1276 y=766 w=762 h=402
+            ControlType.Pane |  | x=1279 y=807 w=756 h=358
+              ControlType.Pane |  | x=1279 y=807 w=756 h=278
+              ControlType.Pane |  | x=1277 y=1089 w=760 h=78
+            ControlType.Pane | Menu | x=1295 y=769 w=112 h=38
+            ControlType.Pane | ResetScale | x=1407 y=769 w=138 h=38
+            ControlType.Pane | AutoScale | x=1545 y=769 w=132 h=38
+            ControlType.Pane | Freeze | x=1677 y=769 w=128 h=38
+            ControlType.Pane | EU        - engineering units | x=1805 y=769 w=60 h=26
+            ControlType.Pane |  | x=1279 y=769 w=16 h=38
+          ControlType.Pane | SmartBARPageOperatorView1 | x=1276 y=351 w=762 h=403
+            ControlType.Pane |  | x=1279 y=392 w=756 h=359
+              ControlType.Pane |  | x=1279 y=392 w=756 h=279
+              ControlType.Pane |  | x=1277 y=675 w=760 h=78
+            ControlType.Pane | Menu | x=1295 y=354 w=112 h=38
+            ControlType.Pane | ResetScale | x=1407 y=354 w=138 h=38
+            ControlType.Pane | AutoScale | x=1545 y=354 w=132 h=38
+            ControlType.Pane | Freeze | x=1677 y=354 w=128 h=38
+            ControlType.Pane | EU        - engineering units | x=1805 y=354 w=60 h=26
+            ControlType.Pane |  | x=1279 y=354 w=16 h=38
+        ControlType.Pane |  | x=504 y=351 w=764 h=817
+          ControlType.Pane |  | x=502 y=764 w=768 h=406
+            ControlType.Pane |  | x=890 y=764 w=380 h=406
+              ControlType.Pane |  | x=890 y=764 w=354 h=30
+            ControlType.Pane |  | x=500 y=762 w=385 h=410
+          ControlType.Pane |  | x=502 y=349 w=768 h=407
+            ControlType.Pane |  | x=502 y=349 w=768 h=407
+

@@ -1,0 +1,20 @@
+﻿ControlType.Window | TestExplorer - SmarTEST | x=1075 y=308 w=1073 h=956
+  ControlType.Pane |  | x=1086 y=409 w=1051 h=345
+    ControlType.Pane |  | x=1088 y=411 w=346 h=341
+      ControlType.Pane |  | x=1088 y=411 w=346 h=341
+    ControlType.Pane |  | x=1441 y=411 w=694 h=341
+      ControlType.Pane |  | x=1441 y=411 w=694 h=341
+        ControlType.Pane |  | x=1441 y=411 w=694 h=30
+  ControlType.Pane |  | x=1086 y=353 w=1051 h=56
+    ControlType.Pane |  | x=1097 y=383 w=1040 h=26
+    ControlType.Pane |  | x=1097 y=355 w=1903 h=26
+  ControlType.Pane | For Help, press F1 | x=1086 y=1228 w=1051 h=25
+  ControlType.Pane | Messages Window | x=1086 y=754 w=1051 h=474
+    ControlType.Pane | Messages Window | x=1086 y=752 w=1051 h=475
+      ControlType.Pane |  | x=1115 y=763 w=1017 h=459
+        ControlType.Pane |  | x=1119 y=796 w=1009 h=422
+          ControlType.Pane |  | x=1119 y=834 w=1009 h=384
+            ControlType.Pane |  | x=1120 y=835 w=1009 h=28
+          ControlType.Pane | Clear | x=2016 y=796 w=112 h=38
+          ControlType.Pane | Copy | x=1904 y=796 w=112 h=38
+

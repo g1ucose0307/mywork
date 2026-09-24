@@ -1,0 +1,22 @@
+# log excerpt BR-SP-004 2026-09-06
+# source: C:\Program Files (x86)\Moog\AeroTEST\TestExplorer\Logs\SmartBAR_2026-06-08_18.38.18.log
+# this is a historical start log, not a live RUN session
+
+08-06-2026 18:38:18:706 info TestExplorer started.
+ApplicationName : SmartBAR
+ApplicationMode : manager
+ApplicationGroup : SmarTEST
+AppPathName : C:\Program Files (x86)\Moog\AeroTEST\TestExplorer\TestExplorer.exe
+FileVersion : v2023.1.4-b170
+ProductVersion : v2023.1.4-b170
+Language : English
+
+# current live process 2026-09-06
+PID 576 C:\Program Files (x86)\Moog\AeroTEST\TestExplorer\TestExplorer.exe
+Window: TestExplorer - SmarTEST.Hardware.RTFE Systems
+PID 7060 same exe /workspaces /mode manager /group SmarTEST /app SmartBAR
+Window: SmartBAR - SmarTEST
+
+# SDS/emulator historical note from emulator LOG.TXT 2025-10-19
+Failed to connect to SDS server: 127.0.0.1
+ESD/UPDATESTATE/Current state: IDLE, Prev: IDLE

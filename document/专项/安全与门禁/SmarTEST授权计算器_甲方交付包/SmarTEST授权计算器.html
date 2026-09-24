@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SmarTEST 授权计算器</title>
+  <style>
+    :root{font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#182d41;background:#f3f6fa;font-synthesis:none;--muted:#52677c;--line:#dce4ed;--blue:#175bcc;--danger:#ad2435}
+    *{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.42}button,input,summary{touch-action:manipulation}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #6298f3;outline-offset:3px}[hidden]{display:none!important}
+    .wrap{max-width:1160px;padding:0 32px;margin:auto}.topbar{background:#fff;border-bottom:1px solid var(--line)}.topbar .wrap{height:80px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;gap:12px;align-items:center}.mark{background:#173953;color:#fff;border-radius:10px;width:38px;height:38px;display:grid;place-items:center;font-size:13px;font-weight:800;letter-spacing:1px}.brand strong{font-size:18px;letter-spacing:.3px}.brand span{display:block;font-size:11px;color:var(--muted);letter-spacing:1.7px;margin-top:3px}.pill{display:flex;align-items:center;gap:7px;color:#32715e;background:#f0f8f4;border:1px solid #d6e9df;padding:7px 11px;border-radius:30px;font-size:12px;white-space:nowrap}.dot{width:6px;height:6px;background:#268468;border-radius:50%}
+    main{padding:43px 0 32px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--blue);font-weight:700;margin:0 0 12px}h1{font-size:36px;letter-spacing:-1px;margin:0 0 13px;line-height:1.3}.intro{font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 28px;max-width:700px}.workspace{display:grid;grid-template-columns:1.07fr 1fr;gap:22px;align-items:stretch}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 6px 20px #233f6510}.section-title{display:flex;align-items:center;gap:10px;margin-bottom:23px}h2{font-size:17px;margin:0;font-weight:650}.step{font-size:11px;color:var(--blue);background:#edf3fc;display:grid;place-items:center;height:25px;width:25px;border-radius:7px;font-weight:700}.switch{display:flex;gap:4px;background:#eff3f8;border-radius:10px;padding:4px;margin-bottom:25px}.switch button{border:0;background:transparent;color:var(--muted);border-radius:7px;padding:10px 8px;width:50%;font-size:13px}.switch button[aria-pressed="true"]{background:#fff;color:#184d9a;font-weight:650;box-shadow:0 2px 6px #18375312}label{display:block;font-size:13px;font-weight:650;margin-bottom:10px}.input{width:100%;min-width:0;border:1px solid #bac9d9;background:#fcfdff;border-radius:9px;padding:14px 12px;font:17px/1.4 Consolas,"Courier New",monospace;letter-spacing:.4px;color:#142d48}.input::placeholder{color:#8697a9;opacity:1}.input[aria-invalid="true"]{border-color:var(--danger);background:#fff9fa}.hint{color:var(--muted);font-size:12px;line-height:1.8;margin:10px 0 0;min-height:43px}.error{color:var(--danger);font-size:12px;line-height:1.6;margin:8px 0 0}.actions{display:flex;gap:10px;margin-top:21px}.primary,.secondary{border:1px solid transparent;border-radius:9px;padding:12px 18px;font-size:13px;font-weight:650}.primary{background:var(--blue);color:#fff;flex:1;box-shadow:0 3px 8px #175bcc20}.primary:hover{background:#104fab}.secondary{background:#fff;border-color:var(--line);color:#3a526b}.secondary:hover{background:#f3f6fa}.example{border:0;background:none;color:#245db0;padding:0;font-size:12px;text-decoration:underline;text-underline-offset:3px}.input-footer{display:flex;justify-content:space-between;gap:8px;margin-top:19px;font-size:12px;color:var(--muted)}.note{border-top:1px solid #e6ecf3;margin-top:23px;padding-top:18px;font-size:12px;line-height:1.8;color:var(--muted)}
+    .results{background:#14334b;color:#fff;border-color:#14334b;position:relative}.results .step{background:#ffffff14;color:#a6d1ff}.results .section-title{justify-content:space-between;margin-bottom:20px}.result-title{display:flex;align-items:center;gap:10px}.status{font-size:11px;border:1px solid #ffffff28;color:#b7cbdc;border-radius:20px;padding:5px 9px;white-space:nowrap}.status.ready{color:#b4ecd6;border-color:#80cab854;background:#32866d24}.result-block{border:1px solid #ffffff20;border-radius:11px;padding:17px;margin-top:14px;background:#ffffff05}.result-block.emphasis{border-color:#8db9ee5c;background:#6ca6e611}.result-label{font-size:11px;font-weight:650;letter-spacing:1px;color:#bbcede}.result-label small{font-weight:400;letter-spacing:0;margin-left:5px;font-size:11px;color:#93abc0}.value-row{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-top:10px}.key{font:clamp(18px,2.3vw,27px)/1.4 Consolas,"Courier New",monospace;letter-spacing:.5px;white-space:nowrap;user-select:all}.key.empty{color:#728ba0;letter-spacing:2px}.copy{border:1px solid #ffffff38;background:#ffffff0a;border-radius:7px;color:#d7e6f3;font-size:11px;padding:7px 10px;flex-shrink:0}.copy:hover:not(:disabled){background:#ffffff1a}.mac-row{border-top:1px solid #ffffff20;margin-top:22px;padding-top:17px;display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#b7cbdc}.mac-row output{font:13px Consolas,"Courier New",monospace;user-select:all;color:#dce8f3}.result-hint{font-size:11px;line-height:1.8;color:#a9c0d2;margin:15px 0 0}
+    .verify{margin-top:22px;padding:0;overflow:hidden}.verify summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:21px 28px;cursor:pointer;font-size:14px;font-weight:650}.verify summary::-webkit-details-marker{display:none}.verify summary::after{content:"+";font-size:22px;font-weight:400;color:#698096}.verify[open] summary::after{content:"−"}.verify summary span{font-weight:400;color:var(--muted);font-size:12px;margin-left:12px}.verify-body{padding:0 28px 24px}.verify-row{display:flex;align-items:stretch;gap:12px}.verify-row .input{flex:1;width:auto}.verify-row .secondary{white-space:nowrap}.check-result{margin-top:12px;font-size:13px;line-height:1.8;padding:12px 15px;border-radius:8px;background:#f1f5fa;color:#456078}.check-result[data-kind="pass"]{background:#ecf7f0;color:#236747}.check-result[data-kind="fail"]{background:#fff0f1;color:#9d2e3b}.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}.guide-item{font-size:12px;line-height:1.8;color:var(--muted)}.guide-item strong{display:block;color:#2e475f;font-size:12px;margin-bottom:5px}.guide-item p{margin:0}footer{border-top:1px solid var(--line);margin-top:27px;padding-top:18px;display:flex;justify-content:space-between;gap:15px;color:#748599;font-size:11px}.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#18344d;color:#fff;padding:12px 20px;border-radius:10px;font-size:13px;box-shadow:0 6px 24px #0003;max-width:calc(100% - 32px);z-index:10}.noscript{background:#fff0f1;padding:20px;color:#9d2e3b}.copy-buffer{position:fixed;left:-9999px;top:0}
+    @media(max-width:800px){.wrap{padding:0 20px}.workspace{grid-template-columns:1fr}.key{font-size:26px}.guide{gap:16px}main{padding-top:30px}.topbar .wrap{height:70px}h1{font-size:30px}}
+    @media(max-width:480px){.wrap{padding:0 14px}.card{padding:22px 18px}.verify{padding:0}.verify summary{padding:20px 18px}.verify summary span{display:none}.verify-body{padding:0 18px 20px}.verify-row{flex-direction:column}.guide{grid-template-columns:1fr;gap:17px}.key{font-size:20px;letter-spacing:.2px}.copy{padding:7px 8px}.brand span{font-size:9px}.pill{font-size:10px;padding:6px 8px}.mac-row{font-size:10px}.mac-row output{font-size:12px}footer{flex-direction:column;gap:6px}h1{font-size:28px}.result-block{padding:14px}.input-footer{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true">ST</div><div><strong>SmarTEST</strong><span>INSTALLATION TOOLS</span></div></div><div class="pill"><i class="dot" aria-hidden="true"></i>本地运行 · 无需联网</div></div></header>
+  <main class="wrap">
+    <p class="eyebrow">LICENSE KEY CALCULATOR</p>
+    <h1>安装授权计算器</h1>
+    <p class="intro">输入设备 MAC 地址，或粘贴安装向导中的 Product Key，计算对应的安装密钥。</p>
+    <noscript><p class="noscript">此页面需要 JavaScript。请在 Chrome 设置中允许 JavaScript 后重新打开。</p></noscript>
+    <div class="workspace">
+      <section class="card" aria-labelledby="input-heading">
+        <div class="section-title"><span class="step">01</span><h2 id="input-heading">输入设备信息</h2></div>
+        <div class="switch" role="group" aria-label="输入类型"><button type="button" id="mode-mac" aria-pressed="true">MAC 地址</button><button type="button" id="mode-product" aria-pressed="false">Product Key</button></div>
+        <form id="calculate-form" novalidate autocomplete="off">
+          <label id="source-label" for="source-input">设备 MAC 地址</label>
+          <input class="input" id="source-input" type="text" placeholder="AA:BB:CC:DD:EE:FF" spellcheck="false" autocapitalize="characters" aria-describedby="source-hint source-error" aria-invalid="false">
+          <p class="hint" id="source-hint">支持冒号、短横线、连续 12 位十六进制，以及 AABB-CCDD-EEFF / AABB.CCDD.EEFF 格式。</p>
+          <p class="error" id="source-error" role="alert" hidden></p>
+          <div class="actions"><button type="submit" class="primary">计算密钥 <span aria-hidden="true">→</span></button><button type="button" class="secondary" id="clear-button">清空</button></div>
+          <div class="input-footer"><span>大小写均可 · 自动去除首尾空白</span><button type="button" class="example" id="example-button">填入示例</button></div>
+        </form>
+        <div class="note" id="device-note">浏览器无法读取本机 MAC，请手动填写。若设备有多块网卡，建议使用安装向导显示的 Product Key 进行计算。</div>
+      </section>
+      <section class="card results" aria-labelledby="result-heading">
+        <div class="section-title"><div class="result-title"><span class="step">02</span><h2 id="result-heading">计算结果</h2></div><span class="status" id="result-status" role="status">等待输入</span></div>
+        <div class="result-block"><div class="result-label">PRODUCT KEY <small>设备标识</small></div><div class="value-row"><output class="key empty" id="product-output">---- ---- ----</output><button type="button" class="copy" id="copy-product" aria-label="复制 Product Key" disabled>复制</button></div></div>
+        <div class="result-block emphasis"><div class="result-label">ACTIVATION KEY <small>安装密钥</small></div><div class="value-row"><output class="key empty" id="activation-output">---- ---- ----</output><button type="button" class="copy" id="copy-activation" aria-label="复制 Activation Key" disabled>复制</button></div></div>
+        <div class="mac-row"><span>对应 MAC 地址</span><output id="mac-output">等待计算</output></div>
+        <p class="result-hint">输入后点击“计算密钥”，再复制对应结果。修改设备信息后，需要重新计算。</p>
+      </section>
+    </div>
+    <details class="card verify" id="verify-panel">
+      <summary><div>校验已有 Activation Key <span>检查是否与当前设备匹配</span></div></summary>
+      <div class="verify-body"><form id="verify-form" novalidate autocomplete="off"><label for="verify-input">待校验的 Activation Key</label><div class="verify-row"><input id="verify-input" class="input" type="text" placeholder="XXXX-XXXX-XXXX" spellcheck="false" autocapitalize="characters" aria-invalid="false" aria-describedby="verify-hint verify-result"><button type="submit" class="secondary">校验匹配</button></div><p class="hint" id="verify-hint">先完成上方设备信息计算，再粘贴密钥。校验结果仅表示是否符合当前算法的设备匹配规则。</p><div id="verify-result" class="check-result" role="status" hidden></div></form></div>
+    </details>
+    <div class="guide" aria-label="使用提示">
+      <div class="guide-item"><strong>01 / 从安装页获取信息</strong><p>已有 Product Key 时，直接切换输入类型并粘贴，避免多网卡导致的 MAC 选择差异。</p></div>
+      <div class="guide-item"><strong>02 / 计算并复制</strong><p>结果统一显示为大写十六进制。点击“复制”后，可粘贴到安装向导对应的输入框。</p></div>
+      <div class="guide-item"><strong>03 / 离线保存使用</strong><p>保留此 HTML 文件即可重复使用。所有计算在当前浏览器内完成，不上传、不保存输入。</p></div>
+    </div>
+    <footer><span>SmarTEST / AeroTEST · 安装辅助工具</span><span>离线版 v1.0</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script id="license-core">
+  "use strict";
+  // 与 forge_key.py 保持相同的逐字节算法；前两字节默认固定为 00 00。
+  const SmarTEST = (() => {
+    const K1 = Object.freeze([0x3D, 0x78, 0x97, 0xE9, 0xA1, 0x55]);
+    const K2 = Object.freeze([0x55, 0x3D, 0x78, 0x97, 0xE9, 0xA1]);
+    const keyPattern = /^[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}$/i;
+    function bytes(value) {
+      if (!Array.isArray(value) || value.length !== 6 ||
+          !Array.from(value).every(n => Number.isInteger(n) && n >= 0 && n <= 255)) {
+        throw new Error("必须提供 6 个有效字节。");
+      }
+      return value;
+    }
+    function fromHex(value) { return value.match(/.{2}/g).map(x => parseInt(x, 16)); }
+    function hex(value) { return bytes(value).map(x => x.toString(16).padStart(2, "0").toUpperCase()); }
+    function formatKey(value) { return hex(value).join("").match(/.{4}/g).join("-"); }
+    function formatMac(value) { return hex(value).join(":"); }
+    function parseMac(value) {
+      if (typeof value !== "string") throw new Error("MAC 地址必须是文本。");
+      const text = value.trim();
+      const patterns = [/^[0-9a-f]{12}$/i, /^(?:[0-9a-f]{2}:){5}[0-9a-f]{2}$/i,
+        /^(?:[0-9a-f]{2}-){5}[0-9a-f]{2}$/i, keyPattern, /^(?:[0-9a-f]{4}\.){2}[0-9a-f]{4}$/i];
+      if (!patterns.some(pattern => pattern.test(text))) {
+        throw new Error("请输入有效的 6 字节 MAC 地址，例如 AA:BB:CC:DD:EE:FF；请检查位数与分隔符。");
+      }
+      return fromHex(text.replace(/[:.\-]/g, ""));
+    }
+    function parseKey(value) {
+      if (typeof value !== "string" || value.length !== 14 || !keyPattern.test(value)) {
+        throw new Error("密钥应为 XXXX-XXXX-XXXX：三组 4 位十六进制数，以半角短横线分隔。");
+      }
+      return fromHex(value.replace(/-/g, ""));
+    }
+    function productKey(mac) { return bytes(mac).map((n, i) => n ^ K1[i]); }
+    function macFromProduct(pk) { return bytes(pk).map((n, i) => n ^ K1[i]); }
+    function activationKey(mac) { return bytes(mac).map((n, i) => i < 2 ? 0 : n ^ K1[i] ^ K2[i]); }
+    function checkActivation(mac, text) {
+      bytes(mac);
+      let activation;
+      try { activation = parseKey(text); } catch (_) { return false; }
+      return activation.slice(2).every((n, i) => (n ^ K1[i + 2] ^ K2[i + 2]) === mac[i + 2]);
+    }
+    function calculate(mode, text) {
+      if (mode !== "mac" && mode !== "product") throw new Error("未知输入类型。");
+      if (typeof text !== "string" || !text.trim()) throw new Error(mode === "mac" ? "请先输入设备 MAC 地址。" : "请先输入安装向导中的 Product Key。");
+      const mac = mode === "mac" ? parseMac(text) : macFromProduct(parseKey(text.trim()));
+      return {mac: formatMac(mac), productKey: formatKey(productKey(mac)), activationKey: formatKey(activationKey(mac))};
+    }
+    return Object.freeze({parseMac, parseKey, formatKey, formatMac, productKey, macFromProduct, activationKey, checkActivation, calculate});
+  })();
+  </script>
+  <script id="license-ui">
+  "use strict";
+  (() => {
+    const el = id => document.getElementById(id);
+    const source = el("source-input");
+    let mode = "mac";
+    let current = null;
+    let toastTimer;
+    const modes = {
+      mac: {label: "设备 MAC 地址", placeholder: "AA:BB:CC:DD:EE:FF", hint: "支持冒号、短横线、连续 12 位十六进制，以及 AABB-CCDD-EEFF / AABB.CCDD.EEFF 格式。", note: "浏览器无法读取本机 MAC，请手动填写。若设备有多块网卡，建议使用安装向导显示的 Product Key 进行计算。", example: "AA:BB:CC:DD:EE:FF"},
+      product: {label: "安装向导中的 Product Key", placeholder: "XXXX-XXXX-XXXX", hint: "请粘贴安装向导显示的完整 Product Key，格式为三组 4 位十六进制数，以半角短横线分隔。", note: "此模式会根据 Product Key 还原对应 MAC，无需手动选择网卡。请使用本次安装页面当前显示的 Product Key。", example: "97C3-5B34-4FAA"}
+    };
+    function clearVerification() {
+      el("verify-result").hidden = true;
+      el("verify-result").textContent = "";
+      el("verify-input").setAttribute("aria-invalid", "false");
+    }
+    function invalidate() {
+      const hadResult = current !== null;
+      current = null;
+      for (const id of ["product-output", "activation-output"]) { el(id).textContent = "---- ---- ----"; el(id).classList.add("empty"); }
+      el("mac-output").textContent = "等待计算";
+      el("copy-product").disabled = el("copy-activation").disabled = true;
+      el("result-status").textContent = hadResult || source.value ? "待重新计算" : "等待输入";
+      el("result-status").classList.remove("ready");
+      el("source-error").hidden = true;
+      source.setAttribute("aria-invalid", "false");
+      el("toast").hidden = true;
+      clearVerification();
+    }
+    function calculate() {
+      invalidate();
+      try {
+        current = SmarTEST.calculate(mode, source.value);
+        el("product-output").textContent = current.productKey;
+        el("activation-output").textContent = current.activationKey;
+        for (const id of ["product-output", "activation-output"]) el(id).classList.remove("empty");
+        el("mac-output").textContent = current.mac;
+        el("copy-product").disabled = el("copy-activation").disabled = false;
+        el("result-status").textContent = "已计算";
+        el("result-status").classList.add("ready");
+      } catch (error) {
+        el("source-error").textContent = error.message;
+        el("source-error").hidden = false;
+        source.setAttribute("aria-invalid", "true");
+        el("result-status").textContent = "请检查输入";
+        source.focus();
+      }
+    }
+    function changeMode(next) {
+      if (mode === next) return;
+      mode = next;
+      source.value = "";
+      invalidate();
+      el("result-status").textContent = "等待输入";
+      el("source-label").textContent = modes[mode].label;
+      source.placeholder = modes[mode].placeholder;
+      el("source-hint").textContent = modes[mode].hint;
+      el("device-note").textContent = modes[mode].note;
+      for (const item of ["mac", "product"]) el("mode-" + item).setAttribute("aria-pressed", String(mode === item));
+      source.focus();
+    }
+    function toast(message) {
+      clearTimeout(toastTimer);
+      el("toast").textContent = message;
+      el("toast").hidden = false;
+      toastTimer = setTimeout(() => { el("toast").hidden = true; }, 4000);
+    }
+    async function copy(kind) {
+      if (!current) return;
+      const text = current[kind];
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        }
+      } catch (_) { /* file:// 或剪贴板权限受限时，尝试兼容复制。 */ }
+      if (!copied) {
+        const previous = document.activeElement;
+        const buffer = document.createElement("textarea");
+        buffer.className = "copy-buffer";
+        buffer.value = text;
+        buffer.setAttribute("readonly", "");
+        document.body.appendChild(buffer);
+        buffer.select();
+        try { copied = document.execCommand("copy"); } catch (_) { copied = false; }
+        buffer.remove();
+        if (previous && previous.focus) previous.focus();
+      }
+      toast(copied ? "已复制到剪贴板" : "浏览器未允许复制，请选中密钥后按 Ctrl+C。");
+    }
+    el("calculate-form").addEventListener("submit", event => { event.preventDefault(); calculate(); });
+    source.addEventListener("input", invalidate);
+    el("mode-mac").addEventListener("click", () => changeMode("mac"));
+    el("mode-product").addEventListener("click", () => changeMode("product"));
+    el("example-button").addEventListener("click", () => { source.value = modes[mode].example; calculate(); });
+    el("clear-button").addEventListener("click", () => { source.value = ""; el("verify-input").value = ""; invalidate(); el("result-status").textContent = "等待输入"; source.focus(); });
+    el("copy-product").addEventListener("click", () => copy("productKey"));
+    el("copy-activation").addEventListener("click", () => copy("activationKey"));
+    el("verify-input").addEventListener("input", clearVerification);
+    el("verify-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const output = el("verify-result");
+      const input = el("verify-input");
+      output.hidden = false;
+      input.setAttribute("aria-invalid", "false");
+      if (!current) {
+        output.dataset.kind = "info";
+        output.textContent = "请先在上方输入设备信息并点击“计算密钥”。";
+        return;
+      }
+      try {
+        const text = input.value.trim();
+        SmarTEST.parseKey(text);
+        const matched = SmarTEST.checkActivation(SmarTEST.parseMac(current.mac), text);
+        output.dataset.kind = matched ? "pass" : "fail";
+        output.textContent = matched ? "匹配通过：该密钥符合当前设备的本机校验规则。" : "匹配失败：该密钥与当前设备不匹配，请核对设备信息和密钥。";
+      } catch (error) {
+        output.dataset.kind = "fail";
+        output.textContent = error.message;
+        input.setAttribute("aria-invalid", "true");
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+﻿ControlType.Window | SmartBAR - SmarTEST | x=305 y=138 w=1705 h=1017
+  ControlType.Pane |  | x=316 y=183 w=1683 h=28
+    ControlType.Pane |  | x=1650 y=185 w=349 h=26
+    ControlType.Pane |  | x=327 y=185 w=1306 h=26
+  ControlType.Pane | For Help, press F1 | x=316 y=1119 w=1683 h=25
+  ControlType.Pane | SmartBAR Info | x=316 y=211 w=1683 h=69
+    ControlType.Pane | SmartBAR Info | x=316 y=211 w=1683 h=70
+      ControlType.Pane |  | x=345 y=216 w=1649 h=54
+      ControlType.Pane |  | x=355 y=226 w=48 h=48
+      ControlType.Pane | Select I/O Boards | x=445 y=221 w=517 h=24
+      ControlType.Pane | Drag I/O boards from the RTFE to the Test I/O Boards. | x=445 y=248 w=517 h=29
+      ControlType.Pane |  | x=1484 y=245 w=508 h=32
+        ControlType.Pane | rtfe | x=1512 y=245 w=480 h=32
+        ControlType.Pane |  | x=1484 y=245 w=24 h=32
+      ControlType.Pane |  | x=967 y=245 w=506 h=32
+        ControlType.Pane | dynamic_test | x=995 y=245 w=478 h=32
+        ControlType.Pane |  | x=967 y=245 w=24 h=32
+      ControlType.Pane | Selected Hardware: | x=1479 y=221 w=516 h=58
+      ControlType.Pane | Selected Test: | x=962 y=221 w=514 h=58
+  ControlType.Pane | Messages | x=316 y=912 w=1683 h=207
+    ControlType.Pane | Messages Window | x=316 y=910 w=1683 h=208
+      ControlType.Pane |  | x=345 y=921 w=1649 h=192
+        ControlType.Pane |  | x=349 y=954 w=1641 h=155
+          ControlType.Pane |  | x=349 y=992 w=1641 h=117
+            ControlType.Pane |  | x=350 y=993 w=1615 h=28
+          ControlType.Pane | Clear | x=1878 y=954 w=112 h=38
+          ControlType.Pane | Copy | x=1766 y=954 w=112 h=38
+  ControlType.Pane | SmartBAR | x=316 y=280 w=127 h=632
+    ControlType.Pane | SmartBAR Window | x=314 y=282 w=130 h=630
+      ControlType.Pane | Overview | x=319 y=311 w=114 h=58
+      ControlType.Pane | Select TEST | x=319 y=375 w=114 h=58
+      ControlType.Pane | Select RTFE | x=319 y=433 w=114 h=58
+      ControlType.Pane | Select Controllers | x=319 y=491 w=114 h=58
+      ControlType.Pane | Select I/O Boards | x=319 y=549 w=114 h=58
+      ControlType.Pane | Calibrate Controllers | x=319 y=607 w=114 h=58
+      ControlType.Pane | Setup Safeguarding | x=319 y=665 w=114 h=58
+      ControlType.Pane | Tune Controllers | x=319 y=723 w=114 h=58
+      ControlType.Pane | Define Spectrum | x=319 y=781 w=114 h=58
+      ControlType.Pane | Operate Test | x=319 y=845 w=114 h=58
+  ControlType.Pane | SmartBAR View | x=443 y=280 w=1556 h=632
+    ControlType.Pane | Select I/O Boards | x=443 y=280 w=1556 h=632
+      ControlType.Pane | Hardware | x=456 y=293 w=330 h=24
+      ControlType.Pane |  | x=456 y=323 w=330 h=532
+      ControlType.Pane | Synchronize Names
+< | x=792 y=666 w=196 h=55
+      ControlType.Pane | Synchronize Names
+> | x=792 y=776 w=196 h=55
+      ControlType.Pane | Save Configuration | x=582 y=861 w=204 h=38
+      ControlType.Pane | Add I/O Boards
+> | x=814 y=391 w=151 h=55
+      ControlType.Pane | I/O Boards | x=994 y=293 w=991 h=24
+      ControlType.Pane |  | x=994 y=323 w=991 h=90
+      ControlType.Pane | Add Group | x=1711 y=419 w=140 h=38
+      ControlType.Pane | Delete | x=1857 y=419 w=128 h=38
+      ControlType.Pane | I/O Channels for Board:  | x=994 y=463 w=225 h=24
+      ControlType.Pane |  | x=1219 y=463 w=766 h=24
+        ControlType.Pane | SharedMemory_2 | x=1247 y=463 w=738 h=24
+        ControlType.Pane |  | x=1219 y=463 w=24 h=24
+      ControlType.Pane |  | x=994 y=493 w=991 h=361
+        ControlType.Pane |  | x=996 y=495 w=961 h=30
+      ControlType.Pane | Advanced Properties | x=1770 y=860 w=215 h=38
+

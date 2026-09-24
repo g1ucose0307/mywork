@@ -1,0 +1,18 @@
+### 触发卡
+- 日期：2026-09-07
+- 操作者：Geng
+- ID：BL-GW-001 / BL-RUN-001 前置
+- 标题：Go Online 失败过程（停止联机尝试）
+- BR 还是 BL：BL
+- 严重级别：S0（环境阻塞）
+- 待证一句话：联机失败是否可见、是否假成功、失败后状态是否停在 Off line。
+- 样本：dynamic_test
+- 角色：Administrator / 界面用户 Geng
+- 联机：失败；本条之后不再重试 Go Online
+- 前置条件：官方原版 v2023.1.4-b170；未改 Users.ini
+- 唯一变量：发出 Go Online
+- 正路径步骤：Operate Test 后 Go Online
+- 反路径步骤：不适用（本条就是失败过程）
+- 预期失败观察：会话被终止；界面 Off line；不进入 Startup/Start
+- 必采证据：操作员原文、Diary 摘录、状态结论
+- 风险注意：不再重复 Go Online

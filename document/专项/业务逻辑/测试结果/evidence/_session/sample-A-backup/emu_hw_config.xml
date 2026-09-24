@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SmarTESTRtfeConfig>
+   <Key Value="0000000000000000000000000" VersionNumber=" 1" />
+   <Node Number=" 1" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 2" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 3" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 4" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 5" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 6" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 7" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 8" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 9" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 10" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 11" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 12" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 13" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 14" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 15" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 16" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 17" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 18" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 19" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 20" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 21" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 22" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 23" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 24" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 25" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 26" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 27" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 28" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 29" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 30" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 31" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 32" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 33" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 34" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 35" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 36" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 37" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 38" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 39" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 40" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 41" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 42" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 43" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 44" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 45" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 46" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 47" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 48" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 49" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 50" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 51" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 52" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 53" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 54" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 55" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 56" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 57" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 58" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 59" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 60" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 61" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 62" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 63" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 64" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 65" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 66" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 67" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 68" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 69" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 70" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 71" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 72" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 73" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 74" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 75" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 76" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 77" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 78" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 79" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 80" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 81" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 82" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 83" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 84" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 85" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 86" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 87" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 88" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 89" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 90" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 91" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 92" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 93" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 94" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 95" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 96" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 97" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 98" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 99" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 100" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 101" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 102" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 103" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 104" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 105" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 106" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 107" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 108" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 109" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 110" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 111" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 112" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 113" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 114" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 115" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 116" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 117" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 118" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 119" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 120" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 121" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 122" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 123" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 124" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 125" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 126" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 127" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 128" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 129" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 130" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 131" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 132" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 133" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 134" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 135" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 136" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 137" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 138" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 139" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 140" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 141" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 142" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 143" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 144" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 145" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 146" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 147" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 148" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 149" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <Node Number=" 150" Enabled="NOT_AVAILABLE" IP="0.0.0.0" Port=" 0" />
+   <DebugOption>FALSE</DebugOption>
+   <CalibrationLock>TRUE</CalibrationLock>
+   <CurrentFrequencyValue> 100</CurrentFrequencyValue>
+   <LimitCheckInterval> 50</LimitCheckInterval>
+   <StorageIntervalTime> 100</StorageIntervalTime>
+   <EthernetCommandInterval> 1</EthernetCommandInterval>
+   <SendPeakValleyEnabled>TRUE</SendPeakValleyEnabled>
+   <DisableCheckOnPeakValleyEnabled>TRUE</DisableCheckOnPeakValleyEnabled>
+   <AutoCalStorage>FALSE</AutoCalStorage>
+   <SimulateSystemPressureEnabled>TRUE</SimulateSystemPressureEnabled>
+   <NumberOfSharedMemoryCards> 5</NumberOfSharedMemoryCards>
+   <AvoidAcuComFailureEnabled>FALSE</AvoidAcuComFailureEnabled>
+   <ExcludeMbuFailEnabled>FALSE</ExcludeMbuFailEnabled>
+   <NumberOfReflectiveMemory_Cards> 10</NumberOfReflectiveMemory_Cards>
+   <SmcSamplerEnabled>FALSE</SmcSamplerEnabled>
+   <QualityCheck> 0</QualityCheck>
+   <ArincChannelType> 0</ArincChannelType>
+   <ActualNrOfSmartnetNodes> 0</ActualNrOfSmartnetNodes>
+   <ForceInputOverrange> 0.00000E+00</ForceInputOverrange>
+</SmarTESTRtfeConfig>
+

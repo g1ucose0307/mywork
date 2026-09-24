@@ -1,0 +1,57 @@
+﻿ControlType.Window | SmartBAR - SmarTEST | x=355 y=198 w=1705 h=1017
+  ControlType.Pane | Setup the safetly limits
+for the current test | x=426 y=927 w=209 h=53
+  ControlType.Pane |  | x=366 y=243 w=1683 h=28
+    ControlType.Pane |  | x=1700 y=245 w=349 h=26
+    ControlType.Pane |  | x=377 y=245 w=1306 h=26
+  ControlType.Pane | For Help, press F1 | x=366 y=1179 w=1683 h=25
+  ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=69
+    ControlType.Pane | SmartBAR Info | x=366 y=271 w=1683 h=70
+      ControlType.Pane |  | x=395 y=276 w=1649 h=54
+      ControlType.Pane |  | x=405 y=286 w=48 h=48
+      ControlType.Pane | Setup Safeguarding | x=495 y=281 w=517 h=24
+      ControlType.Pane | Select a controller to setup safeguarding | x=495 y=308 w=517 h=29
+      ControlType.Pane |  | x=1534 y=305 w=508 h=32
+        ControlType.Pane | rtfe | x=1576 y=305 w=466 h=32
+        ControlType.Pane |  | x=1534 y=305 w=38 h=32
+      ControlType.Pane |  | x=1017 y=305 w=506 h=32
+        ControlType.Pane | dynamic_test | x=1059 y=305 w=464 h=32
+        ControlType.Pane |  | x=1017 y=305 w=38 h=32
+      ControlType.Pane | Selected Hardware: | x=1529 y=281 w=516 h=58
+      ControlType.Pane | Selected Test: | x=1012 y=281 w=514 h=58
+  ControlType.Pane | SmartBAR | x=366 y=340 w=127 h=839
+    ControlType.Pane | SmartBAR Window | x=364 y=342 w=130 h=837
+      ControlType.Pane | Overview | x=369 y=371 w=114 h=79
+      ControlType.Pane | Select TEST | x=369 y=456 w=114 h=79
+      ControlType.Pane | Select RTFE | x=369 y=535 w=114 h=79
+      ControlType.Pane | Select Controllers | x=369 y=614 w=114 h=79
+      ControlType.Pane | Select I/O Boards | x=369 y=693 w=114 h=79
+      ControlType.Pane | Calibrate Controllers | x=369 y=772 w=114 h=79
+      ControlType.Pane | Setup Safeguarding | x=369 y=851 w=114 h=79
+      ControlType.Pane | Tune Controllers | x=369 y=930 w=114 h=79
+      ControlType.Pane | Define Spectrum | x=369 y=1009 w=114 h=79
+      ControlType.Pane | Operate Test | x=369 y=1094 w=114 h=79
+  ControlType.Pane | SmartBAR View | x=493 y=340 w=1556 h=839
+    ControlType.Pane | Setup Safeguarding | x=493 y=340 w=1556 h=839
+      ControlType.Pane |  | x=506 y=353 w=381 h=813
+        ControlType.Pane | ... | x=506 y=937 w=381 h=229
+          ControlType.Pane | Controller Signals | x=506 y=937 w=381 h=24
+          ControlType.Pane |  | x=506 y=961 w=381 h=205
+            ControlType.Pane |  | x=508 y=963 w=377 h=30
+        ControlType.Pane | ... | x=506 y=501 w=381 h=429
+          ControlType.Pane | Controllers | x=506 y=501 w=381 h=24
+          ControlType.Pane |  | x=506 y=525 w=381 h=405
+            ControlType.Pane |  | x=508 y=527 w=377 h=30
+        ControlType.Pane | ... | x=506 y=353 w=381 h=141
+          ControlType.Pane | Controller Groups | x=506 y=353 w=381 h=24
+          ControlType.Pane |  | x=506 y=377 w=381 h=117
+            ControlType.Pane |  | x=508 y=379 w=377 h=30
+      ControlType.Pane | Selected Controller: | x=893 y=353 w=181 h=24
+      ControlType.Pane |  | x=1074 y=353 w=962 h=24
+        ControlType.Pane | CH_1 | x=1102 y=353 w=934 h=24
+        ControlType.Pane |  | x=1074 y=353 w=24 h=24
+      ControlType.Pane | Safeguarding Parameters | x=893 y=383 w=1143 h=24
+      ControlType.Pane |  | x=893 y=413 w=1143 h=703
+        ControlType.Pane |  | x=893 y=413 w=1143 h=30
+      ControlType.Pane | Advanced properties | x=1849 y=1122 w=187 h=38
+

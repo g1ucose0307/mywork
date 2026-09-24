@@ -1,0 +1,20 @@
+﻿ControlType.Window | TestExplorer - SmarTEST | enabled=True
+  ControlType.Pane |  | enabled=True
+    ControlType.Pane |  | enabled=True
+      ControlType.Pane |  | enabled=True
+    ControlType.Pane |  | enabled=True
+      ControlType.Pane |  | enabled=True
+        ControlType.Pane |  | enabled=True
+  ControlType.Pane |  | enabled=True
+    ControlType.Pane |  | enabled=True
+    ControlType.Pane |  | enabled=True
+  ControlType.Pane | For Help, press F1 | enabled=True
+  ControlType.Pane | Messages Window | enabled=True
+    ControlType.Pane | Messages Window | enabled=True
+      ControlType.Pane |  | enabled=True
+        ControlType.Pane |  | enabled=True
+          ControlType.Pane |  | enabled=True
+            ControlType.Pane |  | enabled=True
+          ControlType.Pane | Clear | enabled=True
+          ControlType.Pane | Copy | enabled=True
+
