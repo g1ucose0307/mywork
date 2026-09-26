@@ -1,0 +1,16 @@
+{
+  "scenario_id": "SMT-D2-D2-04-20261012-003",
+  "domain": "D2",
+  "scenario_no": "D2-04",
+  "title": "<场景名>",
+  "op_level": "S0",
+  "executor": "",
+  "recorder": "",
+  "started_at": "2026-01-01T00:00:00+08:00",
+  "ended_at": "",
+  "environment_id": "E-000",
+  "reproducible": "yes/no",
+  "repeat_count": 0,
+  "gaps": [],
+  "notes": ""
+}

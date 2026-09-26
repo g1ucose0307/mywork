@@ -1,0 +1,4 @@
+# 证据包哈希清单：在证据包目录内执行
+#   Windows: certutil -hashfile <file> SHA256
+#   或安装 Git 后用: sha256sum * > SHA256SUMS
+# 生成后把本文件与证据包一起归档，并登记到 03-evidence-index/index.md

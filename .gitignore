@@ -61,3 +61,14 @@ __pycache__/
 /extracted/
 /ida_out/
 /_doc_render/
+
+# ── 实机测试：大体积证据兜底 ─────────────────────────────────────────────────
+# 证据实体应放在仓库外（D:\DE-evidence\，与交付目录物理分离，见 field/README.md）。
+# 这里是兜底，防止它们意外进入 git 历史。
+field/**/*.pcap
+field/**/*.pcapng
+field/**/*.mp4
+field/**/*.mkv
+field/**/*.avi
+field/**/*.mdb
+field/**/*.db

@@ -1,0 +1,11 @@
+{
+  "environment_id": "E-000",
+  "frozen_at": "",
+  "host": { "name": "", "os": "", "nics": [] },
+  "upper_software": { "package": "", "sha256": "" },
+  "components": [],
+  "lower_software": { "rtfe_iso": "", "sha256": "" },
+  "hardware": [],
+  "network_services": {},
+  "evidence_ref": "field/00-registry/A-environment-freeze.md"
+}

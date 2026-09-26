@@ -1,0 +1,5 @@
+{
+  "environments": [
+    { "id": "A-01", "expect": "", "actual": "", "verdict": "pass/fail/partial", "evidence": [] }
+  ]
+}
