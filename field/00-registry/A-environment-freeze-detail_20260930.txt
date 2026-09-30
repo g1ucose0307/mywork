@@ -1,0 +1,94 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+# 环境冻结预采集（远程 SSH，只读）
+采集时间=2026-09-30 16:44:54
+主机=DESKTOP-QIGSGG1 | 用户=desktop-qigsgg1\administrator
+OS=Microsoft Windows 10 专业版 | Version=10.0.19045 | Build=19045 | 64 位
+
+## 安装信息（卸载注册表项）
+
+
+DisplayName     : Moog Aerospace Test Suite 2022R1
+DisplayVersion  : 2022.1.2.96
+Publisher       : Moog Inc.
+InstallLocation : C:\Program Files (x86)\Moog\AeroTEST\
+InstallSource   : C:\Users\ADMINI~1\AppData\Local\Temp\AerospaceTestInstaller\Aerospace Test Suite\
+
+
+
+## 机器级注册表（FCS Control Systems）
+
+
+ComputerName : DESKTOP-QIGSGG1
+ProductKey   : 5167-6019-6D75
+SmarTESTKey  : 0000-188E-84D4
+InstallType  : 0
+
+
+
+[SmartBAR]
+
+
+Broadcast : 10.13.31.255
+
+
+
+[SmarTEST Database]
+
+
+Binary : \\DESKTOP-QIGSGG1\SmarTESTDB\SmarTEST.mdb
+
+
+
+[SmarTEST Host]
+
+
+Binary : C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Host\smartest.exe
+
+
+
+[TestExplorer]
+
+
+Broadcast : 10.30.255.255
+
+
+
+## 服务状态
+
+ Status Name                 DisplayName            StartType
+ ------ ----                 -----------            ---------
+Running SmarTEST DHCP Server SmarTEST DHCP Server   Automatic
+Running SmarTESTBackupServer SmarTEST Backup Server Automatic
+Running SmarTESTDataServer   SmarTEST Data Server   Automatic
+Running SmarTESTDiaryServer  SmarTEST Diary Server  Automatic
+Running TFTP Server          TFTP Server            Automatic
+
+
+## 关键配置文件哈希
+C:\Program Files (x86)\Moog\AeroTEST\Users.ini | 83 | C154B606B0A8E9596EE5987FA6D104B58D1439E8B5FD923F5F78458FBC739A2C
+C:\Program Files (x86)\Moog\AeroTEST\Roles.ini | 42 | 7723F1A741B2B79918BE7A38880A66E4222C04462A9E643CED7DBABB5F860850
+C:\Program Files (x86)\Moog\AeroTEST\hw_config.xml | 12191 | ABAA8D5267CF2B81783EAA46CFE9CCB6582F591C5F53541A45C914163FC46A10
+C:\Program Files (x86)\Moog\AeroTEST\DhcpServer\dhcpsrv.ini | 1113 | D27FF44E59B929B85FEC41F8A12C38474C542D08B57DF71173593E6DBD922B53
+C:\Program Files (x86)\Moog\AeroTEST\TFtpdeamon\tftpd32.ini | 653 | B35BF6C82ECC4CEE38BA507B17FE07C7E402E13EDE734B64AF1395A68395E755
+C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Host\run\bin\hosts | 68 | 03BA5F48C3CC3A11F5D1495255BD484544B7AF65793E0EFBF1344F97A41BEE7D
+## 共享
+
+Name       Path                                                  
+----       ----                                                  
+FcsTests   C:\FcsTests                                           
+SmarTESTDB C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Database
+
+
+## 安装目录外数据目录
+EXISTS C:\ProgramData\Moog\AeroTEST files=65
+EXISTS C:\FcsTests files=78
+MISSING C:\SmarTESTDB
+## 安装包文件
+
+FullName                                                                Length
+--------                                                                ------
+C:\Users\Administrator\Downloads\MoogAeroTestSuite_v2022R1.2-b96.exe 602040744
+
+
