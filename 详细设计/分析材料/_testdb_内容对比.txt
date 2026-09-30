@@ -1,0 +1,185 @@
+== 规范化后仍不同的对象 == 无（三库 DDL 语义完全一致）
+
+########## project ##########
+--- Static: rows=1
+   {'REVISION_NUMBER': '1.0', 'PROJECT_NAME': 'static_test                             ', 'PROJECT_OWNER': '                                        ', 'PROJECT_COMMENT': 'Comment of static_test                                                          ', 'SECURITY_LEVEL': 'LOW', 'TOTAL_NUMBER_OF_ACTUATORS': 1, 'DEFAULT_CONTROLLER_DEVICE': 3, 'NUMBER_OF_SEQUENCE_LEVELS': 1, 'NUMBER_OF_CONTROL_GROUPS': 1, 'RUN_MODE': 1, 'PACING_TIMEOUT': 10000, 'SLOW_DOWN_TIME': 40, 'SPEED_UP_TIME': 40, 'DWELL_TIME': 5000, 'AMPLITUDE_MULTIPLIER_FACTOR': 1.0, 'TIME_MULTIPLIER_FACTOR': 1.0, 'MINIMUM_PACING_SPEED': 5.0, 'STOP_AT_EOB': 'TRUE', 'SHUTDOWN_AT_END': 'FALSE', 'RESTART_AT_END': 'FALSE', 'SINGLE_SAMPLE_STORAGE': 'FALSE', 'ERROR_PACING': 'FALSE', 'HARDWARE_DEVICE_IP': '                                        ', 'TEST_CONTROL': 'MANUAL', 'STARTUP_SCRIPT': '                                        ', 'SHUTDOWN_SCRIPT': '                                        ', 'USER_DEFINED_STATE_1': '                                        ', 'USER_DEFINED_STATE_2': '                                        ', 'USER_DEFINED_STATE_3': '                                        ', 'USER_DEFINED_STATE_4': '                                        ', 'USER_DEFINED_STATE_5': '                                        ', 'SPECTRUM_NAME': 'TestSpectrum                            ', 'SPECTRUM_OWNER': '                                        ', 'SPECTRUM_COMMENT': 'Collection of Instructions Blocks in Static Test Range                          ', 'SPECTRUM_SECURITY_LEVEL': 'LOW', 'CONTROL_SYSTEM_NAME': 'ControlSystem                           ', 'CONTROL_SYSTEM_OWNER': '                                        ', 'CONTROL_SYSTEM_COMMENT': 'Collection of Control Groups with Controllers                                   ', 'CONTROL_SYSTEM_SECURITY_LEVEL': 'LOW', 'safety_in_engineering_unit': '%fs'}
+--- Dynamic: rows=1
+   {'REVISION_NUMBER': '1.0', 'PROJECT_NAME': 'dynamic_test                          ', 'PROJECT_OWNER': '                                        ', 'PROJECT_COMMENT': 'Comment of dynamic_test                                                       ', 'SECURITY_LEVEL': 'LOW', 'TOTAL_NUMBER_OF_ACTUATORS': 1, 'DEFAULT_CONTROLLER_DEVICE': 3, 'NUMBER_OF_SEQUENCE_LEVELS': 1, 'NUMBER_OF_CONTROL_GROUPS': 1, 'PACING_TIMEOUT': 10000, 'SLOW_DOWN_TIME': 40, 'SPEED_UP_TIME': 40, 'AMPLITUDE_MULTIPLIER_FACTOR': 1.0, 'TIME_MULTIPLIER_FACTOR': 1.0, 'MINIMUM_PACING_SPEED': 5.0, 'STOP_AT_EOB': 'TRUE', 'SHUTDOWN_AT_END': 'FALSE', 'RESTART_AT_END': 'FALSE', 'SINGLE_SAMPLE_STORAGE': 'FALSE', 'ERROR_PACING': 'FALSE', 'HARDWARE_DEVICE_IP': '                                        ', 'TEST_CONTROL': 'MANUAL', 'STARTUP_SCRIPT': '                                        ', 'SHUTDOWN_SCRIPT': '                                        ', 'USER_DEFINED_STATE_1': '                                        ', 'USER_DEFINED_STATE_2': '                                        ', 'USER_DEFINED_STATE_3': '                                        ', 'USER_DEFINED_STATE_4': '                                        ', 'USER_DEFINED_STATE_5': '                                        ', 'SPECTRUM_NAME': 'TestSpectrum                            ', 'SPECTRUM_OWNER': '                                        ', 'SPECTRUM_COMMENT': 'Collection of Instructions and Sequences                                        ', 'SPECTRUM_SECURITY_LEVEL': 'LOW', 'CONTROL_SYSTEM_NAME': 'ControlSystem                           ', 'CONTROL_SYSTEM_OWNER': '                                        ', 'CONTROL_SYSTEM_COMMENT': 'Collection of Control Groups with Controllers                                   ', 'CONTROL_SYSTEM_SECURITY_LEVEL': 'LOW', 'safety_in_engineering_unit': '%fs'}
+--- Endurance: rows=1
+   {'REVISION_NUMBER': '1.0', 'PROJECT_NAME': 'endurance_test                          ', 'PROJECT_OWNER': '                                        ', 'PROJECT_COMMENT': 'Comment of endurance_test                                                       ', 'SECURITY_LEVEL': 'LOW', 'TOTAL_NUMBER_OF_ACTUATORS': 1, 'DEFAULT_CONTROLLER_DEVICE': 3, 'NUMBER_OF_SEQUENCE_LEVELS': 1, 'NUMBER_OF_CONTROL_GROUPS': 1, 'RUN_MODE': 2, 'PACING_TIMEOUT': 10000, 'SLOW_DOWN_TIME': 40, 'SPEED_UP_TIME': 40, 'AMPLITUDE_MULTIPLIER_FACTOR': 1.0, 'TIME_MULTIPLIER_FACTOR': 1.0, 'MINIMUM_PACING_SPEED': 5.0, 'STOP_AT_EOB': 'TRUE', 'SHUTDOWN_AT_END': 'FALSE', 'RESTART_AT_END': 'FALSE', 'SINGLE_SAMPLE_STORAGE': 'FALSE', 'ERROR_PACING': 'FALSE', 'HARDWARE_DEVICE_IP': '                                        ', 'TEST_CONTROL': 'MANUAL', 'STARTUP_SCRIPT': '                                        ', 'SHUTDOWN_SCRIPT': '                                        ', 'USER_DEFINED_STATE_1': '                                        ', 'USER_DEFINED_STATE_2': '                                        ', 'USER_DEFINED_STATE_3': '                                        ', 'USER_DEFINED_STATE_4': '                                        ', 'USER_DEFINED_STATE_5': '                                        ', 'SPECTRUM_NAME': 'TestSpectrum                            ', 'SPECTRUM_OWNER': '                                        ', 'SPECTRUM_COMMENT': 'Collection of Instructions and Sequences                                        ', 'SPECTRUM_SECURITY_LEVEL': 'LOW', 'CONTROL_SYSTEM_NAME': 'ControlSystem                           ', 'CONTROL_SYSTEM_OWNER': '                                        ', 'CONTROL_SYSTEM_COMMENT': 'Collection of Control Groups with Controllers                                   ', 'CONTROL_SYSTEM_SECURITY_LEVEL': 'LOW', 'safety_in_engineering_unit': '%fs'}
+
+########## project_level ##########
+--- Static: rows=2
+   {'LEVEL_NUMBER': 1, 'NAME': 'Level_1                                 ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Sequence Blocks                                                   ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1, 'PRESET_STOP_BLOCK_NR': 1000, 'PRESET_STOP_AUTO_INCREMENT': 1000}
+   {'NAME': 'StaticTestRange                         ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Up Range and Down Range Instruction Blocks                        ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1}
+--- Dynamic: rows=2
+   {'LEVEL_NUMBER': 1, 'NAME': 'Level_1                                 ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Sequence Blocks                                                   ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1, 'PRESET_STOP_BLOCK_NR': 1000, 'PRESET_STOP_AUTO_INCREMENT': 1000}
+   {'NAME': 'Level_0                                 ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Instruction Blocks                                                ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1, 'PRESET_STOP_BLOCK_NR': 1000, 'PRESET_STOP_AUTO_INCREMENT': 1000}
+--- Endurance: rows=2
+   {'LEVEL_NUMBER': 1, 'NAME': 'Level_1                                 ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Sequence Blocks                                                   ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1, 'PRESET_STOP_BLOCK_NR': 1000, 'PRESET_STOP_AUTO_INCREMENT': 1000}
+   {'NAME': 'Level_0                                 ', 'OWNER': '                                        ', 'COMMENT': 'Collection of Instruction Blocks                                                ', 'SECURITY_LEVEL': 'LOW', 'STEP_NR': 1, 'REPEAT_COUNT': 1, 'PRESET_STOP_BLOCK_NR': 1000, 'PRESET_STOP_AUTO_INCREMENT': 1000}
+
+########## project_cycle ##########
+--- Static: rows=1
+   {'CHANNEL_NUMBER': 1}
+--- Dynamic: rows=1
+   {'CHANNEL_NUMBER': 1}
+--- Endurance: rows=1
+   {'CHANNEL_NUMBER': 1}
+
+########## project_misc ##########
+--- Static: rows=1
+   {'GROUP_NUMBER': 1, 'CHANNELS': 1}
+--- Dynamic: rows=1
+   {'GROUP_NUMBER': 1, 'CHANNELS': 1}
+--- Endurance: rows=1
+   {'GROUP_NUMBER': 1, 'CHANNELS': 1}
+
+########## project_testvar ##########
+--- Static: rows=100
+   {'VAR_NUMBER': 1, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 2, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 3, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 4, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 5, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 6, 'VAR_NAME': '                                        '}
+--- Dynamic: rows=100
+   {'VAR_NUMBER': 1, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 2, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 3, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 4, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 5, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 6, 'VAR_NAME': '                                        '}
+--- Endurance: rows=100
+   {'VAR_NUMBER': 1, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 2, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 3, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 4, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 5, 'VAR_NAME': '                                        '}
+   {'VAR_NUMBER': 6, 'VAR_NAME': '                                        '}
+
+########## condition1 ##########
+--- Static: rows=2
+   {'number': -99999999, 'name': 'rest_condition                ', 'owner': '                                        ', 'comment': '    Endpoint used by Shutdown procedure                                         ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+   {'name': 'Condition_0                   ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+--- Dynamic: rows=2
+   {'number': -99999999, 'name': 'rest_condition                ', 'owner': '                                        ', 'comment': '    Endpoint used by Shutdown procedure                                         ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+   {'name': 'Condition_0                   ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+--- Endurance: rows=2
+   {'number': -99999999, 'name': 'rest_condition                ', 'owner': '                                        ', 'comment': '    Endpoint used by Shutdown procedure                                         ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+   {'name': 'Condition_0                   ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'waveform_1': 'SINE', 'file_name_1': '               '}
+
+########## condition1_index ##########
+--- Static: rows=2
+   {'number': -99999999}
+   {'number': 0}
+--- Dynamic: rows=2
+   {'number': -99999999}
+   {'number': 0}
+--- Endurance: rows=2
+   {'number': -99999999}
+   {'number': 0}
+
+########## instruction ##########
+--- Static: rows=2
+   {'id_name': 'down_range', 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': 'Transition to setpoint                                                          ', 'step_security_level': 'LOW', 'min_instruction_time': 1000, 'repeats': 1, 'special': 'NONE;NONE;                                                                      ', 'wave_1': 'SINE', 'step_time_optimized': 'NOT_OPTIMIZED'}
+   {'id_name': 'up_range', 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': 'Transition to setpoint                                                          ', 'step_security_level': 'LOW', 'min_instruction_time': 1000, 'repeats': 1, 'special': 'NONE;NONE;                                                                      ', 'wave_1': 'SINE', 'step_time_optimized': 'NOT_OPTIMIZED'}
+--- Dynamic: rows=1
+   {'id_name': 'Instruction_1', 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'min_instruction_time': 1000, 'repeats': 1, 'special': 'NONE;NONE;                                                                      ', 'wave_1': 'SINE', 'step_time_optimized': 'NOT_OPTIMIZED'}
+--- Endurance: rows=1
+   {'id_name': 'Instruction_1', 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'min_instruction_time': 10, 'repeats': 1, 'special': 'NONE;NONE;                                                                      ', 'wave_1': 'SINE', 'step_time_optimized': 'NOT_OPTIMIZED'}
+
+########## instruction_header ##########
+--- Static: rows=2
+   {'id_name': 'down_range', 'id_number': 2, 'flight_type': '                    ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1, 'header_index': 1}
+   {'id_name': 'up_range', 'id_number': 1, 'flight_type': '                    ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1, 'header_index': 2}
+--- Dynamic: rows=1
+   {'id_name': 'Instruction_1', 'id_number': 1, 'flight_type': '                    ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1, 'header_index': 1}
+--- Endurance: rows=1
+   {'id_name': 'Instruction_1', 'id_number': 1, 'flight_type': '                    ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1, 'header_index': 1}
+
+########## sequence ##########
+--- Static: rows=2
+   {'id_name': 'Sequence_1', 'level_number': 1, 'step_number': 1, 'step_name': 'Step nr. 1                              ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'file_name': 'up_range', 'repeats': 1}
+   {'id_name': 'Sequence_1', 'level_number': 1, 'step_number': 2, 'step_name': 'Step nr. 2                              ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'file_name': 'down_range', 'repeats': 1}
+--- Dynamic: rows=1
+   {'id_name': 'Sequence_1', 'level_number': 1, 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'file_name': 'Instruction_1', 'repeats': 1}
+--- Endurance: rows=1
+   {'id_name': 'Sequence_1', 'level_number': 1, 'step_number': 1, 'step_name': 'Step                                    ', 'step_owner': '                                        ', 'step_comment': '                                                                                ', 'step_security_level': 'LOW', 'file_name': 'Instruction_1', 'repeats': 1}
+
+########## sequence_header_1 ##########
+--- Static: rows=1
+   {'id_name': 'Sequence_1', 'id_number': 1, 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 2}
+--- Dynamic: rows=1
+   {'id_name': 'Sequence_1', 'id_number': 1, 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1}
+--- Endurance: rows=1
+   {'id_name': 'Sequence_1', 'id_number': 1, 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'number_of_steps': 1}
+
+########## control_group ##########
+--- Static: rows=1
+   {'number': 1, 'name': 'ControlGroup_1                                                                  ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'min_instruction_time': 500}
+--- Dynamic: rows=1
+   {'number': 1, 'name': 'ControlGroup_1                                                                  ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'min_instruction_time': 500}
+--- Endurance: rows=1
+   {'number': 1, 'name': 'ControlGroup_1                                                                  ', 'owner': '                                        ', 'comment': '                                                                                ', 'security_level': 'LOW', 'min_instruction_time': 500}
+
+########## channel ##########
+--- Static: rows=1
+   {'CHANNEL_NUMBER': 1, 'CHANNEL_TYPE': 3}
+--- Dynamic: rows=1
+   {'CHANNEL_NUMBER': 1, 'CHANNEL_TYPE': 3}
+--- Endurance: rows=1
+   {'CHANNEL_NUMBER': 1, 'CHANNEL_TYPE': 3}
+
+########## actuator ##########
+--- Static: rows=1
+   {'number': 1, 'channel': 1, 'group_nr': 1, 'prim_slew_rate': 100.0, 'sec_slew_rate': 100.0, 'prim_full_scale_max': 100.0, 'sec_full_scale_max': 100.0, 'prim_full_scale_min': -100.0, 'sec_full_scale_min': -100.0, 'prim_reference': 100.0, 'sec_reference': 100.0}
+--- Dynamic: rows=1
+   {'number': 1, 'channel': 1, 'group_nr': 1, 'prim_slew_rate': 100.0, 'sec_slew_rate': 100.0, 'prim_full_scale_max': 100.0, 'sec_full_scale_max': 100.0, 'prim_full_scale_min': -100.0, 'sec_full_scale_min': -100.0, 'prim_reference': 100.0, 'sec_reference': 100.0}
+--- Endurance: rows=1
+   {'number': 1, 'channel': 1, 'group_nr': 1, 'prim_slew_rate': 100.0, 'sec_slew_rate': 100.0, 'prim_full_scale_max': 100.0, 'sec_full_scale_max': 100.0, 'prim_full_scale_min': -100.0, 'sec_full_scale_min': -100.0, 'prim_reference': 100.0, 'sec_reference': 100.0}
+
+########## calibr_v2 ##########
+--- Static: rows=0
+--- Dynamic: rows=0
+--- Endurance: rows=0
+
+########## calibr_boundry ##########
+--- Static: rows=64
+   ('shared_memory_transfer_table_ch101', 0, 0)
+   ('shared_memory_transfer_table_ch102', 0, 0)
+   ('shared_memory_transfer_table_ch103', 0, 0)
+   ('shared_memory_transfer_table_ch162', 0, 0)
+   ('shared_memory_transfer_table_ch163', 0, 0)
+   ('shared_memory_transfer_table_ch164', 0, 0)
+--- Dynamic: rows=64
+   ('shared_memory_transfer_table_ch101', 0, 0)
+   ('shared_memory_transfer_table_ch102', 0, 0)
+   ('shared_memory_transfer_table_ch103', 0, 0)
+   ('shared_memory_transfer_table_ch162', 0, 0)
+   ('shared_memory_transfer_table_ch163', 0, 0)
+   ('shared_memory_transfer_table_ch164', 0, 0)
+--- Endurance: rows=64
+   ('shared_memory_transfer_table_ch101', 0, 0)
+   ('shared_memory_transfer_table_ch102', 0, 0)
+   ('shared_memory_transfer_table_ch103', 0, 0)
+   ('shared_memory_transfer_table_ch162', 0, 0)
+   ('shared_memory_transfer_table_ch163', 0, 0)
+   ('shared_memory_transfer_table_ch164', 0, 0)
+
+########## monitor_group_admin ##########
+--- Static: rows=1
+   {'MONITOR_GROUP_NUMBER': 1, 'MONITOR_GROUP_NAME': 'Shared Memory                           ', 'MONITOR_GROUP_OWNER': '                                        ', 'MONITOR_GROUP_COMMENT': '                                                                                ', 'MONITOR_GROUP_SECURITY': 'LOW', 'MONITOR_DEVICE': 'SHARED_MEMORY', 'MONITOR_DEVICE_NUMBER': 1, 'NUMBER_OF_CHANNELS': 64, 'LOCATION': 1, 'WORDSIZE_IN_BYTES': 2, 'MODE_GROUP': 'ON', 'TIMEOUT_ACTION': 'NO_ACTION', 'TIMEOUT_SCRIPT_NAME': '                                                                                                                                                                ', 'DEFAULT_ACTION': 'NO_ACTION', 'DEFAULT_SCRIPT_NAME': '                                                                                                                                                                '}
+--- Dynamic: rows=1
+   {'MONITOR_GROUP_NUMBER': 1, 'MONITOR_GROUP_NAME': 'Shared Memory                           ', 'MONITOR_GROUP_OWNER': '                                        ', 'MONITOR_GROUP_COMMENT': '                                                                                ', 'MONITOR_GROUP_SECURITY': 'LOW', 'MONITOR_DEVICE': 'SHARED_MEMORY', 'MONITOR_DEVICE_NUMBER': 1, 'NUMBER_OF_CHANNELS': 64, 'LOCATION': 1, 'WORDSIZE_IN_BYTES': 2, 'MODE_GROUP': 'ON', 'TIMEOUT_ACTION': 'NO_ACTION', 'TIMEOUT_SCRIPT_NAME': '                                                                                                                                                                ', 'DEFAULT_ACTION': 'NO_ACTION', 'DEFAULT_SCRIPT_NAME': '                                                                                                                                                                '}
+--- Endurance: rows=1
+   {'MONITOR_GROUP_NUMBER': 1, 'MONITOR_GROUP_NAME': 'Shared Memory                           ', 'MONITOR_GROUP_OWNER': '                                        ', 'MONITOR_GROUP_COMMENT': '                                                                                ', 'MONITOR_GROUP_SECURITY': 'LOW', 'MONITOR_DEVICE': 'SHARED_MEMORY', 'MONITOR_DEVICE_NUMBER': 1, 'NUMBER_OF_CHANNELS': 64, 'LOCATION': 1, 'WORDSIZE_IN_BYTES': 2, 'MODE_GROUP': 'ON', 'TIMEOUT_ACTION': 'NO_ACTION', 'TIMEOUT_SCRIPT_NAME': '                                                                                                                                                                ', 'DEFAULT_ACTION': 'NO_ACTION', 'DEFAULT_SCRIPT_NAME': '                                                                                                                                                                '}
+
+########## monitor_general_admin ##########
+--- Static: rows=1
+   {'ID': 1, 'READ_NUMBER_OF_GROUPS': 1, 'AUTO_PRINT': 'OFF', 'PRINT_INTERVAL_TIME_MODE': 'MINUTES', 'GLOBAL_PRE_TRIGGER_TIME_MODE': 'SECONDS', 'GLOBAL_RECORDING_TIME_MODE': 'SECONDS', 'STORAGE_MODE': 'OFF', 'STORAGE_UPLOAD': 'ON', 'STORAGE_INTERVAL_TIME_MODE': 'SECONDS'}
+--- Dynamic: rows=1
+   {'ID': 1, 'READ_NUMBER_OF_GROUPS': 1, 'AUTO_PRINT': 'OFF', 'PRINT_INTERVAL_TIME_MODE': 'MINUTES', 'GLOBAL_PRE_TRIGGER_TIME_MODE': 'SECONDS', 'GLOBAL_RECORDING_TIME_MODE': 'SECONDS', 'STORAGE_MODE': 'OFF', 'STORAGE_UPLOAD': 'ON', 'STORAGE_INTERVAL_TIME_MODE': 'SECONDS'}
+--- Endurance: rows=1
+   {'ID': 1, 'READ_NUMBER_OF_GROUPS': 1, 'AUTO_PRINT': 'OFF', 'PRINT_INTERVAL_TIME_MODE': 'MINUTES', 'GLOBAL_PRE_TRIGGER_TIME_MODE': 'SECONDS', 'GLOBAL_RECORDING_TIME_MODE': 'SECONDS', 'STORAGE_MODE': 'OFF', 'STORAGE_UPLOAD': 'ON', 'STORAGE_INTERVAL_TIME_MODE': 'SECONDS'}
+
