@@ -1,0 +1,59 @@
+﻿
+Window | SmartBAR [Default] - SmarTEST | id= | en=False | 0,0,2020,1290
+  Window | New rig | id= | en=True | 783,576,454,139
+    Pane | Name | id= | en=True | 808,632,122,18
+    Pane |  | id=1047 | en=True | 808,656,286,26
+    Pane | OK | id=1 | en=False | 1114,628,100,28
+    Pane | Cancel | id=2 | en=True | 1114,662,100,28
+  Pane |  | id=59396 | en=False | 9,38,2002,79
+    Pane |  | id=59397 | en=False | 20,89,1991,28
+      Pane |  | id=1 | en=False | 20,91,1936,26
+      Pane | Stop | id=34985 | en=False | 1962,90,48,26
+    Pane | Standard | id=59392 | en=False | 20,64,1991,23
+    Pane | Menu Bar | id=59398 | en=False | 20,40,1991,22
+  Pane | For Help, press F1 | id=59393 | en=False | 9,1259,2002,22
+  Pane | SmartBAR Info | id=59419 | en=False | 9,117,2002,69
+    Pane | SmartBAR Info | id=23457 | en=False | 9,117,2002,70
+      Pane |  | id=65535 | en=False | 34,122,1972,54
+      Pane |  | id=65535 | en=False | 44,132,40,40
+      Pane | Select Test | id=10004 | en=False | 134,127,624,20
+      Pane | Select a test to Manage | id=10005 | en=False | 134,150,624,25
+      Pane |  | id=100006 | en=False | 1388,147,616,28
+        Pane |  | id=102 | en=False | 1430,147,574,28
+        Pane |  | id=101 | en=False | 1388,147,38,28
+      Pane |  | id=100007 | en=False | 763,147,614,28
+        Pane | newtest_2 | id=102 | en=False | 805,147,572,28
+        Pane |  | id=101 | en=False | 763,147,38,28
+      Pane | Selected Hardware: | id=100008 | en=False | 1383,127,624,50
+      Pane | Selected Test: | id=100009 | en=False | 758,127,622,50
+  Pane | SmartBAR | id=59420 | en=False | 9,186,127,1073
+    Pane | SmartBAR Window | id=23456 | en=False | 7,188,130,1071
+      Pane | Overview | id=2000 | en=False | 12,213,114,102
+      Pane | Select TEST | id=2001 | en=False | 12,321,114,102
+      Pane | Select RTFE | id=2002 | en=False | 12,423,114,102
+      Pane | Select Controllers | id=2003 | en=False | 12,525,114,102
+      Pane | Select I/O Boards | id=2004 | en=False | 12,627,114,102
+      Pane | Calibrate Controllers | id=2005 | en=False | 12,729,114,102
+      Pane | Setup Safeguarding | id=2006 | en=False | 12,831,114,102
+      Pane | Tune Controllers | id=2007 | en=False | 12,933,114,102
+      Pane | Define Spectrum | id=2008 | en=False | 12,1035,114,102
+      Pane | Operate Test | id=2009 | en=False | 12,1143,114,102
+  Pane | SmartBAR View | id=11122 | en=False | 136,186,1875,1073
+    Pane | Select Test | id= | en=False | 136,186,1875,1073
+      Pane | Rigs | id=1104 | en=False | 149,199,35,20
+      Pane | Rigs | id=1100 | en=False | 149,225,459,977
+        Pane |  | id= | en=False | 151,227,455,26
+      Pane | Create | id=1101 | en=False | 370,1208,116,31
+      Pane | Delete | id=1102 | en=False | 492,1208,116,31
+      Pane | Configurations | id=1114 | en=False | 614,199,112,20
+      Pane | Configurations | id=1110 | en=False | 614,225,459,977
+        Pane |  | id= | en=False | 616,227,455,26
+      Pane | Create | id=1111 | en=False | 835,1208,116,31
+      Pane | Delete | id=1112 | en=False | 957,1208,116,31
+      Pane | Tests | id=1124 | en=False | 1079,199,42,20
+      Pane | Tests | id=1120 | en=False | 1079,225,918,977
+        Pane |  | id= | en=False | 1081,227,914,26
+      Pane | Create | id=1121 | en=False | 1637,1208,116,31
+      Pane | Delete | id=1122 | en=False | 1759,1208,116,31
+      Pane | Load | id=1124 | en=False | 1881,1208,116,31
+nodes=57

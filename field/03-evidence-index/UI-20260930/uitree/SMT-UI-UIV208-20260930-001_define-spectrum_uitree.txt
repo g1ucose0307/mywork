@@ -1,0 +1,64 @@
+﻿
+Window | SmartBAR [Default] - SmarTEST | id= | en=True | 0,0,2020,1290
+  Pane | Define the test spectrum
+for the current test | id= | en=True | 69,1104,193,45
+  Pane |  | id=59396 | en=True | 9,38,2002,79
+    Pane |  | id=59397 | en=True | 20,89,1991,28
+      Pane |  | id=1 | en=True | 20,91,1936,26
+      Pane | Stop | id=34985 | en=True | 1962,90,48,26
+    Pane | Standard | id=59392 | en=True | 20,64,1991,23
+    Pane | Menu Bar | id=59398 | en=True | 20,40,1991,22
+  Pane | For Help, press F1 | id=59393 | en=True | 9,1259,2002,22
+  Pane | SmartBAR Info | id=59419 | en=True | 9,117,2002,69
+    Pane | SmartBAR Info | id=23457 | en=True | 9,117,2002,70
+      Pane |  | id=65535 | en=True | 34,122,1972,54
+      Pane |  | id=65535 | en=True | 44,132,40,40
+      Pane | Define Spectrum | id=10004 | en=True | 134,127,624,20
+      Pane | Add items to the spectrum | id=10005 | en=True | 134,150,624,25
+      Pane |  | id=100006 | en=True | 1388,147,616,28
+        Pane |  | id=102 | en=True | 1430,147,574,28
+        Pane |  | id=101 | en=True | 1388,147,38,28
+      Pane |  | id=100007 | en=True | 763,147,614,28
+        Pane | newtest_2 | id=102 | en=True | 805,147,572,28
+        Pane |  | id=101 | en=True | 763,147,38,28
+      Pane | Selected Hardware: | id=100008 | en=True | 1383,127,624,50
+      Pane | Selected Test: | id=100009 | en=True | 758,127,622,50
+  Pane | SmartBAR | id=59420 | en=True | 9,186,127,1073
+    Pane | SmartBAR Window | id=23456 | en=True | 7,188,130,1071
+      Pane | Overview | id=2000 | en=True | 12,213,114,102
+      Pane | Select TEST | id=2001 | en=True | 12,321,114,102
+      Pane | Select RTFE | id=2002 | en=True | 12,423,114,102
+      Pane | Select Controllers | id=2003 | en=False | 12,525,114,102
+      Pane | Select I/O Boards | id=2004 | en=False | 12,627,114,102
+      Pane | Calibrate Controllers | id=2005 | en=False | 12,729,114,102
+      Pane | Setup Safeguarding | id=2006 | en=True | 12,831,114,102
+      Pane | Tune Controllers | id=2007 | en=False | 12,933,114,102
+      Pane | Define Spectrum | id=2008 | en=True | 12,1035,114,102
+      Pane | Operate Test | id=2009 | en=False | 12,1143,114,102
+  Pane | SmartBAR View | id=11122 | en=True | 136,186,1875,1073
+    Pane | Define Spectrum | id= | en=True | 136,186,1875,1073
+      Pane | ... | id= | en=True | 149,199,1849,1047
+        Pane | And play them by step | id=1101 | en=True | 1133,199,165,20
+        Pane |  | id=12091 | en=True | 149,225,864,470
+        Pane | Conditions for:  | id=1103 | en=True | 149,706,116,20
+        Pane |  | id=1124 | en=True | 265,701,87,31
+          Pane | ControlGroup_1 | id=102 | en=True | 307,701,45,31
+          Pane |  | id=101 | en=True | 265,701,38,31
+        Pane |  | id=1124 | en=True | 352,701,661,31
+          Pane | Conditions -99999999 through 0 | id=102 | en=True | 394,701,619,31
+          Pane |  | id=101 | en=True | 352,701,38,31
+        Pane | Levels | id=1301 | en=True | 1133,701,864,31
+        Pane |  | id=12093 | en=True | 149,738,864,470
+          Pane |  | id= | en=True | 151,740,860,26
+        Pane | Add Condition | id=1211 | en=True | 564,1214,138,31
+        Pane | Delete | id=1212 | en=True | 708,1214,116,31
+        Pane | Advanced Properties | id=1305 | en=True | 830,1214,183,31
+        Pane | Add condition for the defined channels | id=1102 | en=True | 149,199,287,20
+        Pane |  | id=12092 | en=True | 1133,225,864,470
+        Pane |  | id=12095 | en=True | 1133,738,864,470
+          Pane |  | id= | en=True | 1135,740,860,26
+        Pane | Delete | id=1216 | en=True | 1692,1214,116,31
+        Pane | Add | id=1214 | en=True | 1570,1214,116,31
+        Pane | Advanced Properties | id=1306 | en=True | 1814,1214,183,31
+        Pane | > | id=1204 | en=True | 1023,701,100,31
+nodes=61
