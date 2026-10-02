@@ -6,7 +6,7 @@
 > 对应技术方案：《SmarTEST 上位机软件重构技术方案 v0.4》及其附件 A—G
 > 测试与实证基准：实验室机（`lab-test` / `DESKTOP-QIGSGG1`，Tailscale `100.100.10.122`）上的原厂安装包安装版，见《开发决策记录》DDR-001 与本文 1.7
 > 目标平台：Windows 10/11 x86_64、银河麒麟桌面操作系统 V10 SP1 x86_64
-> 文档状态：首版。总体设计、第 4 章数据设计（领域模型与旧库映射、交换包、迁移设计）、第 7 章界面体系设计（7.0~7.3、7.6、7.8）为本版冻结候选；逐页界面设计、模块内部详设、协议字段、迁移字段字典等随原版取证与反编译定位结果按批次滚动填充（见 1.5 与第 18 章）。
+> 文档状态：首版。总体设计、第 3 章接口设计（服务划分与命令目录）、第 4 章数据设计（领域模型与旧库映射、交换包、迁移设计）、第 7 章界面体系设计（7.0~7.3、7.6、7.8）为本版冻结候选；逐页界面设计、模块内部详设、协议字段、迁移字段字典等随原版取证与反编译定位结果按批次滚动填充（见 1.5 与第 18 章）。
 
 本文件是《SmarTEST 上位机软件重构技术方案 v0.4》（下称“技术方案”）的下一层设计文件。技术方案回答“建设什么、为什么这样建设、按什么标准验收”；本文件回答“如何设计、由哪些部件承载、接口与数据形态是什么、关键流程如何实现、哪些内容已可冻结、哪些必须等待取证”。本文档不改变技术方案已确立的技术路线、模块边界、承诺边界与验收口径；如有冲突，以技术方案正文和第 9.0 节为准，并按下文 1.5 的变更控制处理。
 
@@ -273,30 +273,126 @@
 
 ---
 
-## 3 模块划分与接口设计（框架）
+## 3 模块划分与接口设计
 
-> 本章为框架稿：接口总则、契约形态与编号规划先行确立；具体消息与服务清单随第 5—12 章的设计展开滚动补全（附件 H），并以技术方案 3.2.2、3.2.3 为上位约束。
+> 本章 V0.1 展开：接口总则（3.1）、服务划分与命名（3.2）、命令模型与首批命令目录（3.3）、事件与通知模型（3.4）、会话与幂等（3.5）、版本兼容策略（3.6）。消息清单逐条登记于附件 H；命令目录随第 5—12 章与 UI 走查结果滚动补齐。上位约束：技术方案 3.2.2、3.2.3。
 
 ### 3.1 接口设计总则
-- 契约优先：所有跨模块交互以版本化 Protobuf 契约定义，禁止以数据库表、界面文字或文件路径作为跨模块业务键。
-- 命令与事件分离：同步语义使用命令/查询（带结果），异步状态使用事件（带关联标识）。
-- 版本策略：契约带版本号，向后兼容扩展；破坏性变更走变更控制。
-- 错误模型：稳定错误码 + 分类（拒绝/超时/依赖不可用/内部错误）+ 可操作诊断信息（引用需求分析 IF-004）。
 
-### 3.2 模块间服务与消息（待展开）
-规划：`SVC-*`（服务定义）、`MSG-*`（消息）、`CMD-*`（命令）、`EVT-*`（事件）、`Q-*`（查询）；按模块对（Desktop↔Host、Host↔Gateway、Host↔Data、Host↔Platform、Data↔Platform 等）组织。
+| 编号 | 规则 | 说明 |
+|---|---|---|
+| IR-01 | 契约优先 | 所有跨模块交互以版本化 Protobuf 契约定义；禁止以数据库表、界面文字或文件路径作为跨模块业务键 |
+| IR-02 | 命令与事件分离 | 同步语义用命令/查询（带结果）；异步状态用事件（带关联标识）；两者共用标识体系 |
+| IR-03 | 稳定标识 | 命令、事件、对象、状态、权限、错误码均用不随语言变化的稳定 ID（DP-01） |
+| IR-04 | 单位与量纲随值传输 | 数值载荷携带单位与量纲；“未填写/0/不可用/继承默认”四态可区分（BR-011） |
+| IR-05 | 版本策略 | 契约带版本号，同主版本内向后兼容扩展；破坏性变更走变更控制（3.6） |
+| IR-06 | 错误模型 | 稳定错误码 + 分类（拒绝/超时/依赖不可用/内部错误/未知）+ 受影响对象 + 可操作诊断（需求分析 IF-004） |
+| IR-07 | 幂等约束 | 查询幂等；改变设备状态的命令非幂等，需要幂等键与重复抑制；重连后不得自动重放（FR-CON-008） |
+| IR-08 | 安全与审计 | 每条命令携带用户会话与关联标识；执行时重新鉴权（FR-RUN-003）；结果进入审计时间线（FR-RUN-009） |
+| IR-09 | 可观测性 | 接口调用具有耗时、重试、超时、错误码与关联标识，可被诊断包汇总（FR-LOG-002） |
+| IR-10 | 可测试性 | 契约支持契约测试、仿真器替换、样本回放（第 16 章） |
 
-### 3.3 命令模型与命令目录（待展开）
-规划：每条命令记录命令 ID、显示资源键、参数与单位、权限要求、前置状态（连接/运行/数据/安全）、幂等性、高风险管理属性、审计要求。命令目录与第 5 章门禁矩阵、附件 A 用例编号对应。
+### 3.2 服务划分与消息命名
 
-### 3.4 事件与通知模型（待展开）
-规划：事件码、级别（信息/警告/严重/Failsafe）、来源组件、对象与关联标识、可确认性、优先级通道（关键事件独立通道）。
+接口按模块边界分组，每个服务组对应一个 Protobuf package（`smartest.<组>.v1`），传输默认为 gRPC（ADR-002；麒麟不可用时仅替换传输适配器）。
 
-### 3.5 会话、关联标识与幂等（待展开）
-规划：会话标识、命令关联 ID、全链路审计关联（需求分析 FR-RUN-009、FR-LOG-002）；非幂等命令的防重复机制。
+| 服务组 | 提供方 → 消费方 | 主要服务（首批） | 对应章节 |
+|---|---|---|---|
+| `SVC.APP` | Host → Desktop | SessionService（登录/退出/会话）、AppInfoService（版本/平台/语言） | 7、8、12 |
+| `SVC.CAT` | Host → Desktop | CatalogQuery（Rig/Config/Test 浏览）、TestManage（新建/复制/删除/归档）、TestLifecycle（验证/发布/版本） | 8、11 |
+| `SVC.HW` | Host → Desktop | HardwareTreeQuery、Mapping（控制组/I-O 映射）、ChannelConfig | 8、9 |
+| `SVC.CAL` | Host → Desktop | CalibrationConfig、CalibrationApply（回写/回读）、CalibrationHistory | 6、8 |
+| `SVC.SAFE` | Host → Desktop | SafeguardingConfig、SafetyGateQuery（门禁状态与原因）、FailsafeQuery | 5、6、8 |
+| `SVC.SPEC` | Host → Desktop | SpectrumEdit（三类谱）、SpectrumValidate、SpectrumPreview | 8、11 |
+| `SVC.RUN` | Host → Desktop | CommandService（Startup/Start/Step/Hold/Continue/Stop/Shutdown）、StateQuery、GateQuery | 5、8、9 |
+| `SVC.CON` | Gateway → Host | DiscoveryService、ConnectService、DeviceModelQuery（硬件树/身份/版本）、SessionState | 9 |
+| `SVC.DATA` | Data Service → Host/Desktop | Repository（对象读写）、MigrationService、ExportService、IntegrityService | 11 |
+| `SVC.DAQ` | DAQ → Host/Desktop | TimeSessionQuery、DownloadService、SampleIntegrity | 10 |
+| `SVC.PLAT` | Platform → 全体 | IdentityService、AuditService、ConfigService、LanguagePackService、ComponentRegistry | 12 |
+| `SVC.DIAG` | 全体 → Platform/Desktop | HealthService、LogQuery、DiagnosticPackage | 16 |
 
-### 3.6 接口版本兼容策略（待展开）
-规划：契约版本、设备协议适配器版本、数据 Schema 版本三者的对应关系与兼容规则。
+**命名约定**：服务 `SVC.<组>.<对象>Service`；消息 `MSG.<组>.<对象>.<Request|Response|Event>`；字段与枚举使用英文稳定名；资源键与显示文本分离（IR-03）。
+
+### 3.3 命令模型与首批命令目录
+
+**命令封套（示意字段，正式以 Protobuf 定义为准）**：
+
+| 字段 | 含义 |
+|---|---|
+| `command_id` | 稳定命令 ID（`CMD.<域>.<动作>`） |
+| `correlation_id` | 全链路关联标识（命令→网关事务→设备确认→审计） |
+| `user_session_id` / `user` | 发起用户与会话 |
+| `test_context` | Rig/Configuration/Test 标识与版本 |
+| `target` | 对象引用（控制器/通道/设备等，稳定 ID） |
+| `parameters` | 类型化参数（含单位、量纲、精度） |
+| `expected_state` | 预期前置状态（连接/运行/数据/安全） |
+| `risk_class` | 风险等级（普通/高风险/维护例外，见第 5 章） |
+| `idempotency_key` | 非幂等命令的幂等键（IR-07） |
+
+**结果模型**：`接受/进行中/已完成/被拒绝/超时/状态未知`；完成必须以设备确认或有效状态反馈为依据（DP-08）；超时不得假定成功或失败（FR-RUN-007）。
+
+**首批命令目录（证据驱动；来源：UI 走查菜单/对话框与需求分析）**：
+
+| 命令 ID | 名称（资源键） | 参数 | 前置状态 | 幂等 | 风险 | 证据状态 |
+|---|---|---|---|---|---|---|
+| `CMD.APP.Login` / `Logout` / `ChangeUser` | 登录/注销/切换用户 | 凭据/用户 | — | 是 | 普通 | 草案（菜单实测） |
+| `CMD.APP.ImportSettings` | 导入设置 | 文件/来源 | — | 是 | 普通 | 草案（菜单实测） |
+| `CMD.APP.ExportSettings` | 导出设置 | 目标 | — | 是 | 普通 | 草案（菜单实测） |
+| `CMD.APP.StartHost` | 启动 Host | 测试上下文 | 测试已加载 | 否 | 普通 | 草案 |
+| `CMD.CAT.CreateRig` / `CreateConfiguration` / `CreateTest` | 新建对象 | 名称/归属/类型/模板 | 权限 | 否 | 普通 | 草案（对话框实测：OK 依赖名称） |
+| `CMD.CAT.CopyTest` | 复制测试 | 复制选项集合 | 权限 | 否 | 普通 | 接口预留（对话框待采） |
+| `CMD.CAT.LoadTest` | 加载测试 | Test 标识 | — | 是 | 普通 | 草案（实测：进度框→Selected Test→导航解锁） |
+| `CMD.CAT.ActivateTest` | 激活测试 | Test | 已加载 | 否 | 高风险（影响运行上下文） | 草案 |
+| `CMD.CAT.Delete` / `DeleteAll` | 删除 | 目标对象 | 权限/无引用 | 否 | 高风险 | 草案（实测引用保护："Delete included configuration(s) first"） |
+| `CMD.CAT.SaveAsTemplate` | 另存为模板 | 目标模板库 | 权限 | 否 | 普通 | 草案 |
+| `CMD.CON.Discover` | 发现设备 | 网卡/参数 | — | 是 | 普通 | 接口预留（触发入口待确认） |
+| `CMD.CON.Connect` / `Disconnect` | 连接/断开 | 设备标识 | 已发现 | 否 | 高风险（建立控制通道） | 草案（Connect 按钮实测） |
+| `CMD.RUN.Startup` / `Start` / `Step` / `Hold` / `Continue` / `Stop` / `Shutdown` | 运行控制 | 目标/范围 | 门禁矩阵 | 否 | 高风险 | 接口预留（待联机取证） |
+
+> 说明：命令目录是**接口预留清单**，不代表行为已取证；各命令的门禁矩阵与结果契约在第 5 章与附件 C 中细化。UI 实测支持的命令进入“草案”，行为形态已冻结、参数与结果待联机复核。
+
+### 3.4 事件与通知模型
+
+**事件封套（示意字段）**：`event_id`、`event_code`（`EVT.<域>.<序号>`）、`severity`（Info/Warning/Severe/Failsafe）、`source`（模块/设备）、`object_refs`、`values`（含单位）、`timestamp_source` + `timestamp_local`、`correlation_id`、`ack_state`。
+
+**首批事件目录（草案）**：
+
+| 事件码 | 含义 | 级别 | 来源 | 备注 |
+|---|---|---|---|---|
+| `EVT.APP.Started` / `Exited` | 应用启动/退出 | Info | Desktop/Host | 版本与构建标识随行 |
+| `EVT.CAT.Loaded` / `Published` / `ValidationFailed` | 测试加载/发布/验证失败 | Info/Info/Warning | Host | 与 `CMD.CAT.*` 关联 |
+| `EVT.CON.Discovered` / `Connected` / `Disconnected` / `Degraded` | 设备发现/连接/断开/降级 | Info/Warning | Gateway | 会话标识随行 |
+| `EVT.CON.DeviceAlert` | 设备告警（含设备侧 GLOBAL ALERT） | 按设备级别 | Gateway | 实测样本：`GLOBAL ALERT from RTFE: <name>`（内容为磁盘/配置错误）；新版统一为事件码 + 结构化载荷 |
+| `EVT.RUN.StateChanged` / `GateBlocked` / `FailsafeEntered` | 运行状态变化/门禁阻断/Failsafe | Info/Warning/Severe | Host | 进第一视觉层级（UI-022） |
+| `EVT.DATA.SessionListed` / `DownloadProgress` / `DownloadCompleted` / `ExportFailed` | 数据会话与下载导出 | Info/Info/Info/Warning | DAQ/Data | 任务取消与部分结果处置（UI-042） |
+| `EVT.PLAT.LanguageChanged` / `UserSessionExpired` / `ServiceUnhealthy` | 平台事件 | Info/Warning | Platform | 语言切换不重置业务状态（I18N-013） |
+
+**投递语义**：至少一次投递 + 按 `event_id` 去重；同一对象的状态事件按序号有序；关键事件（Failsafe/断线/状态未知）走独立高优先级通道，不与趋势/下载数据共用无界队列（技术方案 3.1.2 可靠性规则）。告警确认不删除事实（FR-MON-007）。
+
+### 3.5 会话、关联标识与幂等
+
+| 标识 | 范围 | 生成方 | 用途 |
+|---|---|---|---|
+| `user_session_id` | 用户登录会话 | Platform | 鉴权、审计、超时策略 |
+| `ui_session_id` | Desktop 运行实例 | Desktop | 多窗口/多工作站区分 |
+| `device_session_id` | 单设备连接会话 | Gateway | 会话隔离；禁止跨会话确认/重发 |
+| `command_id` | 命令定义 | 契约 | 稳定命令身份 |
+| `correlation_id` | 单次命令执行 | Host | 全链路关联（命令→网关事务→设备确认→审计） |
+| `task_id` | 长任务（下载/导出/迁移/备份） | Data/DAQ | 进度、取消、终态与部分结果 |
+
+**幂等规则**：非幂等命令（Start/Step/写参数/标定回写等）需携带 `idempotency_key`（= `command_id` + `target` + 参数哈希）；重复提交在抑制窗口内返回既有结果，不重复下发；断线重连后**不得自动重放**（FR-CON-008），需人工确认的操作用显式提示。审计以 `correlation_id` 串联（FR-RUN-009、FR-LOG-002）。
+
+### 3.6 接口版本兼容策略
+
+| 版本轴 | 载体 | 规则 |
+|---|---|---|
+| 契约版本 | Protobuf package `…vN` 与消息字段号 | 同主版本只增不改；删除/改义走新主版本与变更控制 |
+| 传输绑定 | gRPC 或替换适配器 | 契约不变；仅替换传输实现（ADR-002） |
+| 设备协议适配器版本 | Gateway 内部 | 与目标兼容组合矩阵对应；未取证组合不启用 |
+| 数据 Schema 版本 | 中央库/交换包（第 4 章） | 升级可回退；版本随对象与文件登记 |
+| 产品版本 | 安装包/构建标识 | MAINT-005；与契约/数据版本对照表随发布维护 |
+
+未知字段、未知消息与未知版本必须安全拒绝或忽略并记录（IF-003）；兼容性变化随发布说明登记（MAINT-024）。
 
 ---
 
@@ -801,4 +897,4 @@ Desktop 内部多语言模块是固定组成（7.1）；语言包格式、资源
 
 | 版本 | 日期 | 内容 | 状态 |
 |---|---|---|---|
-| V0.1 | 2026-09-30 | 建立文档框架；完成文档说明、设计总则与总体设计（第 1—2 章）起草；第 3—18 章与附件 H—M 列框架；增补 1.7 测试与实证基准（DDR-001）；第 4 章展开为可评审稿（领域模型与旧库映射、交换包、迁移设计）；第 7 章展开界面体系设计（7.0 离线方法与分级、7.1~7.3、7.6、7.8），并产出《界面盘点走查清单》与《三类 test.db 模板结构分析》 | 框架稿 |
+| V0.1 | 2026-09-30 | 建立文档框架；完成文档说明、设计总则与总体设计（第 1—2 章）起草；第 3—18 章与附件 H—M 列框架；增补 1.7 测试与实证基准（DDR-001）；第 4 章展开为可评审稿（领域模型与旧库映射、交换包、迁移设计）；第 7 章展开界面体系设计（7.0 离线方法与分级、7.1~7.3、7.6、7.8）；第 3 章展开（接口总则、服务划分、命令目录、事件模型、会话与幂等、版本策略）；产出《界面盘点走查清单》《附件J 逐界面详细设计登记（工作稿）》《三类 test.db 模板结构分析》 | 框架稿 |
