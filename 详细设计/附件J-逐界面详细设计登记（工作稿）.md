@@ -33,7 +33,7 @@
 | Window 菜单（已确认） | Close All / Cascade / Next / Prev |
 | Tools / Network / Help | **待补采**（本次会话菜单点击命中不稳定；Network 菜单与工具条 “Broadcast Settings” 按钮预计相关） |
 | 工具栏 | 含 Broadcast Settings 按钮（悬停提示已见）；左侧第一组为文件/编辑类图标；右上 Stop（id=34985） |
-| 命令映射 | 菜单项 → 稳定命令 ID 草案：`CMD.APP.ChangeUser`、`CMD.APP.Login`、`CMD.APP.Logout`、`CMD.APP.OperatorWindow`、`CMD.APP.Properties`、`CMD.APP.ImportSettings`、`CMD.APP.ExportSettings`、`CMD.APP.LoadTest`、`CMD.APP.ActivateTest`、`CMD.APP.StartHost`、`CMD.APP.Delete`、`CMD.APP.DeleteAll`、`CMD.APP.SaveAsTemplate`、`CMD.APP.ShortcutToDesktop`、`CMD.APP.Exit`；View 组 `CMD.VIEW.*`；Window 组 `CMD.WIN.*` |
+| 命令映射 | 菜单项 → 稳定命令 ID（引用《详细设计》3.3 命令目录，唯一权威）：`CMD.APP.ChangeUser`、`CMD.APP.Login`、`CMD.APP.Logout`、`CMD.APP.OperatorWindow`、`CMD.APP.Properties`、`CMD.APP.ImportSettings`、`CMD.APP.ExportSettings`、`CMD.APP.StartHost`、`CMD.APP.SaveAsTemplate`、`CMD.APP.ShortcutToDesktop`、`CMD.APP.Exit`；**目录/测试生命周期类统一用 `CMD.CAT.*`**：`CMD.CAT.LoadTest`、`CMD.CAT.ActivateTest`、`CMD.CAT.Delete`、`CMD.CAT.DeleteAll`；View 组 `CMD.VIEW.*`；Window 组 `CMD.WIN.*`（旧草案 `CMD.APP.LoadTest/ActivateTest/Delete/DeleteAll` 作废，见详设 3.3 评审整改） |
 | 证据 | `SMT-UI-UIV102-20260930-001/101_menu-component`、`-102_menu-view`、`-103_menu-window` |
 | 动态待验证 | Tools/Network/Help 菜单内容；工具栏按钮全集与快捷键 |
 
