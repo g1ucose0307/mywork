@@ -97,7 +97,8 @@
 | 进入条件 | 已加载测试（离线可进入） |
 | 界面元素 | 横幅 “Setup Safeguarding / Select a controller to setup safeguarding”；左侧列表（id=59648 @149,199,460,1047，通道/控制器列表）；右侧参数区（实测空表状态，见 9 月业务取证） |
 | 提示 | 悬停导航项提示 “Setup the safetly limits for the current test”（原文拼写 “safetly”） |
-| 证据 | `SMT-UI-UIV206-20260930-001`；业务取证 `evidence/BR-SG-002`（参数表为空） |
+| 证据 | `SMT-UI-UIV206-20260930-001`；业务取证 `evidence/BR-SG-002`（参数表为空）；**`SMT-UI-UIV206-20261007-001`（带数据）** |
+| 已观察（2026-10-07 带数据） | 左：`ControlGroup_1`（复选）→ Controllers：`CH_1`；右上：`Selected Controller: CH_1`，`Safeguarding Parameters` 表（Name=CH_1、Controller type=Pseudo）；右下：`Controller Signals` 分区；按钮 `Advanced properties`（打开通道属性对话框，见 UIV-403） |
 | 动态待验证 | 参数列全量、Persistence/Hysteresis 字段、完整性检查与 Startup 门禁联动 |
 
 ### UIV-208 Define Spectrum
@@ -107,6 +108,22 @@
 | 进入条件 | 已加载测试（离线可进入） |
 | 界面元素 | 页面已采集（`SMT-UI-UIV208-20260930-001`）；具体编辑区控件见该证据 |
 | 动态待验证 | 三类谱的编辑结构与校验（Static/Dynamic/Endurance） |
+
+### UIV-209 Define Dynamic Spectrum（动态谱）
+
+**① 原版证据（证据：`SMT-UI-UIV209-20261007-001`，带数据）**
+
+| 项 | 内容 |
+|---|---|
+| 进入条件 | 已加载 **Dynamic 型**测试（离线可进入） |
+| 布局 | 左：「Add condition for the defined channels」树（`ControlSystem`→`ControlGroup_1`→`Conditions`→`Conditions -99999999 through 0`）；左下：「Conditions for: …」表（列 Name / Ch 1；行 `rest_condition`=0 [kN]、`Condition_0`=0 [kN]）；右：「And play them by step」树（`TestSpectrum`→`Level_1`→`Sequence_1`→`Level_0`→`Instruction_1`）；右下：`Levels` 表（列 Name / Level number / Number of blocks；行 Level_1(1,1)、Level_0(0,1)） |
+| 操作 | 左区：`Add Condition` / `Delete` / `Advanced Properties`；右区：`Add` / `Delete` / `Advanced Properties` |
+| 数据模型（页面可见） | 条件子节 `ConditionSubSection` 层次与首尾条件号；保留条件 `rest_condition`；层次 `Level_1/Level_0`、序列 `Sequence_1`、指令 `Instruction_1` |
+| 动态待验证 | 编辑/校验/保存行为；Static/Endurance 型的页面差异（需对应测试样本，见 **UIV-208/411 缺口**） |
+
+**② 新版设计（设计草案）**：按《样板_新建Rig》模板 A 展开（页面契约）；布局与命令待 7.4 阶段细化。
+
+**③ 验证规则**：条件/序列/层次增删改 → 保存 → 重载一致性；与 test.db 的 `SpectrumCondition`/`InstructionBlock` 等表做映射对账（见 4.2.2）。
 
 ---
 
@@ -160,13 +177,125 @@
 
 ---
 
-## J.4 登记进度与下一步
+### UIV-506 导入/导出设置对话框
+
+**① 原版证据（`SMT-UI-UIV506-20261007-001/002`）**
+
+| 项 | 内容 |
+|---|---|
+| 入口 | 菜单 `Component → Import Settings / Export Settings`（菜单全项见 `SMT-UI-UIV102-20261007-001`） |
+| Import | 系统文件打开对话框（`文件名(N):` + `Parameter Files (*.par)` + 打开/取消 + Shell 导航）；证据中其背后为当前选中对象的属性对话框（ConditionSubSection） |
+| Export | 系统保存对话框（`文件名:` + `保存类型:` + 保存(S)/取消） |
+| 待验证 | 导入/导出范围（当前对象 vs 全局）、冲突/合并处理、`.par` 文件内容格式 |
+
+**② 新版设计（草案）**：导入/导出走稳定标识（ADR-006），文件格式与合并策略另立契约（与 TBD-007 样本联动）。
+
+**③ 验证规则**：导出→导入往返一致；非法文件拒绝且不产生部分写入。
+
+---
+
+## J.5 配置与编辑器
+
+### UIV-403 通道属性页（控制器/通道属性对话框）
+
+**① 原版证据（`SMT-UI-UIV403-20261007-001~004`）**
+
+| 项 | 内容 |
+|---|---|
+| 窗口 | 模态：`SmarTEST.<test>.<group>.<channel> Properties`（461×511；Tab 控件 id=1051） |
+| Tab General | `Name`=CH_1；`Type`=Control Channel；`Owner`（空）；`Comment`（空）；`Sequence nr.`=1；`Controller type`=Pseudo（下拉）；`In service`=On（下拉）；`Address`=`10-30-208-200:7000.CONTROL_SYSTEM:1.CONTROL_GROUP:1.SINGLE_MODE_CONTROL_CHANNEL:1`；`Browser Type`=Control Channel；按钮 `Auto Apply`（复选）/`OK`/`Cancel`/`Apply` |
+| Tab Execution Control | `Channel state`=Off（禁用）；`Integrator active`=Yes（禁用）；`Static value` 0 [kN]；`Amplitude` 0 [kN]；`Frequency` 0.3 [Hz]；`Phase shift` 0 [deg]；`Waveform`=Sine；`Rwf file name`；`Control method`=Cycle；`# of cycles`=10000；`Duration` 0:0:0:0；`Sweep end frequency` 1 [Hz] 等（130 节点） |
+| Tab Channel Control | `Max./Min. channel range (f)`、`Dimension (f)`、`Max./Min. working range (f)` 等（131 节点） |
+| Tab Tuning | `Special Function`：`Special Function Active`=Off 等（74 节点） |
+| 动态待验证 | 字段取值范围/联动/校验；`Apply` 与 `Auto Apply` 语义；写入落点（test.db/MDB） |
+
+**② 新版设计（草案）**：字段级清单进入附件 I；页面按模板 A 展开。
+
+**③ 验证规则**：逐字段往返一致（保存→重载）；与 UIV-206 参数表联动一致。
+
+### UIV-411 静态谱编辑页 —— 缺口
+
+未单独取证（当前样本 `newtest_2` 为 Dynamic 型）；预期结构与 UIV-209 同族。**需静态型测试样本**（离线可造，属受控写入，待批次安排）。
+
+### UIV-412 谱条件/子节与谱级属性
+
+**① 原版证据（`SMT-UI-UIV412-20261007-001~003`）**
+
+| 项 | 内容 |
+|---|---|
+| Spectrum Advanced Properties | 谱级属性对话框（证据 `...-001`，60 节点；字段清单见 uitree） |
+| Execute command / New condition | 对话框「Execute command New condi…」Tab General：`Condition Number`=0（数字微调）；按钮 `Auto Apply`/`OK`/`Cancel`/`Apply`（证据 `...-002`） |
+| ConditionSubSection 属性 | `Name`=Conditions -99999999 through 0；`Type`=ConditionSubSection；`Comment`="Setpoint conditions for group Conditions"；`Sequence nr.`=1；`Number of conditions in subsection`=2；`First condition number`=-99999999；`Last condition number`=0；`Address`=…`CONDITION_GROUP:1.ConditionSubSection:1`；`Browser Type`=ConditionSubSection（证据 `...-003`） |
+| 待验证 | 条件新增/编辑的保存行为；值域与校验；与 `rest_condition(-99999999)` 保留值的交互 |
+
+**② 新版设计（草案）**：条件/子节字段进入附件 I（与 4.2 领域对象对齐）。
+
+**③ 验证规则**：条件增删改→保存→重载相等；保留条件不被误改。
+
+---
+
+## J.6 运行与监视
+
+### UIV-601 Operator Window（FCSOP）
+
+**① 原版证据（`SMT-UI-UIV601-20261007-001`）**
+
+| 项 | 内容 |
+|---|---|
+| 入口 | 菜单 `Component → Operator Window`（另有 `Edit Operator Window`） |
+| 离线行为 | 可打开独立窗口 `Operator window [SmarTEST.<test>.<group>.<conditions>]`；**离线内容为空壳**（无数据区域渲染）；关闭不影响主机 |
+| 待验证 | 联机后的数据绑定、刷新、命令与权限（依赖联机（TBD-009）与样本（TBD-008）） |
+
+**② 新版设计（草案）**：占位（迁移范围待 TBD-008）。
+
+**③ 验证规则**：联机后逐项对照 UIV-301（监视内容）。
+
+---
+
+## J.7 服务与工具
+
+### UIV-704 Security 权限管理界面
+
+**① 原版证据（`SMT-UI-UIV704-20261007-001`）**：工具 `SmarTEST Tools\SecurityServer.exe` 启动后为「Security Server Console」（653×449 #32770）：Tab（id=1020）+ 用户/会话列表（List2 id=1001）+ 标签「Number of online users:」+ 按钮 `View Log File` / `Login...` / `Logout`（禁用）。**待验证**：用户/角色编辑入口、登录认证流程、与 `Users.ini`/`Roles.ini` 的关系（对照 DEC-006：新方案重建，不沿用）。
+
+### UIV-705 导出工具与插件界面
+
+**① 原版证据（文件级）**：`SmarTEST Export Tool\` 为 **Excel 模板式**工具：`SmarTEST_Export_Tool.xltm`（527,258 B）+ `mapping.tpl`（321 B）+ `parameters.tpl`（5,587 B）+ `SQLite3VB.dll`（372,736 B）。UI 未采（需 Excel 打开 xltm）。**待验证**：模板宏与数据库的交互、导出物格式（对应 TBD-015）。
+
+### UIV-706 诊断包生成工具
+
+**① 原版证据（`SMT-UI-UIV706-20261007-001`）**：工具 `SmarTEST Tools\AcsDump.exe` 启动后为「Acs Dump - Untitled」（1920×1017）：菜单栏 + `Items` 列表区（id=59422）+ `Ready` 状态栏（id=59393）。**待验证**：导入来源（诊断符号）、导出内容与格式、与日志/诊断包设计（16.3）的对应。
+
+### UIV-701 Data 服务界面 / UIV-703 Backup 备份工具 —— 缺口
+
+- `DataViewer\` 目录**为空**（未找到可执行/界面）；
+- Backup 未找到独立界面；仅服务 `SmarTESTBackupServer.exe`（TCP 5924，见证据包 `E-03-20261007-ports`）。
+
+两项均登记为**界面缺口**（原版可能仅提供命令行/服务语义），待与甲方确认验收口径。
+
+### 附件 G 外发现：SMC Proxy Manager
+
+工具 `SMC Proxy Manager\SmcProxyManager.exe`（控制台窗口，证据 `SMT-UI-EXTRA-SmcProxyManager-20261007-001`）**不在附件 G 的 52 项清单内**——登记为附件 G 更新候选（UIV-70x 待分配）。
+
+---
+
+## J.8 登记进度与下一步
 
 | 批次 | 已完成登记 | 待补 |
 |---|---|---|
-| 1 | UIV-101/102/103/104/105/201/202/206/208/501/502/503/507 | Tools/Network/Help 菜单转录；状态栏动态；UIV-504（复制）、505（发布/验证）、506（导入/导出）入口与内容 |
-| 2 | — | UIV-203/204/205/207/401~413（需解锁路径或健康联机） |
-| 3 | — | UIV-210/301~307（监视与运行，需联机） |
-| 4 | — | UIV-601~603（画面样本）、701~706（服务与工具） |
+| 1（2026-09-30） | UIV-101/102/103/104/105/201/202/206/208/501/502/503/507 | Tools/Network/Help 菜单转录；状态栏动态 |
+| 2（2026-10-07） | **UIV-209、403、412、506、601、704、705、706**（本批新增）；UIV-206 补带数据证据 | UIV-411（需静态测试样本）、UIV-701/703（未找到独立界面）、UIV-705 的 UI（需 Excel 打开 xltm）、SmcProxyManager 编号分配 |
+| 3 | — | UIV-203/204/205/207/210/401/402/404~410/413（需解锁路径或健康联机） |
+| 4 | — | UIV-301~307（监视与运行，需联机） |
+| 5 | — | UIV-602/603（画面样本，需 TBD-008） |
+
+**本批小结（2026-10-07）**：登录后加载 `newtest_2`（Dynamic）→ 采集 Safeguarding、Define Spectrum、通道属性 4 个选项卡、谱条件/子节属性、导入/导出、Operator Window；并启动 3 个工具（Security Server Console / Acs Dump / SmcProxyManager）取证。证据包 `E-04-20261007-uiwalk2`（46 文件）。
+
+**本批新增发现**：
+1. 通道属性对话框名含完整对象路径（`<test>.<group>.<channel>`），地址串可到叶节点（`...SINGLE_MODE_CONTROL_CHANNEL:1`）；
+2. 谱条件子节属性含首/末条件号与条件数量——可作为 DBDD 字段来源；
+3. `SMC Proxy Manager` 不在附件 G 的 52 项清单内（需补登记候选）；
+4. `SmarTEST Export Tool` 为 Excel 模板（`SmarTEST_Export_Tool.xltm` + `mapping.tpl`/`parameters.tpl` + `SQLite3VB.dll`）；
+5. `DataViewer` 目录为空、Backup 无独立界面 —— 二者作为缺口登记。
 
 > 说明：本稿只登记证据支持的内容；未列字段不是“不存在”，而是“待验证”。新增/变更界面条目时先更新技术方案附件 G，再回填本附件（保持编号继承，见详设 1.5）。
