@@ -15,7 +15,7 @@
 | 注册表 | `HKLM\SOFTWARE\WOW6432Node\FCS Control Systems\SmarTEST`：ProductKey `5167-6019-6D75`、SmarTESTKey `0000-188E-84D4`、SmartBAR Broadcast `10.13.31.255`、TestExplorer Broadcast `10.30.255.255`、DB `\\DESKTOP-QIGSGG1\SmarTESTDB\SmarTEST.mdb` |
 | 共享 | `SmarTESTDB` → `C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Database`；`FcsTests` → `C:\FcsTests` |
 | 安装目录外数据 | `C:\ProgramData\Moog\AeroTEST` 65 文件（Bootmodules：RTFE.iso 270 MB、SMC-H1/M4.iso、TCU/MCU/GPIOU/BCU `*.opk`）；`C:\FcsTests` 78 文件；`C:\SmarTESTDB` 不存在 |
-| 交互桌面会话 | **无**（无 explorer、无登录用户）→ UI 走查需先登录桌面 |
+| 交互桌面会话 | **2026-09-30 采集时无**（无 explorer、无登录用户）；**2026-10-07 复查：存在已登录的 Administrator 桌面会话**（UI 走查与两轮实验均在其上执行）——以复查为准 |
 
 ## 采集状态表
 
@@ -40,4 +40,4 @@
 
 1. 本轮为**预采集**，不替代正式冻结；E-02/E-03 的完整哈希与 WebView2 排除说明见 `A-environment-freeze-inventory_20260930.txt`。
 2. 证据目录与交付目录物理分离：如后续导出原始证据（截图/录屏/镜像），按方案 §8.1 落在交付目录之外。
-3. UI 走查（界面盘点清单第 1 批）前置条件：机器需有已登录的交互桌面会话。
+3. UI 走查（界面盘点清单第 1 批）前置条件：机器需有已登录的交互桌面会话（**已于 2026-10-07 满足并复查登记**）。
