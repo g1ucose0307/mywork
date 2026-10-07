@@ -213,9 +213,24 @@
 
 **③ 验证规则**：逐字段往返一致（保存→重载）；与 UIV-206 参数表联动一致。
 
-### UIV-411 静态谱编辑页 —— 缺口
+### UIV-411 静态谱编辑页
 
-未单独取证（当前样本 `newtest_2` 为 Dynamic 型）；预期结构与 UIV-209 同族。**需静态型测试样本**（离线可造，属受控写入，待批次安排）。
+**① 原版证据（`SMT-UI-UIV411-20261007-001`，静态样本 `de_static1`）**
+
+| 项 | 内容 |
+|---|---|
+| 样本制备 | 用向导新建 Static 型测试（Template=Static，源目录 `…\TestTemplates\Static`，新建 `C:\FcsTests\DE_STATIC1`）；创建后名称在界面显示为 `de_static1`（小写） |
+| 进入条件 | 已加载 **Static 型**测试（离线可进入） |
+| 布局 | 左栏上下两个区间：**`up_range`** 与 **`down_range`**，各含表（列 Name / Factor (group 1)；行 `Step`=0 [%Ref]）与按钮 `Advanced Properties`/`Delete`/`Add`；右栏：`Condition Info` 树（`ControlSystem`→`ControlGroup_1`→`Conditions`→`Conditions -99999999 through 0`→`CH_1`（F8）） |
+| 与 Dynamic 对比 | Static 无 `Sequence`/`Instruction` 层级，只有 `up_range`/`down_range` + `Factor`；Dynamic 为 `Level/Sequence/Instruction` 层级（见 UIV-209） |
+| 与 test.db 映射 | 对应 4.2.2 分析结论：Static = `Level_1`+`StaticTestRange`、指令 `up_range`/`down_range` |
+| 动态待验证 | 区间/步编辑与校验、`Advanced Properties` 内容（同族对话框）、保存与重载一致性 |
+
+**② 新版设计（设计草案）**：与 UIV-209 共用页面模板，按测试类型分支渲染（Static/Dynamic/Endurance）。
+
+**③ 验证规则**：三类测试各建一份样本跑同一用例集；类型差异（谱结构、字段集）逐项对照。
+
+> 样本处理：静态样本为**受控写入实验**——前置快照 `SmarTEST_before_static.mdb`（哈希 `0D44DD7C…2CF53`）→ 新建/加载/采集 → 关闭应用回滚（哈希校验一致）+ 删除 `C:\FcsTests\DE_STATIC1`。证据包 `E-05-20261007-static-sample`（19 文件）。
 
 ### UIV-412 谱条件/子节与谱级属性
 
@@ -284,18 +299,20 @@
 | 批次 | 已完成登记 | 待补 |
 |---|---|---|
 | 1（2026-09-30） | UIV-101/102/103/104/105/201/202/206/208/501/502/503/507 | Tools/Network/Help 菜单转录；状态栏动态 |
-| 2（2026-10-07） | **UIV-209、403、412、506、601、704、705、706**（本批新增）；UIV-206 补带数据证据 | UIV-411（需静态测试样本）、UIV-701/703（未找到独立界面）、UIV-705 的 UI（需 Excel 打开 xltm）、SmcProxyManager 编号分配 |
+| 2（2026-10-07） | **UIV-209、403、411、412、506、601、704、705、706**（本批新增）；UIV-206 补带数据证据 | UIV-701/703（未找到独立界面）、UIV-705 的 UI（需 Excel 打开 xltm）、SmcProxyManager 编号分配 |
 | 3 | — | UIV-203/204/205/207/210/401/402/404~410/413（需解锁路径或健康联机） |
 | 4 | — | UIV-301~307（监视与运行，需联机） |
 | 5 | — | UIV-602/603（画面样本，需 TBD-008） |
 
-**本批小结（2026-10-07）**：登录后加载 `newtest_2`（Dynamic）→ 采集 Safeguarding、Define Spectrum、通道属性 4 个选项卡、谱条件/子节属性、导入/导出、Operator Window；并启动 3 个工具（Security Server Console / Acs Dump / SmcProxyManager）取证。证据包 `E-04-20261007-uiwalk2`（46 文件）。
+**本批小结（2026-10-07）**：登录后加载 `newtest_2`（Dynamic）→ 采集 Safeguarding、Define Spectrum、通道属性 4 个选项卡、谱条件/子节属性、导入/导出、Operator Window；并启动 3 个工具（Security Server Console / Acs Dump / SmcProxyManager）取证。证据包 `E-04-20261007-uiwalk2`（46 文件）。**追加**：用向导新建 Static 型测试（`DE_STATIC1`）→ 重启清空已加载测试 → 加载后采集静态谱页（UIV-411）→ 快照回滚 + 删除样本目录；证据包 `E-05-20261007-static-sample`（19 文件）。
 
 **本批新增发现**：
 1. 通道属性对话框名含完整对象路径（`<test>.<group>.<channel>`），地址串可到叶节点（`...SINGLE_MODE_CONTROL_CHANNEL:1`）；
 2. 谱条件子节属性含首/末条件号与条件数量——可作为 DBDD 字段来源；
 3. `SMC Proxy Manager` 不在附件 G 的 52 项清单内（需补登记候选）；
 4. `SmarTEST Export Tool` 为 Excel 模板（`SmarTEST_Export_Tool.xltm` + `mapping.tpl`/`parameters.tpl` + `SQLite3VB.dll`）；
-5. `DataViewer` 目录为空、Backup 无独立界面 —— 二者作为缺口登记。
+5. `DataViewer` 目录为空、Backup 无独立界面 —— 二者作为缺口登记；
+6. **登录已加载测试时无法直接换测试**：提示「A Test is already running…」（`SMT-UI-UIV201-20261007-011`）；需重启应用清空加载态——该行为纳入新版交互差异项（新版应提供“卸载/切换测试”显式入口）；
+7. **新建测试的名称在界面显示为小写**（`DE_STATIC1` → `de_static1`），与 Rig 名称保留大小写的行为不同——纳入命名规则差异项。
 
 > 说明：本稿只登记证据支持的内容；未列字段不是“不存在”，而是“待验证”。新增/变更界面条目时先更新技术方案附件 G，再回填本附件（保持编号继承，见详设 1.5）。
