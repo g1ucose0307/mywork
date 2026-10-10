@@ -1,0 +1,15 @@
+﻿TAG=ntsim
+EXE=C:\Users\yyy\AppData\Local\Temp\cmp\rtfe_test\ntsim_sbc.exe
+ARGS=
+WORKDIR=C:\Users\yyy\AppData\Local\Temp\cmp\rtfe_test
+LAUNCHER_CMD_PID=88988
+--- 鍖归厤鍒扮殑杩涚▼ ---
+  pid=94188 ppid=88988 name=ntsim_sbc.exe
+    cmdline="C:\Users\yyy\AppData\Local\Temp\cmp\rtfe_test\ntsim_sbc.exe"    
+--- 璇ヨ繘绋嬬鍙?---
+TCP 0.0.0.0:5719 Listen
+UDP 0.0.0.0:9000
+UDP 0.0.0.0:8000
+UDP 0.0.0.0:5982
+--- 宸插姞杞界殑闈炵郴缁熸ā鍧?---
+--- cmd 鍚姩鍣ㄦ槸鍚︿粛瀛樻椿: True ---

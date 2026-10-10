@@ -1,0 +1,1 @@
+﻿PSVersion=5.1.26100.9444OS=Microsoft Windows 11 家庭版OSVersion=10.0.26200BuildNumber=26200HostName=YYYUser=YYY\yyyIsAdmin=FalseDotNet=4.0.30319.42000

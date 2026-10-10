@@ -1,0 +1,137 @@
+移植版(本机) 文件数      : 257
+安装包版(测试机) 文件数  : 312
+共同文件                 : 248
+  其中内容不同           : 26
+移植版独有               : 9
+安装包版独有             : 64
+
+=== 内容不同的共同文件 (大小 移植版 -> 安装包版) ===
+  DISKFILE
+        51,200,000  5124b683809af2a4   ->     51,200,000  916c8643f439c50d
+  LOG.TXT
+               762  a94888150f8e87dd   ->            762  5270d0a11c53e2f3
+  SmarTEST Database\SmarTEST.mdb
+           477,184  4c02d23212958eed   ->        477,184  0d44dd7c69a65c89
+  SmarTEST Hardware Emulators\RTFE\DISKFILE
+        51,200,000  847d1d1666e659bf   ->     51,200,000  a2f3caead523a80e
+  SmarTEST Hardware Emulators\RTFE\LOG.TXT
+               762  227334b78b9d267e   ->            762  0f8dd3b439976659
+  SmarTEST Hardware Emulators\RTFE\ntsim_sbc.exe
+        17,825,504  49a533d40331efd8   ->     17,851,679  a09b68ba4094e000  <大小不同>
+  SmarTEST Host\run\bin\hosts
+                 0  e3b0c44298fc1c14   ->             68  03ba5f48c3cc3a11  <大小不同>
+  SmarTEST Host\smartest.exe
+        25,597,522  5d0a902c6cec81bd   ->     27,796,217  837d3544953409f5  <大小不同>
+  SmarTEST Server\SmarTESTBackupServer.exe
+           488,448  8298c34f4ef707bb   ->        465,920  8fc2c5800f6b7e6c  <大小不同>
+  SmarTEST Server\SmarTESTDataServer.exe
+           766,976  7f5cf56422341deb   ->        744,448  e15dfbacacf1f4c2  <大小不同>
+  SmarTEST Server\SmarTESTDiaryServer.exe
+           474,112  03b5a8c68232c291   ->        453,632  3a04db86a627ac02  <大小不同>
+  SmarTEST Server\plugins-optional\ARINCplugin.dll
+           685,568  507378696a6f499d   ->        666,624  c6b9cd5fe3e6b141  <大小不同>
+  SmarTEST Server\plugins-optional\RAWplugin.dll
+           674,304  494f809f902e3093   ->        655,360  cbbf5a5c35140d43  <大小不同>
+  SmarTEST Server\plugins-optional\TXTplugin.dll
+         1,803,264  28866bd4da73da4a   ->      1,741,824  1ed7b6b3dae9ea73  <大小不同>
+  SmarTEST Server\plugins-optional\XMLplugin.dll
+         1,803,264  0973fb8637a5fe05   ->      1,741,824  ae3da4f2b20997f9  <大小不同>
+  SmarTEST Server\plugins\CSVplugin.dll
+         1,803,264  76ea1f4b7f095dd3   ->      1,741,824  5372807750b239df  <大小不同>
+  SmarTEST Server\plugins\DATSplugin.dll
+           709,632  43cfbf45ce97002b   ->        689,664  3e746a000c333743  <大小不同>
+  SmarTEST Server\plugins\FSTRMplugin.dll
+         1,803,264  718f3274e4fe7d84   ->      1,741,824  cce6cd0809e9dff6  <大小不同>
+  SmarTEST Server\plugins\RBFRplugin.dll
+         1,803,264  671cd7226e3e054d   ->      1,741,824  187708996f98f463  <大小不同>
+  SmarTEST Server\plugins\RPC3plugin.dll
+         1,803,264  e0451f6448f2afb6   ->      1,741,824  850789b7c559b92a  <大小不同>
+  SmarTEST Tools\AcsDump.exe
+         1,697,280  cfbcd07956665f44   ->      1,667,584  d3a23f094a326c58  <大小不同>
+  TestExplorer\OperatorWindows\SmarTEST.GraphicsComponents.fcsop
+             8,018  7234a56b8a445801   ->          8,018  fc779beaf9787a72
+  TestExplorer\OperatorWindows\SmarTEST.fcsop
+             8,042  020bad891291584f   ->          8,018  7234a56b8a445801  <大小不同>
+  TestExplorer\SmartBAR.lnk
+             2,240  1460bea71610082b   ->          2,240  53b978f389d3c12c
+  TestExplorer\TestExplorer.exe
+        10,868,224  3be318e61c2e1597   ->     10,781,696  785e1cf89213b59f  <大小不同>
+  Uninstall.exe
+           191,409  041b6cd6e015a62a   ->        191,408  aa7b28ac1748f36d  <大小不同>
+
+=== 移植版独有 ===
+  TestExplorer\Logs\TestExplorer_2025-10-19_16.51.03.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_17.18.20.log
+  TestExplorer\Logs\TestExplorer_2026-04-27_15.48.40.log
+  TestExplorer\Logs\TestExplorer_2026-04-27_15.50.35.log
+  TestExplorer\Logs\TestExplorer_2026-04-27_15.51.18.log
+  TestExplorer\Logs\TestExplorer_2026-04-27_15.51.33.log
+  TestExplorer\Logs\TestExplorer_2026-04-28_17.47.30.log
+  TestExplorer\Logs\TestExplorer_2026-07-26_17.01.50.log
+  TestExplorer\TestExplorer.exe.i64
+
+=== 安装包版独有 ===
+  DhcpServer\dhcpsrv.bck
+  Documentation\Aero NG Test_Controller .pdf
+  Documentation\CDS27634-801-003 - Test Controller Unit  User Manual.pdf
+  Documentation\CDS33523 - Aerospace Test Suite.pdf
+  Documentation\Moog Aero Test Controller Training Course - Elementary.pdf
+  Documentation\Moog Aero Test Controller Training Course - Full.pdf
+  Documentation\Product Information Sheets\ACP-4320.pdf
+  Documentation\Product Information Sheets\Bios-PCE-5126.pdf
+  Documentation\Product Information Sheets\Moog PCI-DAC6703 - 16 Ch Analog Output PCI Card.pdf
+  Documentation\Product Information Sheets\Moog PCI-DAS6034 - 16 Ch Analog Input PCI Card.pdf
+  Documentation\Product Information Sheets\Moog PCI1761 - Dig IO PCI Card 8 Out 8 In Datasheet.pdf
+  Documentation\Product Information Sheets\Moog PCI1762 - Dig IO PCI Card 16 Out 16 In Datasheet.pdf
+  Documentation\Product Information Sheets\Moog PCI6221 - 16 Ch Analog Input PCI Card.pdf
+  Documentation\Product Information Sheets\Moog PCI6225 - 80 Ch Analog Input PCI Card.pdf
+  Documentation\Product Information Sheets\Moog SAH03302 - Auxiliary Hardware Interface Panel Datasheet.pdf
+  Documentation\ST-1999-00-04 TestExplorer User Manual (8).pdf
+  Documentation\ST-1999-00-05 TestManager User Manual (28).pdf
+  Documentation\ST-2001-00-10 SmarTEST Export Tool (9).pdf
+  Documentation\ST-2001-00-11 SAH_SSI_SSU User Manual (9).pdf
+  Documentation\ST-2003-00-13 SSP&SDU User Manual (3).pdf
+  Documentation\ST-2003-00-15 SMC Proxy Manager User Manual (8).pdf
+  Documentation\ST-2003-00-17 Software Release Information2022R1.2.pdf
+  Documentation\ST-2008-00-28 SmartPORTAL Report Generation (2).pdf
+  Documentation\Software License Agreement.pdf
+  RTFE Ringbuffer Analyzer\RTFE Ringbuffer Analyser - 1.6.3.xlsm
+  RTFE Ringbuffer Analyzer\RTFE Ringbuffer Analyser.xlsm
+  RTFE Ringbuffer Analyzer\brtfe2csv.exe
+  SMC Proxy Manager\SmcProxyManager.exe
+  SmarTEST Export Tool\SQLite3VB.dll
+  SmarTEST Export Tool\SmarTEST_Export_Tool.xltm
+  SmarTEST Export Tool\mapping.tpl
+  SmarTEST Export Tool\parameters.tpl
+  TestExplorer\Logs\SmartBAR_2026-04-11_16.30.15.log
+  TestExplorer\Logs\SmartBAR_2026-04-11_16.46.39.log
+  TestExplorer\Logs\SmartBAR_2026-04-27_17.28.26.log
+  TestExplorer\Logs\SmartBAR_2026-07-13_15.18.55.log
+  TestExplorer\Logs\SmartBAR_2026-07-13_15.51.25.log
+  TestExplorer\Logs\SmartBAR_2026-07-17_20.34.37.log
+  TestExplorer\Logs\SmartBAR_2026-07-17_21.04.15.log
+  TestExplorer\Logs\SmartBAR_2026-07-30_21.22.25.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_15.02.39.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_15.25.07.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_15.39.51.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_15.51.07.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_15.58.35.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_16.25.38.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_16.38.14.log
+  TestExplorer\Logs\TestExplorer_2025-10-19_16.48.39.log
+  TestExplorer\Logs\TestExplorer_2025-10-20_10.02.57.log
+  TestExplorer\Logs\TestExplorer_2025-11-19_15.28.41.log
+  TestExplorer\Logs\TestExplorer_2026-04-11_16.29.33.log
+  TestExplorer\Logs\TestExplorer_2026-04-27_17.24.41.log
+  TestExplorer\Logs\TestExplorer_2026-05-26_09.30.43.log
+  TestExplorer\Logs\TestExplorer_2026-05-26_09.34.35.log
+  TestExplorer\Logs\TestExplorer_2026-05-26_09.34.53.log
+  TestExplorer\Logs\TestExplorer_2026-07-13_15.08.48.log
+  TestExplorer\Logs\TestExplorer_2026-07-15_18.34.49.log
+  TestExplorer\Logs\TestExplorer_2026-07-17_20.34.17.log
+  TestExplorer\Logs\TestExplorer_2026-07-17_20.37.16.log
+  TestExplorer\Logs\TestExplorer_2026-07-17_21.03.35.log
+  TestExplorer\Logs\TestExplorer_2026-09-22_16.31.48.log
+  TestExplorer\Logs\TestExplorer_2026-09-22_16.38.03.log
+  TestExplorer\Logs\TestManager_2026-07-13_15.18.27.log
+  TestExplorer\Logs\TestManager_2026-07-17_21.03.42.log

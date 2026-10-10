@@ -1,0 +1,69 @@
+﻿== HKLM:\SOFTWARE\Moog ==
+HKEY_LOCAL_MACHINE\SOFTWARE\Moog\Data Viewer v2024.1
+
+== UNINSTALL SmarTEST ==
+
+
+DisplayIcon     : C:\Program Files (x86)\Moog\AeroTEST\TestExplorer\TestExplorer.exe
+DisplayName     : Moog Aerospace Test Suite 2022R1
+DisplayVersion  : 2022.1.2.96
+VersionMajor    : 2022
+VersionMinor    : 1
+EstimatedSize   : 231022
+UninstallString : C:\Program Files (x86)\Moog\AeroTEST\uninstall.exe
+InstallLocation : C:\Program Files (x86)\Moog\AeroTEST\
+InstallSource   : C:\Users\ADMINI~1\AppData\Local\Temp\AerospaceTestInstaller\Aerospace Test Suite\
+Publisher       : Moog Inc.
+ProductID       : 2022R1.2.96
+HelpLink        : http://www.moog.com/content/sites/global/en/products/controllers-controls-software/test-controllers-s
+                  oftware/aerospace-test-controller.html
+HelpTelephone   : 
+URLInfoAbout    : http://www.moog.com
+NoModify        : 1
+NoRepair        : 1
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\Current
+                  Version\Uninstall\SmarTEST
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\Current
+                  Version\Uninstall
+PSChildName     : SmarTEST
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+
+
+
+== UNINSTALL {4C00B7DC-C3ED-42C2-B6F9-370843EDC34F} ==
+
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 24.1.4.76
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20250903
+InstallLocation     : 
+InstallSource       : C:\Users\ADMINI~1\AppData\Local\Temp\{ECC4ED30-6D90-41B7-88FC-4B35ABE95FFB}\DataViewer\
+ModifyPath          : MsiExec.exe /I{4C00B7DC-C3ED-42C2-B6F9-370843EDC34F}
+Publisher           : Moog Inc.
+Readme              : 
+Size                : 
+EstimatedSize       : 89723
+UninstallString     : MsiExec.exe /I{4C00B7DC-C3ED-42C2-B6F9-370843EDC34F}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 24
+VersionMinor        : 1
+WindowsInstaller    : 1
+Version             : 402718724
+Language            : 1033
+DisplayName         : Moog Data Viewer v2024.1 x64
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\
+                      Uninstall\{4C00B7DC-C3ED-42C2-B6F9-370843EDC34F}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\
+                      Uninstall
+PSChildName         : {4C00B7DC-C3ED-42C2-B6F9-370843EDC34F}
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+
+
+
