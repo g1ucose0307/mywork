@@ -1,0 +1,200 @@
+# S3  函数级导入表差异（移植版 2023R1.4 vs 安装包版 2022R1.2）
+
+## TestExplorer\TestExplorer.exe
+  [KERNEL32.dll]  移植版 192 项 / 安装包版 193 项
+      仅移植版调用 (2): SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (3): ResetEvent, SetEndOfFile, SetFilePointerEx
+  [MSVCP140.dll]  移植版 123 项 / 安装包版 95 项
+      仅移植版调用 (29): ??7ios_base@std@@QBE_NXZ, ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Throw_Cpp_error@std@@YAXH@Z, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QAEHH@Z, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHH@Z, ?setf@ios_base@std@@QAEHHH@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+      仅安装包版调用 (1): ?_Throw_C_error@std@@YAXH@Z
+
+## SmarTEST Host\smartest.exe
+  [KERNEL32.dll]  移植版 173 项 / 安装包版 175 项
+      仅移植版调用 (1): IsProcessorFeaturePresent
+      仅安装包版调用 (3): GenerateConsoleCtrlEvent, GetStartupInfoA, IsDBCSLeadByteEx
+  [api-ms-win-crt-conio-l1-1-0.dll]  移植版 1 项 / 安装包版 0 项
+      仅移植版调用 (1): _getch
+  [api-ms-win-crt-convert-l1-1-0.dll]  移植版 8 项 / 安装包版 0 项
+      仅移植版调用 (8): _ultoa, atoi, mbrtowc, strtol, strtoll, strtoul, strtoull, wcrtomb
+  [api-ms-win-crt-environment-l1-1-0.dll]  移植版 6 项 / 安装包版 0 项
+      仅移植版调用 (6): __p__environ, __p__wenviron, _putenv, _wgetcwd, _wgetenv, getenv
+  [api-ms-win-crt-filesystem-l1-1-0.dll]  移植版 22 项 / 安装包版 0 项
+      仅移植版调用 (22): _chdir, _findclose, _fstat64, _fullpath, _lock_file, _mkdir, _rmdir, _stat64, _unlock_file, _waccess, _wchdir, _wchmod, _wfindfirst64, _wfindnext64, _wfullpath, _wmkdir, _wrename, _wrmdir, _wsplitpath, _wstat64, _wunlink, remove
+  [api-ms-win-crt-heap-l1-1-0.dll]  移植版 6 项 / 安装包版 0 项
+      仅移植版调用 (6): _msize, _set_new_mode, calloc, free, malloc, realloc
+  [api-ms-win-crt-locale-l1-1-0.dll]  移植版 4 项 / 安装包版 0 项
+      仅移植版调用 (4): ___lc_codepage_func, ___mb_cur_max_func, localeconv, setlocale
+  [api-ms-win-crt-math-l1-1-0.dll]  移植版 10 项 / 安装包版 0 项
+      仅移植版调用 (10): __setusermatherr, _fdopen, acos, asin, atan, cosh, log10, sinh, tan, tanh
+  [api-ms-win-crt-private-l1-1-0.dll]  移植版 13 项 / 安装包版 0 项
+      仅移植版调用 (13): __C_specific_handler, __intrinsic_setjmpex, longjmp, memchr, memcmp, memcpy, memmove, strchr, strrchr, strstr, wcschr, wcsrchr, wcsstr
+  [api-ms-win-crt-process-l1-1-0.dll]  移植版 1 项 / 安装包版 0 项
+      仅移植版调用 (1): _spawnvp
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 26 项 / 安装包版 0 项
+      仅移植版调用 (26): __p___argc, __p___argv, __p___wargv, _assert, _beginthreadex, _cexit, _configure_narrow_argv, _configure_wide_argv, _crt_at_quick_exit, _crt_atexit, _endthreadex, _errno, _exit, _get_errno, _getpid, _initialize_narrow_environment, _initialize_wide_environment, _initterm, _set_app_type, _set_errno, _set_invalid_parameter_handler, abort, exit, perror, signal, strerror
+  [api-ms-win-crt-stdio-l1-1-0.dll]  移植版 56 项 / 安装包版 0 项
+      仅移植版调用 (56): __acrt_iob_func, __p__commode, __p__fmode, __stdio_common_vfprintf, __stdio_common_vfscanf, __stdio_common_vfwprintf, __stdio_common_vsprintf, _close, _dup, _dup2, _fileno, _fseeki64, _ftelli64, _get_osfhandle, _getcwd, _getmaxstdio, _isatty, _kbhit, _lseeki64, _mktemp, _open, _read, _setmaxstdio, _setmode, _telli64, _tempnam, _wfopen, _wfreopen, _wopen, _write, clearerr, fclose, feof, ferror, fflush, fgetc, fgets, fopen, fputc, fputs, fputwc, fread, fseek, ftell, fwrite, getc, getchar, getwc, putc, putchar, puts, putwc, rewind, setvbuf, ungetc, ungetwc
+  [api-ms-win-crt-string-l1-1-0.dll]  移植版 31 项 / 安装包版 0 项
+      仅移植版调用 (31): _strdup, _stricmp, isalpha, isspace, iswctype, isxdigit, mbrlen, memset, strcat, strcmp, strcoll, strcpy, strcspn, strlen, strncat, strncmp, strncpy, strxfrm, tolower, toupper, towlower, towupper, wcscat, wcscat_s, wcscmp, wcscoll, wcscpy, wcscpy_s, wcslen, wcsncpy, wcsxfrm
+  [api-ms-win-crt-time-l1-1-0.dll]  移植版 12 项 / 安装包版 0 项
+      仅移植版调用 (12): __daylight, __timezone, __tzname, _ftime64, _gmtime64, _localtime64, _mktime64, _time64, _tzset, _wutime64, strftime, wcsftime
+  [api-ms-win-crt-utility-l1-1-0.dll]  移植版 3 项 / 安装包版 0 项
+      仅移植版调用 (3): qsort, rand, rand_s
+  [msvcrt.dll]  移植版 0 项 / 安装包版 177 项
+      仅安装包版调用 (177): __C_specific_handler, ___lc_codepage_func, ___mb_cur_max_func, __getmainargs, __initenv, __iob_func, __set_app_type, __setusermatherr, _acmdln, _amsg_exit, _assert, _beginthreadex, _cexit, _chdir, _close, _commode, _dup, _dup2, _endthreadex, _environ, _errno, _fdopen, _filelengthi64, _fileno, _findclose, _fmode, _fstat64, _ftime64, _fullpath, _get_osfhandle, _getch, _getcwd, _getpid, _gmtime64, _initterm, _isatty, _kbhit, _localtime64, _lock, _lseeki64, _mkdir, _mktemp, _mktime64, _msize, _onexit, _open, _putenv, _read, _rmdir, _setjmp, _setmaxstdio, _setmode, _spawnvp, _stat64, _strdup, _stricmp, _telli64, _tempnam, _time64, _ultoa, _unlock, _waccess, _wchdir, _wchmod, _wfindfirst64, _wfindnext64, _wfopen, _wfreopen, _wfullpath, _wgetcwd, _wgetenv, _wmkdir, _wopen, _wrename, _write, _wrmdir, _wsplitpath, _wstat64, _wunlink, _wutime64, abort, acos, asin, atan, atoi, calloc, clearerr, cosh, exit, fclose, feof, ferror, fflush, fgetc, fgetpos, fgets, fopen, fprintf, fputc, fputs, fputwc, fread, free, fseek, fsetpos, ftell, fwrite, getc, getchar, getenv, getwc, isalpha, islower, isspace, isupper, iswctype, isxdigit, localeconv, longjmp, malloc, memchr, memcmp, memcpy, memmove, memset, perror, printf, putc, putchar, puts, putwc, qsort, rand, realloc, remove, rewind, setlocale, setvbuf, signal, sinh, strcat, strchr, strcmp, strcoll, strcpy, strcspn, strerror, strftime, strlen, strncat, strncmp, strncpy, strrchr, strstr, strtol, strtoul, strxfrm, tan, tanh, tolower, toupper, towlower, towupper, ungetc, ungetwc, vfprintf, wcscat, wcschr, wcscmp, wcscoll, wcscpy, wcsftime, wcslen, wcsncpy, wcsrchr, wcsstr, wcsxfrm
+
+## SmarTEST Hardware Emulators\RTFE\ntsim_sbc.exe
+  [KERNEL32.dll]  移植版 142 项 / 安装包版 145 项
+      仅移植版调用 (1): IsProcessorFeaturePresent
+      仅安装包版调用 (4): GenerateConsoleCtrlEvent, GetStartupInfoA, IsDBCSLeadByteEx, LoadLibraryW
+  [api-ms-win-crt-conio-l1-1-0.dll]  移植版 1 项 / 安装包版 0 项
+      仅移植版调用 (1): _getch
+  [api-ms-win-crt-convert-l1-1-0.dll]  移植版 9 项 / 安装包版 0 项
+      仅移植版调用 (9): _ultoa, atoi, atol, mbrtowc, strtol, strtoll, strtoul, strtoull, wcrtomb
+  [api-ms-win-crt-environment-l1-1-0.dll]  移植版 6 项 / 安装包版 0 项
+      仅移植版调用 (6): __p__environ, __p__wenviron, _putenv, _wgetcwd, _wgetenv, getenv
+  [api-ms-win-crt-filesystem-l1-1-0.dll]  移植版 22 项 / 安装包版 0 项
+      仅移植版调用 (22): _chdir, _findclose, _fstat64, _fullpath, _lock_file, _mkdir, _rmdir, _stat64, _unlock_file, _waccess, _wchdir, _wchmod, _wfindfirst64, _wfindnext64, _wfullpath, _wmkdir, _wrename, _wrmdir, _wsplitpath, _wstat64, _wunlink, remove
+  [api-ms-win-crt-heap-l1-1-0.dll]  移植版 5 项 / 安装包版 0 项
+      仅移植版调用 (5): _set_new_mode, calloc, free, malloc, realloc
+  [api-ms-win-crt-locale-l1-1-0.dll]  移植版 4 项 / 安装包版 0 项
+      仅移植版调用 (4): ___lc_codepage_func, ___mb_cur_max_func, localeconv, setlocale
+  [api-ms-win-crt-math-l1-1-0.dll]  移植版 6 项 / 安装包版 0 项
+      仅移植版调用 (6): __setusermatherr, _fdopen, cosh, sinh, tan, tanh
+  [api-ms-win-crt-private-l1-1-0.dll]  移植版 12 项 / 安装包版 0 项
+      仅移植版调用 (12): __C_specific_handler, __intrinsic_setjmpex, longjmp, memchr, memcmp, memcpy, memmove, strchr, strstr, wcschr, wcsrchr, wcsstr
+  [api-ms-win-crt-process-l1-1-0.dll]  移植版 1 项 / 安装包版 0 项
+      仅移植版调用 (1): _spawnvp
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 26 项 / 安装包版 0 项
+      仅移植版调用 (26): __p___argc, __p___argv, __p___wargv, _assert, _beginthreadex, _cexit, _configure_narrow_argv, _configure_wide_argv, _crt_at_quick_exit, _crt_atexit, _endthreadex, _errno, _exit, _get_errno, _getpid, _initialize_narrow_environment, _initialize_wide_environment, _initterm, _set_app_type, _set_errno, _set_invalid_parameter_handler, abort, exit, perror, signal, strerror
+  [api-ms-win-crt-stdio-l1-1-0.dll]  移植版 54 项 / 安装包版 0 项
+      仅移植版调用 (54): __acrt_iob_func, __p__commode, __p__fmode, __stdio_common_vfprintf, __stdio_common_vfscanf, __stdio_common_vfwprintf, __stdio_common_vsprintf, _close, _dup, _dup2, _fileno, _fseeki64, _ftelli64, _get_osfhandle, _getcwd, _isatty, _kbhit, _lseeki64, _mktemp, _open, _read, _setmode, _telli64, _tempnam, _wfopen, _wfreopen, _wopen, _write, clearerr, fclose, feof, ferror, fflush, fgetc, fgets, fopen, fputc, fputs, fputwc, fread, fseek, ftell, fwrite, getc, getchar, getwc, putc, putchar, puts, putwc, rewind, setvbuf, ungetc, ungetwc
+  [api-ms-win-crt-string-l1-1-0.dll]  移植版 32 项 / 安装包版 0 项
+      仅移植版调用 (32): _strdup, _stricmp, isalpha, isprint, isspace, iswctype, isxdigit, mbrlen, memset, strcat, strcmp, strcoll, strcpy, strcspn, strlen, strncat, strncmp, strncpy, strxfrm, tolower, toupper, towlower, towupper, wcscat, wcscat_s, wcscmp, wcscoll, wcscpy, wcscpy_s, wcslen, wcsncpy, wcsxfrm
+  [api-ms-win-crt-time-l1-1-0.dll]  移植版 12 项 / 安装包版 0 项
+      仅移植版调用 (12): __daylight, __timezone, __tzname, _ftime64, _gmtime64, _localtime64, _mktime64, _time64, _tzset, _wutime64, strftime, wcsftime
+  [api-ms-win-crt-utility-l1-1-0.dll]  移植版 2 项 / 安装包版 0 项
+      仅移植版调用 (2): rand, rand_s
+  [lsapiw64.dll]  移植版 15 项 / 安装包版 0 项
+      仅移植版调用 (15): ord156, ord157, ord158, ord159, ord160, ord161, ord162, ord164, ord165, ord166, ord167, ord169, ord171, ord172, ord184
+  [lspmgmtinit64.dll]  移植版 6 项 / 安装包版 0 项
+      仅移植版调用 (6): ord4, ord5, ord6, ord7, ord8, ord9
+  [msvcrt.dll]  移植版 0 项 / 安装包版 173 项
+      仅安装包版调用 (173): __C_specific_handler, ___lc_codepage_func, ___mb_cur_max_func, __getmainargs, __initenv, __iob_func, __set_app_type, __setusermatherr, _acmdln, _amsg_exit, _assert, _beginthreadex, _cexit, _chdir, _close, _commode, _dup, _dup2, _endthreadex, _environ, _errno, _fdopen, _filelengthi64, _fileno, _findclose, _fmode, _fstat64, _ftime64, _fullpath, _get_osfhandle, _getch, _getcwd, _getpid, _gmtime64, _initterm, _isatty, _kbhit, _localtime64, _lock, _lseeki64, _mkdir, _mktemp, _mktime64, _onexit, _open, _pclose, _popen, _putenv, _read, _rmdir, _setjmp, _setmode, _spawnvp, _stat64, _strdup, _stricmp, _telli64, _tempnam, _time64, _ultoa, _unlock, _waccess, _wchdir, _wchmod, _wfindfirst64, _wfindnext64, _wfopen, _wfreopen, _wfullpath, _wgetcwd, _wgetenv, _wmkdir, _wopen, _wrename, _write, _wrmdir, _wsplitpath, _wstat64, _wunlink, _wutime64, abort, atoi, atol, calloc, clearerr, cosh, exit, fclose, feof, ferror, fflush, fgetc, fgetpos, fgets, fopen, fprintf, fputc, fputs, fputwc, fread, free, fseek, fsetpos, ftell, fwrite, getc, getchar, getenv, getwc, isalpha, islower, isspace, isupper, iswctype, isxdigit, localeconv, longjmp, malloc, memchr, memcmp, memcpy, memmove, memset, perror, printf, putc, putchar, puts, putwc, rand, realloc, remove, rewind, setlocale, setvbuf, signal, sinh, strcat, strchr, strcmp, strcoll, strcpy, strcspn, strerror, strftime, strlen, strncat, strncmp, strncpy, strstr, strtol, strtoul, strxfrm, tan, tanh, tolower, toupper, towlower, towupper, ungetc, ungetwc, vfprintf, wcscat, wcschr, wcscmp, wcscoll, wcscpy, wcsftime, wcslen, wcsncpy, wcsrchr, wcsstr, wcsxfrm
+
+## SmarTEST Server\SmarTESTDataServer.exe
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 94 项 / 安装包版 66 项
+      仅移植版调用 (28): ??Bios_base@std@@QBE_NXZ, ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fail@ios_base@std@@QBE_NXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 27 项 / 安装包版 26 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\SmarTESTBackupServer.exe
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 92 项 / 安装包版 65 项
+      仅移植版调用 (27): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fail@ios_base@std@@QBE_NXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 27 项 / 安装包版 26 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\SmarTESTDiaryServer.exe
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 92 项 / 安装包版 65 项
+      仅移植版调用 (27): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fail@ios_base@std@@QBE_NXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 27 项 / 安装包版 26 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Tools\AcsDump.exe
+  [KERNEL32.dll]  移植版 129 项 / 安装包版 131 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (6): CreateEventW, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 90 项 / 安装包版 65 项
+      仅移植版调用 (25): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 27 项 / 安装包版 26 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins\CSVplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins\RBFRplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins\DATSplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 99 项 / 安装包版 73 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins\FSTRMplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins\RPC3plugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins-optional\ARINCplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 100 项 / 安装包版 74 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fail@ios_base@std@@QBE_NXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins-optional\RAWplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 99 项 / 安装包版 72 项
+      仅移植版调用 (27): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fail@ios_base@std@@QBE_NXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins-optional\TXTplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort
+
+## SmarTEST Server\plugins-optional\XMLplugin.dll
+  [KERNEL32.dll]  移植版 88 项 / 安装包版 91 项
+      仅移植版调用 (4): AcquireSRWLockExclusive, ReleaseSRWLockExclusive, SleepConditionVariableSRW, WakeAllConditionVariable
+      仅安装包版调用 (7): CreateEventW, InitializeCriticalSectionAndSpinCount, ResetEvent, SetEndOfFile, SetEvent, SetFilePointerEx, WaitForSingleObjectEx
+  [MSVCP140.dll]  移植版 103 项 / 安装包版 77 项
+      仅移植版调用 (26): ?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ, ?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAPAD0PAH001@Z, ?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBE_JXZ, ?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?eof@ios_base@std@@QBE_NXZ, ?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEDD@Z, ?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDXZ, ?flags@ios_base@std@@QBEHXZ, ?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?good@ios_base@std@@QBE_NXZ, ?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXH@Z, ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IBEPADXZ, ?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ, ?setf@ios_base@std@@QAEHHH@Z, ?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z, ?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD0@Z, ?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEPAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ, ?width@ios_base@std@@QAE_J_J@Z, ?width@ios_base@std@@QBE_JXZ
+  [api-ms-win-crt-runtime-l1-1-0.dll]  移植版 18 项 / 安装包版 17 项
+      仅移植版调用 (1): abort

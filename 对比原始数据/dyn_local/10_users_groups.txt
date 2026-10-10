@@ -1,0 +1,28 @@
+﻿== 鏈湴鐢ㄦ埛 ==
+Administrator	False	管理计算机(域)的内置帐户
+CodexSandboxOffline	True	
+CodexSandboxOnline	True	
+DefaultAccount	False	系统管理的用户帐户。
+Guest	False	供来宾访问计算机或访问域的内置帐户
+WDAGUtilityAccount	False	系统为 Windows Defender 应用程序防护方案管理和使用的用户帐户。
+WsiAccount	False	由系统托管并用于 Web 登录方案的用户帐户。
+yyy	True	
+== 鏈湴缁?==
+CodexSandboxUsers
+Administrators
+Device Owners
+Distributed COM Users
+Event Log Readers
+Guests
+Hyper-V Administrators
+IIS_IUSRS
+OpenSSH 用户
+Performance Log Users
+Performance Monitor Users
+Remote Management Users
+System Managed Accounts Group
+Users
+用户模式硬件运营商
+== Administrators 鎴愬憳 ==
+YYY\Administrator
+YYY\yyy

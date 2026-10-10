@@ -1,0 +1,32 @@
+﻿== Run (HKLM WOW6432Node) ==== Run (HKLM) ==
+
+SecurityHealth : C:\WINDOWS\system32\SecurityHealthSystray.exe
+RTHDVCPL       : "C:\Program Files\Realtek\Audio\HDA\RAVCpl64.exe" -s
+PSPath         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+PSParentPath   : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion
+PSChildName    : Run
+PSDrive        : HKLM
+PSProvider     : Microsoft.PowerShell.Core\Registry
+
+
+
+== Run (HKCU) ==
+
+OneDrive                                                 : "C:\Users\Administrator\AppData\Local\Microsoft\OneDrive\One
+                                                           Drive.exe" /background
+MicrosoftEdgeAutoLaunch_98769996E24836F99EC8617644423B4C : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.ex
+                                                           e" --win-session-start
+LocalSend                                                : "C:\Program Files\LocalSend\localsend_app.exe" --hidden
+com.lbyczf.clashwin                                      : D:\download\Clash.for.Windows-0.20.39-Opt.3-win\Clash for Wi
+                                                           ndows.exe
+PSPath                                                   : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\SOFTWA
+                                                           RE\Microsoft\Windows\CurrentVersion\Run
+PSParentPath                                             : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\SOFTWA
+                                                           RE\Microsoft\Windows\CurrentVersion
+PSChildName                                              : Run
+PSDrive                                                  : HKCU
+PSProvider                                               : Microsoft.PowerShell.Core\Registry
+
+
+
+== Services (闈炵郴缁熺洏璺緞) ==SmarTEST DHCP Server	Running	Auto	"C:\Program Files (x86)\Moog\AeroTEST\DhcpServer\dhcpsrv.exe" -service SmarTESTBackupServer	Running	Auto	C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Server\SmarTESTBackupServer.exe SmarTESTDataServer	Running	Auto	C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Server\SmarTESTDataServer.exe SmarTESTDiaryServer	Running	Auto	C:\Program Files (x86)\Moog\AeroTEST\SmarTEST Server\SmarTESTDiaryServer.exe TFTP Server	Running	Auto	C:\Program Files (x86)\Moog\AeroTEST\TFtpdeamon\tftpd64_svc.exe== 璁″垝浠诲姟 ==== 鍚姩鏂囦欢澶?==Run SmartPortal.lnk RustDesk Tray.lnk Tailscale.lnk
