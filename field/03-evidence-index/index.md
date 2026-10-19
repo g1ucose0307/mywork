@@ -11,6 +11,8 @@
 | SMT-PORT-BASELINE | 原版服务面端口实测（修正技术方案表 3-8 的端口↔服务对应口径；netstat + 注册表） | S1（只读：netstat / 注册表查询） | E-03-20261007 | 远程自动化（SSH+计划任务） | 2026-10-07 | `D:\DE-evidence\E-03-20261007-ports\` | 4 | 有（SHA256SUMS） | 已完成；结论已回写详设 3.0（5923=日记/5925=数据；4306 来自注册表）；待引用入附件 H |
 | SMT-UI-WALK2 | 界面走查批次 2（带数据）：Safeguarding、Define Spectrum(Dynamic)、通道属性 4 选项卡、谱条件/子节、导入导出、Operator Window、3 个工具 | S1/S2（离线导航、对话框打开后取消、启动只读工具） | E-04-20261007 | 远程自动化（SSH+计划任务+UIA） | 2026-10-07 | `D:\DE-evidence\E-04-20261007-uiwalk2\` | 46 | 有（SHA256SUMS） | 已完成；附件 J 新增 8 页（UIV-209/403/412/506/601/704/705/706）、UIV-206 补带数据证据；未完成项（411/701/703）已登记缺口 |
 | SMT-UI-STATICSAMPLE | 静态样本实验：新建 Static 型测试 → 采集静态谱页（UIV-411）→ 回滚 | S2/S3（创建测试、重启、快照回滚、删样本目录） | E-05-20261007 | 远程自动化（SSH+计划任务+UIA） | 2026-10-07 | `D:\DE-evidence\E-05-20261007-static-sample\` | 19 | 有（SHA256SUMS） | 已完成；UIV-411 补齐（附件 J），另获两条行为证据（换测试拒绝「A Test is already running」、测试名小写化）；基线已回滚（MDB 哈希 `0D44DD7C…`，样本目录已删除） |
+| SMT-AUTOMATION | 证据采集自动化脚本留档（62 个 PS1，含 INDEX 与踩坑要点） | S0（文本归档） | E-06-20261012 | 归档整理 | 2026-10-12 | `D:\DE-evidence\E-06-20261012-automation\`（副本：`field/03-evidence-index/scripts/`） | 62 | 有（SHA256SUMS） | 已完成；供复现与审计 |
+| SMT-RAWWORK | 原始工作输出留档（out 284 + shots 120） | S0（文本/图片归档） | E-07-20261012 | 归档整理 | 2026-10-12 | `D:\DE-evidence\E-07-20261012-raw-working\` | 404 | 有（SHA256SUMS） | 已完成；含各批次截图/UIA/日志原始件 |
 
 > 索引与 UIA 文本二次分析副本：`field/03-evidence-index/UI-20260930/`（INDEX.md、SHA256SUMS、uitree/）。原始截图与完整证据在基准机 `D:\DE-evidence\E-01-20260930\`（不在 git）。
 
