@@ -1,0 +1,1 @@
+﻿PSVersion=5.1.19041.6456OS=Microsoft Windows 10 专业版OSVersion=10.0.19045BuildNumber=19045HostName=DESKTOP-QIGSGG1User=DESKTOP-QIGSGG1\AdministratorIsAdmin=TrueDotNet=4.0.30319.42000

@@ -1,0 +1,649 @@
+# S2  可执行文件 PE 静态对比
+
+移植版 PE 文件 28 个 / 安装包版 PE 文件 31 个 / 共有 28 个，其中 17 个有差异
+
+## A. 共有 PE 文件的元数据差异（仅列有差异字段）
+
+### SmarTEST Hardware Emulators\RTFE\ntsim_sbc.exe
+    linker           移植版=2.40   |   安装包版=2.38
+    timestamp        移植版=2024-04-23 14:39:52   |   安装包版=2023-01-30 13:14:04
+    size_of_image    移植版=25882624   |   安装包版=25571328
+    size_of_code     移植版=7372800   |   安装包版=7250944
+    checksum         移植版=0x1102d77   |   安装包版=0x110e6cd
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023'   |   安装包版='Copyright (C) 2014'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=7372760 | 安装包=7250440
+        [.text] rsz: 移植=7372800 | 安装包=7250944
+        [.text] ent: 移植=6.152 | 安装包=6.067
+        [.data] vsz: 移植=138496 | 安装包=129472
+        [.data] rsz: 移植=138752 | 安装包=129536
+        [.data] ent: 移植=0.852 | 安装包=0.641
+        [.rdata] vsz: 移植=634528 | 安装包=535904
+        [.rdata] rsz: 移植=634880 | 安装包=536064
+        [.rdata] ent: 移植=5.666 | 安装包=5.619
+        [.pdata] vsz: 移植=220464 | 安装包=195744
+        [.pdata] rsz: 移植=220672 | 安装包=196096
+        [.pdata] ent: 移植=6.471 | 安装包=6.46
+        [.xdata] vsz: 移植=341472 | 安装包=334148
+        [.xdata] rsz: 移植=341504 | 安装包=334336
+        [.xdata] ent: 移植=5.329 | 安装包=5.491
+        [.bss] vsz: 移植=11968864 | 安装包=11208704
+        [.idata] vsz: 移植=15932 | 安装包=13848
+        [.idata] rsz: 移植=16384 | 安装包=14336
+        [.idata] ent: 移植=4.869 | 安装包=4.808
+        [.rsrc] vsz: 移植=4040 | 安装包=4816
+        [.rsrc] rsz: 移植=4040 | 安装包=5120
+        [.rsrc] ent: 移植=4.628 | 安装包=4.735
+        [.reloc] vsz: 移植=18872 | 安装包=14936
+        [.reloc] rsz: 移植=18944 | 安装包=15360
+        [.reloc] ent: 移植=5.457 | 安装包=5.419
+        [/4] vsz: 移植=22512 | 安装包=12400
+        [/4] rsz: 移植=22528 | 安装包=12800
+        [/4] ent: 移植=2.746 | 安装包=2.132
+        [/19] vsz: 移植=2662287 | 安装包=3009406
+        [/19] rsz: 移植=2662400 | 安装包=3009536
+        [/19] ent: 移植=5.649 | 安装包=5.683
+        [/31] vsz: 移植=156045 | 安装包=177048
+        [/31] rsz: 移植=156160 | 安装包=177152
+        [/31] ent: 移植=4.82 | 安装包=4.827
+        [/45] vsz: 移植=1568930 | 安装包=1579666
+        [/45] rsz: 移植=1569280 | 安装包=1580032
+        [/45] ent: 移植=4.8 | 安装包=4.76
+        [/57] vsz: 移植=437432 | 安装包=666944
+        [/57] rsz: 移植=437760 | 安装包=667136
+        [/57] ent: 移植=4.862 | 安装包=3.8
+        [/70] vsz: 移植=34065 | 安装包=143121
+        [/70] rsz: 移植=34304 | 安装包=143360
+        [/70] ent: 移植=4.641 | 安装包=4.746
+        [/81] vsz: 移植=137123 | 安装包=149020
+        [/81] rsz: 移植=137216 | 安装包=149504
+        [/81] ent: 移植=5.301 | 安装包=5.258
+        [/97] vsz: 移植=75438 | 安装包=79247
+        [/97] rsz: 移植=75776 | 安装包=79360
+        [/97] ent: 移植=5.956 | 安装包=5.961
+        [/113] vsz: 移植=32043 | 安装包=20474
+        [/113] rsz: 移植=32256 | 安装包=20480
+        [/113] ent: 移植=5.298 | 安装包=6.398
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=142 | 安装包=145
+        api-ms-win-crt-conio-l1-1-0.dll 移植=1 | 安装包=None
+        api-ms-win-crt-convert-l1-1-0.dll 移植=9 | 安装包=None
+        api-ms-win-crt-environment-l1-1-0.dll 移植=6 | 安装包=None
+        api-ms-win-crt-filesystem-l1-1-0.dll 移植=22 | 安装包=None
+        api-ms-win-crt-heap-l1-1-0.dll 移植=5 | 安装包=None
+        api-ms-win-crt-locale-l1-1-0.dll 移植=4 | 安装包=None
+        api-ms-win-crt-math-l1-1-0.dll 移植=6 | 安装包=None
+        api-ms-win-crt-private-l1-1-0.dll 移植=12 | 安装包=None
+        api-ms-win-crt-process-l1-1-0.dll 移植=1 | 安装包=None
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=26 | 安装包=None
+        api-ms-win-crt-stdio-l1-1-0.dll 移植=55 | 安装包=None
+        api-ms-win-crt-string-l1-1-0.dll 移植=32 | 安装包=None
+        api-ms-win-crt-time-l1-1-0.dll 移植=12 | 安装包=None
+        api-ms-win-crt-utility-l1-1-0.dll 移植=2 | 安装包=None
+        lsapiw64.dll                   移植=15 | 安装包=None
+        lspmgmtinit64.dll              移植=6 | 安装包=None
+        msvcrt.dll                     移植=None | 安装包=175
+    import_count: 移植=417 | 安装包=381
+
+### SmarTEST Host\smartest.exe
+    linker           移植版=2.40   |   安装包版=2.38
+    timestamp        移植版=2024-04-23 14:43:39   |   安装包版=2023-01-30 13:24:34
+    size_of_image    移植版=35287040   |   安装包版=37527552
+    size_of_code     移植版=11091456   |   安装包版=11937792
+    checksum         移植版=0x186d474   |   安装包版=0x1a89051
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023 Moog B.V.'   |   安装包版='Copyright (C) 2014 Moog B.V.'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=11091336 | 安装包=11937552
+        [.text] rsz: 移植=11091456 | 安装包=11937792
+        [.text] ent: 移植=6.018 | 安装包=5.939
+        [.data] vsz: 移植=102560 | 安装包=89280
+        [.data] rsz: 移植=102912 | 安装包=89600
+        [.data] ent: 移植=2.225 | 安装包=2.063
+        [.rdata] vsz: 移植=1229424 | 安装包=1194736
+        [.rdata] rsz: 移植=1229824 | 安装包=1195008
+        [.rdata] ent: 移植=5.351 | 安装包=5.319
+        [.pdata] vsz: 移植=332796 | 安装包=320628
+        [.pdata] rsz: 移植=332800 | 安装包=321024
+        [.pdata] ent: 移植=6.594 | 安装包=6.592
+        [.xdata] vsz: 移植=595668 | 安装包=627612
+        [.xdata] rsz: 移植=595968 | 安装包=627712
+        [.xdata] ent: 移植=5.478 | 安装包=5.605
+        [.bss] vsz: 移植=14188192 | 安装包=14093632
+        [.idata] vsz: 移植=16632 | 安装包=14876
+        [.idata] rsz: 移植=16896 | 安装包=15360
+        [.idata] ent: 移植=4.927 | 安装包=4.857
+        [.CRT] ent: 移植=0.284 | 安装包=0.29
+        [.rsrc] vsz: 移植=42920 | 安装包=43684
+        [.rsrc] rsz: 移植=42920 | 安装包=44032
+        [.rsrc] ent: 移植=7.491 | 安装包=7.468
+        [.reloc] vsz: 移植=33344 | 安装包=29996
+        [.reloc] rsz: 移植=33792 | 安装包=30208
+        [.reloc] ent: 移植=5.442 | 安装包=5.464
+        [/4] vsz: 移植=42608 | 安装包=12080
+        [/4] rsz: 移植=43008 | 安装包=12288
+        [/4] ent: 移植=2.972 | 安装包=2.2
+        [/19] vsz: 移植=3979453 | 安装包=4817372
+        [/19] rsz: 移植=3979776 | 安装包=4817408
+        [/19] ent: 移植=5.705 | 安装包=5.758
+        [/31] vsz: 移植=172011 | 安装包=199685
+        [/31] rsz: 移植=172032 | 安装包=200192
+        [/31] ent: 移植=4.844 | 安装包=4.846
+        [/45] vsz: 移植=2189756 | 安装包=2152388
+        [/45] rsz: 移植=2189824 | 安装包=2152448
+        [/45] ent: 移植=4.834 | 安装包=4.819
+        [/57] vsz: 移植=855784 | 安装包=1332696
+        [/57] rsz: 移植=856064 | 安装包=1332736
+        [/57] ent: 移植=4.919 | 安装包=3.817
+        [/70] vsz: 移植=54210 | 安装包=331163
+        [/70] rsz: 移植=54272 | 安装包=331264
+        [/70] ent: 移植=4.601 | 安装包=4.749
+        [/81] vsz: 移植=139499 | 安装包=150022
+        [/81] rsz: 移植=139776 | 安装包=150528
+        [/81] ent: 移植=5.261 | 安装包=5.223
+        [/97] vsz: 移植=75662 | 安装包=79767
+        [/97] rsz: 移植=75776 | 安装包=79872
+        [/97] ent: 移植=5.973 | 安装包=5.962
+        [/113] vsz: 移植=90423 | 安装包=54242
+        [/113] rsz: 移植=90624 | 安装包=54272
+        [/113] ent: 移植=5.315 | 安装包=6.597
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=173 | 安装包=175
+        api-ms-win-crt-conio-l1-1-0.dll 移植=1 | 安装包=None
+        api-ms-win-crt-convert-l1-1-0.dll 移植=8 | 安装包=None
+        api-ms-win-crt-environment-l1-1-0.dll 移植=6 | 安装包=None
+        api-ms-win-crt-filesystem-l1-1-0.dll 移植=24 | 安装包=None
+        api-ms-win-crt-heap-l1-1-0.dll 移植=6 | 安装包=None
+        api-ms-win-crt-locale-l1-1-0.dll 移植=4 | 安装包=None
+        api-ms-win-crt-math-l1-1-0.dll 移植=10 | 安装包=None
+        api-ms-win-crt-private-l1-1-0.dll 移植=13 | 安装包=None
+        api-ms-win-crt-process-l1-1-0.dll 移植=1 | 安装包=None
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=26 | 安装包=None
+        api-ms-win-crt-stdio-l1-1-0.dll 移植=57 | 安装包=None
+        api-ms-win-crt-string-l1-1-0.dll 移植=31 | 安装包=None
+        api-ms-win-crt-time-l1-1-0.dll 移植=12 | 安装包=None
+        api-ms-win-crt-utility-l1-1-0.dll 移植=3 | 安装包=None
+        msvcrt.dll                     移植=None | 安装包=181
+    import_count: 移植=429 | 安装包=410
+
+### SmarTEST Server\SmarTESTBackupServer.exe
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:42:17   |   安装包版=2023-01-30 13:20:32
+    size_of_image    移植版=512000   |   安装包版=487424
+    size_of_code     移植版=351744   |   安装包版=334336
+    checksum         移植版=0x0   |   安装包版=0x7575f
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023'   |   安装包版='Copyright (C) 2014'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=351240 | 安装包=333940
+        [.text] rsz: 移植=351744 | 安装包=334336
+        [.text] ent: 移植=5.424 | 安装包=5.399
+        [.rdata] vsz: 移植=85443 | 安装包=85399
+        [.rdata] ent: 移植=4.97 | 安装包=4.947
+        [.data] vsz: 移植=8308 | 安装包=8204
+        [.data] rsz: 移植=5632 | 安装包=5120
+        [.data] ent: 移植=3.587 | 安装包=3.833
+        [.idata] vsz: 移植=17051 | 安装包=15085
+        [.idata] rsz: 移植=17408 | 安装包=15360
+        [.idata] ent: 移植=4.874 | 安装包=4.823
+        [.rsrc] vsz: 移植=9027 | 安装包=7936
+        [.rsrc] rsz: 移植=9216 | 安装包=8192
+        [.rsrc] ent: 移植=3.632 | 安装包=4.574
+        [.reloc] vsz: 移植=15919 | 安装包=14494
+        [.reloc] rsz: 移植=16384 | 安装包=14848
+        [.reloc] ent: 移植=6.16 | 安装包=6.144
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=92 | 安装包=65
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=27 | 安装包=26
+    import_count: 移植=348 | 安装包=323
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTBackupServer.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTBackupServer.pdb']
+
+### SmarTEST Server\SmarTESTDataServer.exe
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:43:10   |   安装包版=2023-01-30 13:22:35
+    size_of_image    移植版=794624   |   安装包版=765952
+    size_of_code     移植版=596480   |   安装包版=578560
+    checksum         移植版=0x0   |   安装包版=0xc46c2
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023'   |   安装包版='Copyright (C) 2014'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=596031 | 安装包=578198
+        [.text] rsz: 移植=596480 | 安装包=578560
+        [.text] ent: 移植=5.581 | 安装包=5.57
+        [.rdata] vsz: 移植=109696 | 安装包=109736
+        [.rdata] ent: 移植=4.849 | 安装包=4.827
+        [.data] vsz: 移植=9228 | 安装包=9124
+        [.data] ent: 移植=3.965 | 安装包=3.959
+        [.idata] vsz: 移植=17212 | 安装包=15208
+        [.idata] rsz: 移植=17408 | 安装包=15360
+        [.idata] ent: 移植=4.872 | 安装包=4.874
+        [.rsrc] vsz: 移植=9017 | 安装包=7920
+        [.rsrc] rsz: 移植=9216 | 安装包=8192
+        [.rsrc] ent: 移植=3.627 | 安装包=4.566
+        [.reloc] vsz: 移植=24836 | 安装包=23300
+        [.reloc] rsz: 移植=25088 | 安装包=23552
+        [.reloc] ent: 移植=6.214 | 安装包=6.181
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=94 | 安装包=66
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=27 | 安装包=26
+    import_count: 移植=352 | 安装包=326
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTDataServer.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTDataServer.pdb']
+
+### SmarTEST Server\SmarTESTDiaryServer.exe
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:43:23   |   安装包版=2023-01-30 13:22:59
+    size_of_image    移植版=499712   |   安装包版=475136
+    size_of_code     移植版=340992   |   安装包版=324608
+    checksum         移植版=0x0   |   安装包版=0x73039
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023'   |   安装包版='Copyright (C) 2014'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=340949 | 安装包=324500
+        [.text] rsz: 移植=340992 | 安装包=324608
+        [.text] ent: 移植=5.416 | 安装包=5.382
+        [.rdata] vsz: 移植=83242 | 安装包=83208
+        [.rdata] ent: 移植=4.984 | 安装包=4.966
+        [.data] vsz: 移植=8124 | 安装包=8020
+        [.idata] vsz: 移植=17051 | 安装包=15085
+        [.idata] rsz: 移植=17408 | 安装包=15360
+        [.idata] ent: 移植=4.898 | 安装包=4.82
+        [.rsrc] vsz: 移植=9008 | 安装包=7924
+        [.rsrc] rsz: 移植=9216 | 安装包=8192
+        [.rsrc] ent: 移植=3.626 | 安装包=4.565
+        [.reloc] vsz: 移植=15283 | 安装包=13917
+        [.reloc] rsz: 移植=15360 | 安装包=14336
+        [.reloc] ent: 移植=6.255 | 安装包=6.109
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=92 | 安装包=65
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=27 | 安装包=26
+    import_count: 移植=348 | 安装包=323
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTDiaryServer.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\SmarTESTDiaryServer.pdb']
+
+### SmarTEST Server\plugins-optional\ARINCplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:26   |   安装包版=2023-01-30 13:24:45
+    size_of_image    移植版=712704   |   安装包版=688128
+    size_of_code     移植版=536064   |   安装包版=520192
+    sections:
+        [.text] vsz: 移植=535651 | 安装包=519715
+        [.text] rsz: 移植=536064 | 安装包=520192
+        [.text] ent: 移植=5.588 | 安装包=5.577
+        [.rdata] vsz: 移植=99147 | 安装包=99083
+        [.rdata] ent: 移植=5.013 | 安装包=4.991
+        [.data] vsz: 移植=8256 | 安装包=8144
+        [.data] ent: 移植=3.984 | 安装包=4.022
+        [.idata] vsz: 移植=16781 | 安装包=14899
+        [.idata] rsz: 移植=16896 | 安装包=15360
+        [.idata] ent: 移植=4.921 | 安装包=4.812
+        [.rsrc] ent: 移植=2.763 | 安装包=2.766
+        [.reloc] vsz: 移植=22367 | 安装包=20922
+        [.reloc] rsz: 移植=22528 | 安装包=20992
+        [.reloc] ent: 移植=6.229 | 安装包=6.206
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=100 | 安装包=74
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=330 | 安装包=306
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\ARINCplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\ARINCplugin.pdb']
+
+### SmarTEST Server\plugins-optional\RAWplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:12   |   安装包版=2023-01-30 13:24:25
+    size_of_image    移植版=704512   |   安装包版=679936
+    size_of_code     移植版=525312   |   安装包版=509952
+    sections:
+        [.text] vsz: 移植=525153 | 安装包=509699
+        [.text] rsz: 移植=525312 | 安装包=509952
+        [.text] ent: 移植=5.592 | 安装包=5.573
+        [.rdata] vsz: 移植=98521 | 安装包=98457
+        [.rdata] ent: 移植=5.01 | 安装包=4.992
+        [.data] vsz: 移植=8248 | 安装包=8136
+        [.data] ent: 移植=4.014 | 安装包=4.009
+        [.idata] vsz: 移植=16619 | 安装包=14654
+        [.idata] rsz: 移植=16896 | 安装包=14848
+        [.idata] ent: 移植=4.935 | 安装包=4.859
+        [.rsrc] ent: 移植=2.74 | 安装包=2.742
+        [.reloc] vsz: 移植=22048 | 安装包=20645
+        [.reloc] rsz: 移植=22528 | 安装包=20992
+        [.reloc] ent: 移植=6.189 | 安装包=6.157
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=99 | 安装包=72
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=328 | 安装包=303
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RAWplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RAWplugin.pdb']
+
+### SmarTEST Server\plugins-optional\TXTplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:49   |   安装包版=2023-01-30 13:25:18
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446606 | 安装包=1391254
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.661 | 安装包=5.626
+        [.rdata] vsz: 移植=238921 | 安装包=237401
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.432 | 安装包=4.413
+        [.data] vsz: 移植=31632 | 安装包=31528
+        [.data] ent: 移植=4.367 | 安装包=4.41
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.00cfg] ent: 移植=0.111 | 安装包=0.074
+        [.reloc] vsz: 移植=66020 | 安装包=62867
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.229 | 安装包=6.197
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\TXTplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\TXTplugin.pdb']
+
+### SmarTEST Server\plugins-optional\XMLplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:57   |   安装包版=2023-01-30 13:25:30
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446606 | 安装包=1391254
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.661 | 安装包=5.626
+        [.rdata] vsz: 移植=238921 | 安装包=237401
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.432 | 安装包=4.411
+        [.data] vsz: 移植=31632 | 安装包=31528
+        [.data] ent: 移植=4.367 | 安装包=4.41
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.reloc] vsz: 移植=66020 | 安装包=62867
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.229 | 安装包=6.197
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\XMLplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\XMLplugin.pdb']
+
+### SmarTEST Server\plugins\CSVplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:43:55   |   安装包版=2023-01-30 13:23:58
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446606 | 安装包=1391254
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.661 | 安装包=5.626
+        [.rdata] vsz: 移植=238921 | 安装包=237401
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.432 | 安装包=4.412
+        [.data] vsz: 移植=31632 | 安装包=31528
+        [.data] ent: 移植=4.367 | 安装包=4.41
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.00cfg] ent: 移植=0.111 | 安装包=0.074
+        [.reloc] vsz: 移植=66020 | 安装包=62867
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.229 | 安装包=6.197
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\CSVplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\CSVplugin.pdb']
+
+### SmarTEST Server\plugins\DATSplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:19   |   安装包版=2023-01-30 13:24:35
+    size_of_image    移植版=733184   |   安装包版=712704
+    size_of_code     移植版=557056   |   安装包版=540160
+    sections:
+        [.text] vsz: 移植=556765 | 安装包=539657
+        [.text] rsz: 移植=557056 | 安装包=540160
+        [.text] ent: 移植=5.597 | 安装包=5.574
+        [.rdata] vsz: 移植=101050 | 安装包=100922
+        [.rdata] ent: 移植=4.983 | 安装包=4.961
+        [.data] vsz: 移植=10008 | 安装包=9904
+        [.data] ent: 移植=3.944 | 安装包=4.011
+        [.idata] vsz: 移植=16827 | 安装包=14902
+        [.idata] rsz: 移植=16896 | 安装包=15360
+        [.idata] ent: 移植=4.896 | 安装包=4.75
+        [.rsrc] ent: 移植=2.735 | 安装包=2.731
+        [.reloc] vsz: 移植=23197 | 安装包=21637
+        [.reloc] rsz: 移植=23552 | 安装包=22016
+        [.reloc] ent: 移植=6.205 | 安装包=6.159
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=99 | 安装包=73
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=338 | 安装包=314
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\DATSplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\DATSplugin.pdb']
+
+### SmarTEST Server\plugins\FSTRMplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:33   |   安装包版=2023-01-30 13:24:54
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446606 | 安装包=1391270
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.66 | 安装包=5.626
+        [.rdata] vsz: 移植=238923 | 安装包=237403
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.433 | 安装包=4.413
+        [.data] vsz: 移植=31640 | 安装包=31536
+        [.data] ent: 移植=4.366 | 安装包=4.41
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.00cfg] ent: 移植=0.111 | 安装包=0.074
+        [.reloc] vsz: 移植=66020 | 安装包=62867
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.229 | 安装包=6.197
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\FSTRMplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\FSTRMplugin.pdb']
+
+### SmarTEST Server\plugins\RBFRplugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:05   |   安装包版=2023-01-30 13:24:14
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446606 | 安装包=1391270
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.661 | 安装包=5.625
+        [.rdata] vsz: 移植=238922 | 安装包=237402
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.431 | 安装包=4.412
+        [.data] vsz: 移植=31640 | 安装包=31536
+        [.data] ent: 移植=4.365 | 安装包=4.409
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.reloc] vsz: 移植=66018 | 安装包=62865
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.229 | 安装包=6.196
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RBFRplugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RBFRplugin.pdb']
+
+### SmarTEST Server\plugins\RPC3plugin.dll
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:44:41   |   安装包版=2023-01-30 13:25:06
+    size_of_image    移植版=1830912   |   安装包版=1761280
+    size_of_code     移植版=1446912   |   安装包版=1391616
+    sections:
+        [.text] vsz: 移植=1446622 | 安装包=1391270
+        [.text] rsz: 移植=1446912 | 安装包=1391616
+        [.text] ent: 移植=5.66 | 安装包=5.625
+        [.rdata] vsz: 移植=238922 | 安装包=237402
+        [.rdata] rsz: 移植=239104 | 安装包=237568
+        [.rdata] ent: 移植=4.426 | 安装包=4.41
+        [.data] vsz: 移植=31640 | 安装包=31536
+        [.data] ent: 移植=4.367 | 安装包=4.41
+        [.idata] vsz: 移植=17315 | 安装包=15390
+        [.idata] rsz: 移植=17408 | 安装包=15872
+        [.idata] ent: 移植=4.948 | 安装包=4.821
+        [.00cfg] ent: 移植=0.111 | 安装包=0.074
+        [.reloc] vsz: 移植=66022 | 安装包=62869
+        [.reloc] rsz: 移植=66048 | 安装包=62976
+        [.reloc] ent: 移植=6.231 | 安装包=6.199
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=88 | 安装包=91
+        MSVCP140.dll                   移植=103 | 安装包=77
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=18 | 安装包=17
+    import_count: 移植=344 | 安装包=320
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RPC3plugin.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\plugins\\RPC3plugin.pdb']
+
+### SmarTEST Tools\AcsDump.exe
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:39:50   |   安装包版=2023-01-30 13:13:35
+    size_of_image    移植版=1720320   |   安装包版=1695744
+    size_of_code     移植版=1262592   |   安装包版=1250304
+    checksum         移植版=0x0   |   安装包版=0x1a279e
+    ver.LegalCopyright         移植版='Copyright © 2023'   |   安装包版='Copyright © 2006'
+    sections:
+        [.text] vsz: 移植=1262444 | 安装包=1250196
+        [.text] rsz: 移植=1262592 | 安装包=1250304
+        [.text] ent: 移植=5.477 | 安装包=5.484
+        [.rdata] vsz: 移植=285796 | 安装包=285752
+        [.rdata] ent: 移植=4.221 | 安装包=4.223
+        [.data] vsz: 移植=25828 | 安装包=25772
+        [.data] ent: 移植=3.915 | 安装包=3.91
+        [.idata] vsz: 移植=35540 | 安装包=33607
+        [.idata] rsz: 移植=35840 | 安装包=33792
+        [.idata] ent: 移植=5.23 | 安装包=5.133
+        [.rsrc] vsz: 移植=89200 | 安装包=74212
+        [.rsrc] rsz: 移植=89600 | 安装包=74240
+        [.rsrc] ent: 移植=3.382 | 安装包=4.007
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=129 | 安装包=131
+        MSVCP140.dll                   移植=90 | 安装包=65
+        api-ms-win-crt-runtime-l1-1-0.dll 移植=27 | 安装包=26
+    import_count: 移植=1777 | 安装包=1753
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\AcsDump.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\AcsDump.pdb']
+
+### TestExplorer\TestExplorer.exe
+    linker           移植版=14.38   |   安装包版=14.33
+    timestamp        移植版=2024-04-23 14:35:11   |   安装包版=2023-01-30 13:01:12
+    size_of_image    移植版=10928128   |   安装包版=10838016
+    size_of_code     移植版=7255552   |   安装包版=7174656
+    ver.FileVersion            移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    ver.LegalCopyright         移植版='Copyright (C) 2023'   |   安装包版='Copyright (C) 2013'
+    ver.ProductVersion         移植版='v2023.1.4-b170'   |   安装包版='v2022.1.2-b96'
+    sections:
+        [.text] vsz: 移植=7255494 | 安装包=7174580
+        [.text] rsz: 移植=7255552 | 安装包=7174656
+        [.text] ent: 移植=5.707 | 安装包=5.701
+        [.rdata] vsz: 移植=1567520 | 安装包=1563680
+        [.rdata] rsz: 移植=1567744 | 安装包=1564160
+        [.rdata] ent: 移植=4.062 | 安装包=4.05
+        [.data] vsz: 移植=205492 | 安装包=205380
+        [.data] ent: 移植=4.778 | 安装包=4.794
+        [.idata] vsz: 移植=49312 | 安装包=47294
+        [.idata] rsz: 移植=49664 | 安装包=47616
+        [.idata] ent: 移植=5.267 | 安装包=5.249
+        [.rsrc] vsz: 移植=1823059 | 安装包=1823049
+    imports(模块->函数数):
+        KERNEL32.dll                   移植=192 | 安装包=193
+        MSVCP140.dll                   移植=123 | 安装包=95
+    import_count: 移植=2306 | 安装包=2279
+    pdb: 移植=['d:\\Jenkins\\workspace\\2023R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\TestExplorer.pdb'] | 安装包=['d:\\Jenkins\\workspace\\2022R1_SmarTEST\\OS\\win32-vs2022\\Win32-bin-v143\\TestExplorer.pdb']
+
+### Uninstall.exe
+    ver.FileVersion            移植版='2023.1.4.170'   |   安装包版='2022.1.2.96'
+    ver.LegalCopyright         移植版='Copyright (c) 1999 - 2023 Moog'   |   安装包版='Copyright (c) 1999 - 2018 Moog'
+    ver.ProductVersion         移植版='2023R1.4'   |   安装包版='2022R1.2'
+    sections:
+        [.rsrc] vsz: 移植=18512 | 安装包=18504
+        [.rsrc] ent: 移植=5.442 | 安装包=5.441
+
+## B. 仅一侧存在的 PE 文件
+
+    [仅安装包版] RTFE Ringbuffer Analyzer\brtfe2csv.exe
+    [仅安装包版] SMC Proxy Manager\SmcProxyManager.exe
+    [仅安装包版] SmarTEST Export Tool\SQLite3VB.dll
+
+## C. 安全相关标志汇总（DllCharacteristics）
+
+文件                                                        移植版                                           安装包版
+DhcpServer\dhcpsrv.exe                                                                                  
+DhcpServer\dhcpwiz.exe                                                                                  
+SmarTEST Hardware Emulators\RTFE\lsapiw64.dll             HIGH_ENTROPY_VA,DYNAMIC_BASE,NX_COMPAT        HIGH_ENTROPY_VA,DYNAMIC_BASE,NX_COMPAT
+SmarTEST Hardware Emulators\RTFE\lspmgmtinit64.dll        HIGH_ENTROPY_VA,DYNAMIC_BASE,NX_COMPAT        HIGH_ENTROPY_VA,DYNAMIC_BASE,NX_COMPAT
+SmarTEST Hardware Emulators\RTFE\ntsim_sbc.exe            NX_COMPAT                                     NX_COMPAT
+SmarTEST Host\smartest.exe                                NX_COMPAT                                     NX_COMPAT
+SmarTEST Host\sqlite3.dll                                                                               
+SmarTEST Server\SmarTESTBackupServer.exe                  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE
+SmarTEST Server\SmarTESTDataServer.exe                    DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE
+SmarTEST Server\SmarTESTDiaryServer.exe                   DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE
+SmarTEST Server\plugins-optional\ARINCplugin.dll          DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins-optional\RAWplugin.dll            DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins-optional\TXTplugin.dll            DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins-optional\XMLplugin.dll            DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins\CSVplugin.dll                     DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins\DATSplugin.dll                    DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins\FSTRMplugin.dll                   DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins\RBFRplugin.dll                    DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Server\plugins\RPC3plugin.dll                    DYNAMIC_BASE,NX_COMPAT                        DYNAMIC_BASE,NX_COMPAT
+SmarTEST Tools\AcsDump.exe                                NX_COMPAT,TERMINAL_SERVER_AWARE               NX_COMPAT,TERMINAL_SERVER_AWARE
+SmarTEST Tools\SecurityServer.exe                                                                       
+TFtpdeamon\Tftpd64_SE-uninstall.exe                       TERMINAL_SERVER_AWARE                         TERMINAL_SERVER_AWARE
+TFtpdeamon\instsrv.exe                                    TERMINAL_SERVER_AWARE                         TERMINAL_SERVER_AWARE
+TFtpdeamon\srvany.exe                                     TERMINAL_SERVER_AWARE                         TERMINAL_SERVER_AWARE
+TFtpdeamon\tftpd64_gui.exe                                DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE
+TFtpdeamon\tftpd64_svc.exe                                DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE  DYNAMIC_BASE,NX_COMPAT,TERMINAL_SERVER_AWARE
+TestExplorer\TestExplorer.exe                             NX_COMPAT,TERMINAL_SERVER_AWARE               NX_COMPAT,TERMINAL_SERVER_AWARE
+Uninstall.exe                                             DYNAMIC_BASE,NX_COMPAT,NO_SEH,TERMINAL_SERVER_AWAREDYNAMIC_BASE,NX_COMPAT,NO_SEH,TERMINAL_SERVER_AWARE
+
+## D. 链接器版本 / 编译器世代
+
+文件                                                        移植版 CL      安装包版 CL     移植版 时间戳               安装包版 时间戳
+DhcpServer\dhcpsrv.exe                                    6.0         6.0         2016-07-17 08:35:25   2016-07-17 08:35:25
+DhcpServer\dhcpwiz.exe                                    6.0         6.0         2016-07-17 08:42:54   2016-07-17 08:42:54
+SmarTEST Hardware Emulators\RTFE\lsapiw64.dll             11.0        11.0        2021-06-08 12:45:07   2021-06-08 12:45:07
+SmarTEST Hardware Emulators\RTFE\lspmgmtinit64.dll        11.0        11.0        2021-06-08 12:54:43   2021-06-08 12:54:43
+SmarTEST Hardware Emulators\RTFE\ntsim_sbc.exe            2.40        2.38        2024-04-23 14:39:52   2023-01-30 13:14:04
+SmarTEST Host\smartest.exe                                2.40        2.38        2024-04-23 14:43:39   2023-01-30 13:24:34
+SmarTEST Host\sqlite3.dll                                 9.0         9.0         2020-12-01 22:49:47   2020-12-01 22:49:47
+SmarTEST Server\SmarTESTBackupServer.exe                  14.38       14.33       2024-04-23 14:42:17   2023-01-30 13:20:32
+SmarTEST Server\SmarTESTDataServer.exe                    14.38       14.33       2024-04-23 14:43:10   2023-01-30 13:22:35
+SmarTEST Server\SmarTESTDiaryServer.exe                   14.38       14.33       2024-04-23 14:43:23   2023-01-30 13:22:59
+SmarTEST Server\plugins-optional\ARINCplugin.dll          14.38       14.33       2024-04-23 14:44:26   2023-01-30 13:24:45
+SmarTEST Server\plugins-optional\RAWplugin.dll            14.38       14.33       2024-04-23 14:44:12   2023-01-30 13:24:25
+SmarTEST Server\plugins-optional\TXTplugin.dll            14.38       14.33       2024-04-23 14:44:49   2023-01-30 13:25:18
+SmarTEST Server\plugins-optional\XMLplugin.dll            14.38       14.33       2024-04-23 14:44:57   2023-01-30 13:25:30
+SmarTEST Server\plugins\CSVplugin.dll                     14.38       14.33       2024-04-23 14:43:55   2023-01-30 13:23:58
+SmarTEST Server\plugins\DATSplugin.dll                    14.38       14.33       2024-04-23 14:44:19   2023-01-30 13:24:35
+SmarTEST Server\plugins\FSTRMplugin.dll                   14.38       14.33       2024-04-23 14:44:33   2023-01-30 13:24:54
+SmarTEST Server\plugins\RBFRplugin.dll                    14.38       14.33       2024-04-23 14:44:05   2023-01-30 13:24:14
+SmarTEST Server\plugins\RPC3plugin.dll                    14.38       14.33       2024-04-23 14:44:41   2023-01-30 13:25:06
+SmarTEST Tools\AcsDump.exe                                14.38       14.33       2024-04-23 14:39:50   2023-01-30 13:13:35
+SmarTEST Tools\SecurityServer.exe                         6.0         6.0         2004-04-29 15:42:24   2004-04-29 15:42:24
+TFtpdeamon\Tftpd64_SE-uninstall.exe                       6.0         6.0         2016-04-02 03:20:13   2016-04-02 03:20:13
+TFtpdeamon\instsrv.exe                                    7.10        7.10        2003-04-19 01:05:50   2003-04-19 01:05:50
+TFtpdeamon\srvany.exe                                     7.10        7.10        2003-04-19 01:06:25   2003-04-19 01:06:25
+TFtpdeamon\tftpd64_gui.exe                                10.0        10.0        2018-05-05 20:48:19   2018-05-05 20:48:19
+TFtpdeamon\tftpd64_svc.exe                                10.0        10.0        2018-05-05 20:48:19   2018-05-05 20:48:19
+TestExplorer\TestExplorer.exe                             14.38       14.33       2024-04-23 14:35:11   2023-01-30 13:01:12
+Uninstall.exe                                             6.0         6.0         2018-01-30 03:57:45   2018-01-30 03:57:45

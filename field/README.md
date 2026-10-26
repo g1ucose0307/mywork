@@ -1,7 +1,7 @@
 # 实机测试工作区
 
 > 本目录是**实机摸底与证据采集**阶段的工作区。
-> 规范来源：`实机摸底与证据采集方案_初稿V0.1.md`（下称"方案"）。本目录只做落地，不另立规范。
+> 规范来源：`实机摸底与证据采集方案_初稿V0.2.md`（下称"方案"）。本目录只做落地，不另立规范。
 
 ---
 
@@ -21,7 +21,7 @@
 ```
 field/                          ← 本目录，纳入 git（只有文本与小图）
 ├── README.md                   本说明
-├── 00-registry/                附录 A–M 的活表（持续更新）
+├── 00-registry/                附录 A–O 的活表（持续更新）
 │   ├── A-environment-freeze.md       环境冻结清单（E-01~E-14）
 │   ├── B-function-inventory.md       功能清单
 │   ├── C-ui-inventory.md             界面清单
@@ -33,8 +33,10 @@ field/                          ← 本目录，纳入 git（只有文本与小�
 │   ├── I-hw-fw-version-matrix.md     硬件/固件版本矩阵
 │   ├── J-conclusion-reconciliation.md 结论对账表
 │   ├── L-dangerous-op-checklist.md   危险操作检查单
-│   └── M-legacy-asset-index.md       汉化遗留资产索引
-├── 01-scenarios/               14 个测试域的清单 + 场景卡（D0–D13）
+│   ├── M-legacy-asset-index.md       汉化遗留资产索引
+│   ├── N-coexistence-decision-table.md 新旧共存判定表（D15）
+│   └── O-precision-tolerance-table.md  精度容差表（D17）
+├── 01-scenarios/               18 个测试域的清单 + 场景卡（D0–D17）
 ├── 02-intake/                  开工前必须取得的输入（I-01~I-12）
 ├── 03-evidence-index/          证据包总索引（含哈希清单）
 └── 04-templates/               证据包与场景卡模板

@@ -1,0 +1,73 @@
+2026-09-30 11:55:17.337 | Diskfile found : .\DISKFILE
+DISK INDEX DATA
+  ID: FcsTestSystems index, Version:  2, Number of Areas:  9
+  Browser Data           (Area  2) start block:  1, end block:  32000, size in blocks:  32000
+  Time Session           (Area  3) start block:  32001, end block:  32205, size in blocks:  205
+  Time Session backup    (Area  4) start block:  32206, end block:  32410, size in blocks:  205
+  Storage data           (Area  5) start block:  32411, end block:  83598, size in blocks:  51188
+  Diary Day Index        (Area  8) start block:  83599, end block:  99982, size in blocks:  16384
+  Diary Day Index backup (Area  9) start block:  99983, end block:  99987, size in blocks:  5
+  Diary data             (Area 10) start block:  99988, end block:  99992, size in blocks:  5
+  RTFE settings          (Area  6) start block:  99997, end block:  99997, size in blocks:  1
+  Debug settings         (Area  7) start block:  99998, end block:  99998, size in blocks:  1
+  Disk Index backup      (Area  1) start block:  99999, end block:  99999, size in blocks:  1
+  Disk Index             (Area  0) start block:  100000, end block:  100000, size in blocks:  1
+End Disk index data (chksum :  5199)
+2026-09-30 11:55:17.349 | created log file .\LOG.TXT
+2026-09-30 11:55:17.349 |                                                                                                                                                                                                                                                                 ...
+2026-09-30 11:55:17.349 | NUMBER OF RINGS       8
+2026-09-30 11:55:17.349 | NUMBER OF ACUS/RING   8
+2026-09-30 11:55:17.349 | RTFE SIMULATOR
+2026-09-30 11:55:17.349 | BuildInfoGlue v2023.1.4-b170/ was built on Tue, Apr 23, 2024 4:29:05 PM by [release build]
+2026-09-30 11:55:17.354 | Diary io initialized
+2026-09-30 11:55:18.850 | REPLY: CLOSE_HANDLER : kCloseConnectionHandler
+2026-09-30 11:55:18.851 | Failed to connect to SDS server: 127.0.0.1
+2026-09-30 11:55:27.356 | INITIALIZING SMARTNET Finished
+2026-09-30 11:55:27.356 | MAIN_LOOP_INTERVAL_IN_MICROSECONDS = 10000
+2026-09-30 11:55:27.562 | SBC_MPI initialized
+2026-09-30 11:55:27.563 | ACU and MPI initialized
+2026-09-30 11:55:27.563 | ESD/UPDATESTATE/Current state: IDLE, Prev: IDLE
+2026-09-30 11:55:27.564 | DATA_STORAGE_MANAGER initialized
+2026-09-30 11:55:27.566 | MAINTENANCE_SESSIONS read properties from RTFE disk.
+2026-09-30 11:55:27.569 | MAINTENANCE_SESSIONS initialized
+2026-09-30 11:55:27.569 | ACU initialized
+2026-09-30 11:55:27.569 | MPI_TRANSFER_FUNCTIONS initialized
+2026-09-30 11:55:27.569 | MAINTENANCE_SAMPLER initialized
+2026-09-30 11:55:27.569 | Limit check interval value: 5
+2026-09-30 11:55:27.569 | Process check interval value: 1
+2026-09-30 11:55:27.569 | Download check interval value: 1
+2026-09-30 11:55:27.569 | Connect_loop started.
+2026-09-30 11:55:27.569 | Getting SCU Calibration status
+2026-09-30 11:55:27.569 | RTFE_API_HANDLER started.
+2026-09-30 11:55:30.049 | Setting Controller properties
+2026-09-30 11:55:30.049 | Setting Controller properties finished
+2026-09-30 11:55:30.060 | Getting SMC version number
+2026-09-30 11:55:31.102 | Getting SMC MAC address
+2026-09-30 11:55:32.170 | Getting uLan devices
+2026-09-30 11:55:37.441 | Getting uLan contents
+2026-09-30 11:55:41.102 | MAIN                      prio: 16 main_task_0000000001F809A0
+2026-09-30 11:55:41.102 | SCHEDULER_TASK            prio: 30 scheduler_task_0000000008B27440
+2026-09-30 11:55:41.102 | SMARTNET_RT_TASK          prio: 28 smartnet_rt_handler_00000000020070B0
+2026-09-30 11:55:41.102 | DISK_IO_TASK              prio: 23 disk_io_0000000002010230
+2026-09-30 11:55:41.102 | GENERATION_TASK           prio: 27 generation_task_00000000060B2F20
+2026-09-30 11:55:41.102 | STORAGE_TASK              prio: 26 storage_task_00000000060B3CB0
+2026-09-30 11:55:41.102 | FNET_TASK                 prio: 25 fnet_update_task_000000000200B840
+2026-09-30 11:55:41.102 | SBC_TASK                  prio: 24 sbc_0000000009856020
+2026-09-30 11:55:41.102 | UI_UPDATE_TASK            prio: 22 ui_update_task_000000000932EB40
+2026-09-30 11:55:41.102 | SMARTNET_NRT_TASK         prio: 21 smartnet_cmd_handler_0000000002003AB0
+2026-09-30 11:55:41.102 | BACKUP_TASK               prio: 20 config_backup_000000000932D020
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_1       prio: 17 rtfe_api_tasks(1)_0000000008B23020
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_2       prio: 17 rtfe_api_tasks(2)_0000000008B266B0
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_3       prio: 17 rtfe_api_tasks(3)_0000000008B24B90
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_4       prio: 17 rtfe_api_tasks(4)_0000000008B23E00
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_5       prio: 17 rtfe_api_tasks(5)_0000000008B25920
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_6       prio: 17 rtfe_api_tasks(6)_0000000008B281D0
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_7       prio: 17 rtfe_api_tasks(7)_0000000008B29CF0
+2026-09-30 11:55:41.102 | RTFE_SESSION_TASK_8       prio: 17 rtfe_api_tasks(8)_0000000008B28F60
+2026-09-30 11:55:41.102 | SDS_EXPORT_STATE_TASK     prio: 16 est_0000000006334100
+2026-09-30 11:55:41.102 | SDS_CMD_HANDLER_TASK      prio: 15 sds_cmd_handler_0000000002018DB0
+2026-09-30 11:55:41.102 | RTFE_API_HANDLER_TASK     prio: 14 rtfe_api_hander_000000000932DDB0
+2026-09-30 11:55:41.102 | RTFE_CONFIG_WRITE_TASK    prio: 13 save_task_0000000009D49750
+2026-09-30 11:55:41.102 | DIARY_IO_TASK             prio: 10 diary_export_0000000002014FE0
+2026-09-30 11:55:41.102 | RAID_UPDATE_TASK          prio: 9  raid_update_task_0000000001FB0E90
+2026-09-30 11:55:41.102 | RTFE initialize completed

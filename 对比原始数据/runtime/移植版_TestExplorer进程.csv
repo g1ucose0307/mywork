@@ -1,0 +1,365 @@
+﻿"ProcessId","ParentProcessId","Name","ExecutablePath"
+"0","0","System Idle Process",
+"4","0","System",
+"236","4","Secure System",
+"280","4","Registry",
+"376","1752","svchost.exe",
+"776","1752","svchost.exe",
+"1028","4","smss.exe",
+"1252","1752","WUDFHost.exe",
+"1300","1752","WUDFHost.exe",
+"1548","1340","csrss.exe",
+"1672","1752","svchost.exe",
+"1676","1340","wininit.exe",
+"1752","1676","services.exe",
+"1772","1676","LsaIso.exe",
+"1780","1676","lsass.exe",
+"1912","1752","svchost.exe",
+"1924","1752","WUDFHost.exe",
+"1964","1676","fontdrvhost.exe",
+"2040","1752","svchost.exe",
+"2088","1752","WUDFHost.exe",
+"2140","1752","WUDFHost.exe",
+"2188","1752","WUDFHost.exe",
+"2248","1752","WUDFHost.exe",
+"2300","1752","WUDFCompanionHost.exe",
+"2444","1752","WmiApSrv.exe",
+"2452","8228","PresentMonService.exe",
+"2468","2452","conhost.exe",
+"2480","1752","svchost.exe",
+"2496","1752","svchost.exe",
+"2520","1752","svchost.exe",
+"2668","1752","svchost.exe",
+"2728","1752","svchost.exe",
+"2880","1752","svchost.exe",
+"2888","1752","svchost.exe",
+"2956","1752","svchost.exe",
+"2988","1752","svchost.exe",
+"3012","1752","svchost.exe",
+"3036","1752","svchost.exe",
+"3112","1752","svchost.exe",
+"3128","1752","svchost.exe",
+"3212","1752","svchost.exe",
+"3428","1752","svchost.exe",
+"3532","4","Memory Compression",
+"3536","1752","svchost.exe",
+"3732","1752","NVDisplay.Container.exe",
+"3760","1752","svchost.exe",
+"3816","1752","svchost.exe",
+"3824","1752","svchost.exe",
+"3928","1752","svchost.exe",
+"3972","1752","svchost.exe",
+"4028","1752","svchost.exe",
+"4036","1752","svchost.exe",
+"4044","1752","svchost.exe",
+"4068","1752","svchost.exe",
+"4140","1752","svchost.exe",
+"4204","1752","svchost.exe",
+"4240","1752","svchost.exe",
+"4272","1752","svchost.exe",
+"4284","1752","svchost.exe",
+"4388","1752","svchost.exe",
+"4444","1752","svchost.exe",
+"4572","1752","svchost.exe",
+"4636","1752","svchost.exe",
+"4676","1752","svchost.exe",
+"4684","1752","svchost.exe",
+"4688","1752","svchost.exe",
+"4724","1752","svchost.exe",
+"4772","1752","svchost.exe",
+"4912","1752","spoolsv.exe",
+"5072","1752","svchost.exe",
+"5116","1752","svchost.exe",
+"5140","1752","svchost.exe",
+"5156","1752","DAX3API.exe",
+"5164","1752","svchost.exe",
+"5172","1752","svchost.exe",
+"5184","1752","ElevocControlService.exe",
+"5192","1752","ipfsvc.exe",
+"5200","1752","svchost.exe",
+"5208","1752","IntelAnalyticsService.exe",
+"5216","1752","IntelAudioService.exe",
+"5224","1752","ElasTap2ConnectService.exe",
+"5236","1752","ElabsSSPSystemService.exe",
+"5248","1752","Everything.exe",
+"5324","1752","OfficeClickToRun.exe",
+"5340","1752","ipf_uf.exe",
+"5392","1752","svchost.exe",
+"5432","1752","LenovoUtilityService.exe",
+"5464","1752","LNVDispatcherService.exe",
+"5544","1752","svchost.exe",
+"5636","1752","LvfInstallService.exe",
+"5744","1752","MSOfficePLUSService.exe",
+"5768","1752","nvcontainer.exe",
+"5808","1752","MpDefenderCoreService.exe",
+"5860","1752","RtkAudUService64.exe",
+"5904","1752","LenovoVantageService.exe",
+"5916","1752","svchost.exe",
+"5944","1752","UDClientService.exe",
+"5956","1752","WifiAutoInstallSrv.exe",
+"6040","1752","svchost.exe",
+"6064","1752","MsMpEng.exe",
+"6108","1752","WMIRegistrationService.exe",
+"6116","1752","svchost.exe",
+"6128","1752","wslservice.exe",
+"6336","1752","RTUWPSrvcMain.exe",
+"6460","1752","svchost.exe",
+"6692","1752","WUDFHost.exe",
+"6916","1752","svchost.exe",
+"7016","1752","svchost.exe",
+"7068","1752","WUDFCompanionHost.exe",
+"7264","1752","svchost.exe",
+"7348","105252","NVIDIA Overlay.exe","C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe"
+"7392","6916","NgcIso.exe",
+"7892","1752","Locator.exe",
+"7992","1912","WmiPrvSE.exe",
+"8040","1752","svchost.exe",
+"8208","1752","svchost.exe",
+"8228","1752","IntelGraphicsSoftware.Service.exe",
+"8492","1912","unsecapp.exe",
+"8968","1752","svchost.exe",
+"9016","1752","vmcompute.exe",
+"9164","1752","svchost.exe",
+"9252","5140","AggregatorHost.exe",
+"9728","1752","svchost.exe",
+"9800","1752","svchost.exe",
+"10108","4676","wlanext.exe",
+"10820","1752","svchost.exe",
+"11092","1752","svchost.exe",
+"11248","5944","AppProvisioningPlugin.exe",
+"11292","11248","conhost.exe",
+"11332","1752","svchost.exe",
+"12136","1752","svchost.exe",
+"12156","1752","svchost.exe",
+"12164","1752","svchost.exe",
+"13684","1752","svchost.exe",
+"14692","1752","svchost.exe",
+"14940","5904","LenovoVantage-(VantageCoreAddin).exe",
+"15724","1752","svchost.exe",
+"15788","1752","svchost.exe",
+"17608","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"19164","111132","CCXProcess.exe","C:\Program Files\Adobe\Adobe Creative Cloud Experience\CCXProcess.exe"
+"19344","1752","svchost.exe",
+"19404","1752","SearchIndexer.exe",
+"19640","31228","tailscaled.exe",
+"19740","1752","svchost.exe",
+"19868","1752","SecurityHealthService.exe",
+"20312","1752","NisSrv.exe",
+"20396","1752","svchost.exe",
+"23308","1752","svchost.exe",
+"23392","1752","svchost.exe",
+"25804","1752","svchost.exe",
+"26540","1752","svchost.exe",
+"26892","1752","svchost.exe",
+"27088","116672","browser.exe",
+"29204","113992","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"30872","1752","svchost.exe",
+"31228","1752","tailscaled.exe",
+"31620","7016","dasHost.exe",
+"36600","1752","svchost.exe",
+"36892","1752","SensorFusionService.exe",
+"39348","1752","steamservice.exe",
+"52080","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"65280","100188","fontdrvhost.exe",
+"65520","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"65856","116672","browser.exe",
+"66992","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"67472","113992","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"67708","74892","conhost.exe","C:\Windows\system32\conhost.exe"
+"68524","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"69328","1912","AppActions.exe","C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe"
+"73056","85660","YunDetectService.exe","D:\program\BaiduNetdisk\YunDetectService.exe"
+"73376","91600","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"73460","5904","LenovoVantage-(LenovoMachineFixUserAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(LenovoMachineFixUserAddin).exe"
+"73996","115408","vmmemWSL",
+"74892","112604","bash.exe","C:\Program Files\Git\bin\bash.exe"
+"75320","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"76912","104404","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"78132","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"79932","85660","SecurityHealthSystray.exe","C:\Windows\System32\SecurityHealthSystray.exe"
+"80196","93956","tail.exe","C:\Program Files\Git\usr\bin\tail.exe"
+"80336","5768","nvcontainer.exe","C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe"
+"80720","109240","wslhost.exe","C:\Program Files\WSL\wslhost.exe"
+"81368","104592","conhost.exe",
+"81436","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"81796","105252","NVIDIA Overlay.exe","C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe"
+"82120","116424","conhost.exe","C:\Windows\system32\conhost.exe"
+"83364","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"83712","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"83772","5340","ipf_helper.exe","C:\Windows\System32\DriverStore\FileRepository\ipf_cpu.inf_amd64_4b6a23f61a3d7da1\ipf_helper.exe"
+"83876","1912","ShellExperienceHost.exe","C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe"
+"84056","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"84336","3012","RNIdleTask.exe","C:\Windows\System32\drivers\Intel\ICPS\RNIdleTask.exe"
+"84388","93344","TestExplorer.exe","C:\Program Files (x86)\Moog\AeroTEST\TestExplorer\TestExplorer.exe"
+"84408","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"84624","74892","bash.exe","C:\Program Files\Git\bin\..\usr\bin\bash.exe"
+"85412","5904","LenovoVantage-(LenovoSecurityAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(LenovoSecurityAddin).exe"
+"85528","95864","conhost.exe","C:\Windows\system32\conhost.exe"
+"85660","94556","explorer.exe","C:\Windows\Explorer.EXE"
+"85712","5156","DAX3API.exe",
+"86160","97364","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"86236","94472","wsl.exe","C:\Program Files\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.14.0_x64__8wekyb3d8bbwe\wsl.exe"
+"86696","3012","taskhostw.exe","C:\Windows\system32\taskhostw.exe"
+"86804","1912","WidgetService.exe","C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.19.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe"
+"86912","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"87092","110556","rail.exe",
+"87112","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"87336","114836","msrdc.exe","C:\Program Files\WSL\msrdc.exe"
+"87408","73460","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"87476","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"87816","104404","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"88032","1556","timeout.exe","C:\Program Files\Git\usr\bin\timeout.exe"
+"88136","1752","svchost.exe",
+"88580","5904","LenovoVantage-(LenovoDisplayAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(LenovoDisplayAddin).exe"
+"88640","91600","OpenConsole.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\resources\node_modules\node-pty\build\Release\conpty\OpenConsole.exe"
+"88704","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"88756","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"88828","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"88848","5432","FnHotkeyCapsLKNumLK.exe",
+"89024","3012","taskhostw.exe",
+"89664","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"89688","104404","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"89696","1912","UserOOBEBroker.exe","C:\Windows\System32\oobe\UserOOBEBroker.exe"
+"90136","88032","timeout.exe","C:\Program Files\Git\usr\bin\timeout.exe"
+"90260","1912","SDXHelper.exe","C:\Program Files\Microsoft Office\Root\Office16\SDXHelper.exe"
+"90468","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"90820","110556","wegame_env.exe",
+"90860","1912","Widgets.exe","C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.21100.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe"
+"90920","6064","DefenderSessionHelper.exe","C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26080.4-0\DefenderSessionHelper.exe"
+"91264","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"91296","5904","LenovoVantage-(GenericTelemetryAddin).exe",
+"91340","113992","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"91360","105260","MoNotificationUx.exe","C:\Windows\uus\AMD64\MoNotificationUx.exe"
+"91600","94472","Orca.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\Orca.exe"
+"91612","1912","WmiPrvSE.exe",
+"92072","105452","TranslucentTaskbar.exe","C:\Program Files\WindowsApps\32533HUXSoft.9822F2EDBFF3_2.1.7.0_x64__aep6pg3hkma3e\TranslucentTaskbar.exe"
+"92288","116672","browser.exe",
+"92488","105252","NVIDIA Overlay.exe","C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe"
+"92596","5236","ElabsSSPSystemDaemon.exe","C:\Windows\System32\DriverStore\FileRepository\elabssspengine.inf_amd64_b77b9b283c4c5df0\ElabsSSPSystemDaemon.exe"
+"92624","1912","unsecapp.exe","C:\Windows\system32\wbem\unsecapp.exe"
+"93132","91600","OpenConsole.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\resources\node_modules\node-pty\build\Release\conpty\OpenConsole.exe"
+"93344","90136","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"93416","113992","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"93652","86236","wsl.exe","C:\Program Files\WSL\wsl.exe"
+"93784","104404","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"93844","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"94272","116672","browser.exe",
+"94360","5768","nvcontainer.exe","C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe"
+"94472","85660","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"94648","1912","RuntimeBroker.exe","C:\Windows\System32\RuntimeBroker.exe"
+"94740","1752","svchost.exe",
+"95036","1912","unsecapp.exe",
+"95444","1912","backgroundTaskHost.exe","C:\Windows\system32\backgroundTaskHost.exe"
+"95468","94472","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"95576","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"95676","88704","Orca.exe","C:\Users\yyy\AppData\Local\Programs\orca\Orca.exe"
+"95744","105408","wslhost.exe","C:\Program Files\WSL\wslhost.exe"
+"95864","94472","wsl.exe","C:\Program Files\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.14.0_x64__8wekyb3d8bbwe\wsl.exe"
+"96140","95744","conhost.exe","C:\Windows\system32\conhost.exe"
+"96284","96892","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"96440","103368","node.exe","C:\Program Files\nodejs\node.exe"
+"96712","1752","svchost.exe",
+"96840","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"96856","116488","Clash for Windows.exe","D:\program\Clash.for.Windows-0.20.16.4-ikuuu\Clash.for.Windows-0.20.16-ikuuu\Clash for Windows.exe"
+"96892","1912","SearchHost.exe","C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe"
+"97088","91600","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"97364","85660","steam.exe","D:\program\steam\steam.exe"
+"97380","80720","conhost.exe","C:\Windows\system32\conhost.exe"
+"97412","5432","FnHotkeyUtility.exe","C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_5e21bf389d23855a\FnHotkeyUtility.exe"
+"97992","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"98148","116488","Clash for Windows.exe","D:\program\Clash.for.Windows-0.20.16.4-ikuuu\Clash.for.Windows-0.20.16-ikuuu\Clash for Windows.exe"
+"98428","113992","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"98728","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"99684","5464","LNV_DES.exe",
+"99768","1912","TextInputHost.exe","C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe"
+"100144","87408","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"100188","69676","winlogon.exe",
+"100332","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"100376","94472","wsl.exe","C:\Program Files\WindowsApps\MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.14.0_x64__8wekyb3d8bbwe\wsl.exe"
+"100436","91600","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"100500","87408","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"100800","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"100828","5860","RtkAudUService64.exe",
+"100940","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"101096","92596","conhost.exe","C:\Windows\system32\conhost.exe"
+"101136","5904","LenovoVantage-(BatteryWidgetAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(BatteryWidgetAddin).exe"
+"101160","5768","nvsphelper64.exe",
+"101316","107756","conhost.exe","C:\Windows\system32\conhost.exe"
+"101768","73376","node.exe","C:\Program Files\nodejs\node.exe"
+"101976","1752","svchost.exe",
+"102420","1752","svchost.exe",
+"102552","36892","Win32Controller.exe","C:\Windows\System32\DriverStore\FileRepository\lnvsensorfusion.inf_amd64_c3875f4d979d1501\Win32Controller.exe"
+"102572","1912","dllhost.exe","C:\Windows\system32\DllHost.exe"
+"102636","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"103080","1912","RuntimeBroker.exe","C:\Windows\System32\RuntimeBroker.exe"
+"103120","1912","ChsIME.exe",
+"103136","86236","conhost.exe","C:\Windows\system32\conhost.exe"
+"103204","104592","clash-win64.exe",
+"103368","91600","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"103380","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"103440","69676","csrss.exe",
+"103832","85660","tailscale-ipn.exe","C:\Program Files\Tailscale\tailscale-ipn.exe"
+"104216","1912","dllhost.exe","C:\Windows\system32\DllHost.exe"
+"104256","19164","node.exe","C:\Program Files\Adobe\Adobe Creative Cloud Experience\libs\node.exe"
+"104328","1912","WmiPrvSE.exe",
+"104356","91600","OpenConsole.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\resources\node_modules\node-pty\build\Release\conpty\OpenConsole.exe"
+"104404","85660","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"104492","116672","browser.exe",
+"104552","114836","conhost.exe","C:\Windows\system32\conhost.exe"
+"104592","3012","clash-core-service.exe",
+"104648","104256","conhost.exe","C:\Windows\system32\conhost.exe"
+"105036","1912","RuntimeBroker.exe","C:\Windows\System32\RuntimeBroker.exe"
+"105052","1912","RuntimeBroker.exe","C:\Windows\System32\RuntimeBroker.exe"
+"105140","116672","browser.exe",
+"105252","80336","NVIDIA Overlay.exe","C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe"
+"105408","95864","wsl.exe","C:\Program Files\WSL\wsl.exe"
+"105452","3428","sihost.exe","C:\Windows\system32\sihost.exe"
+"106436","1752","svchost.exe","C:\Windows\system32\svchost.exe"
+"106620","100188","dwm.exe",
+"106924","88424","tcls_core.exe",
+"107056","113992","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"107104","111108","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"107264","104256","AdobeIPCBroker.exe","C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\AdobeIPCBroker.exe"
+"107756","5944","MessagingPlugin.exe","C:\ProgramData\Lenovo\Udc\Hosts\x64\MessagingPlugin.exe"
+"107780","6128","wslhost.exe","C:\Program Files\WSL\wslhost.exe"
+"108064","107780","conhost.exe","C:\Windows\system32\conhost.exe"
+"108092","87408","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"108168","91600","OpenConsole.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\resources\node_modules\node-pty\build\Release\conpty\OpenConsole.exe"
+"108216","1912","StartMenuExperienceHost.exe","C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe"
+"108496","116488","Clash for Windows.exe","D:\program\Clash.for.Windows-0.20.16.4-ikuuu\Clash.for.Windows-0.20.16-ikuuu\Clash for Windows.exe"
+"109000","104404","LeagueAkari.exe","D:\Game\League.Akari-1.4.3-win\League.Akari-1.4.3-win\LeagueAkari.exe"
+"109240","100376","wsl.exe","C:\Program Files\WSL\wsl.exe"
+"109488","91600","powershell.exe","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+"109856","113992","crashpad_handler.exe","D:\program\Weixin\4.1.13.65\crashpad_handler.exe"
+"110408","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"110556","85660","wegame.exe",
+"110568","87408","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"110776","91600","OpenConsole.exe","C:\Users\yyy\AppData\Local\Orca\daemon-host\1.4.216\resources\node_modules\node-pty\build\Release\conpty\OpenConsole.exe"
+"111016","86160","steamwebhelper.exe","D:\program\steam\bin\cef\cef.win64\steamwebhelper.exe"
+"112132","5904","LenovoVantage-(SmartScenarioAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(SmartScenarioAddin).exe"
+"112272","105252","NVIDIA Overlay.exe","C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe"
+"112604","109488","node.exe","C:\Program Files\nodejs\node.exe"
+"112652","1912","LockApp.exe","C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe"
+"112892","85660","RtkAudUService64.exe","C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_7e93164ae8ff6bf7\RtkAudUService64.exe"
+"113428","5904","LenovoVantage-(GenericMessagingAddin).exe","C:\Program Files (x86)\Lenovo\VantageService\5.1.2609.9\LenovoVantage-(GenericMessagingAddin).exe"
+"113972","100376","conhost.exe","C:\Windows\system32\conhost.exe"
+"113992","85660","Weixin.exe","D:\program\Weixin\Weixin.exe"
+"114344","3012","IdleScheduleEventAction.exe",
+"114356","100436","node.exe","C:\Program Files\nodejs\node.exe"
+"114836","6128","wslhost.exe","C:\Program Files\WSL\wslhost.exe"
+"114904","4444","ctfmon.exe",
+"115012","1752","svchost.exe",
+"115408","9016","vmwp.exe",
+"115696","105452","CrossDeviceResume.exe","C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe"
+"115832","107104","msedge.exe","C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+"115844","105452","ShellHost.exe","C:\Windows\System32\ShellHost.exe"
+"115984","110556","val_helper_main.exe",
+"116056","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"116208","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"116424","93652","wslhost.exe","C:\Program Files\WSL\wslhost.exe"
+"116444","5768","nvcontainer.exe",
+"116488","85660","Clash for Windows.exe","D:\program\Clash.for.Windows-0.20.16.4-ikuuu\Clash.for.Windows-0.20.16-ikuuu\Clash for Windows.exe"
+"116504","96284","msedgewebview2.exe","C:\Program Files (x86)\Microsoft\EdgeWebView\Application\154.0.4258.37\msedgewebview2.exe"
+"116512","3732","NVDisplay.Container.exe",
+"116516","107056","WeChatAppEx.exe","C:\Users\yyy\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\25560\extracted\runtime\WeChatAppEx.exe"
+"116672","110556","browser.exe",

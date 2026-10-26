@@ -1,0 +1,47 @@
+﻿== Run (HKLM WOW6432Node) ==
+
+Adobe CCXProcess : C:\Program Files (x86)\Adobe\Adobe Creative Cloud Experience\CCXProcess.exe
+PSPath           : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\Curren
+                   tVersion\Run
+PSParentPath     : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\Curren
+                   tVersion
+PSChildName      : Run
+PSDrive          : HKLM
+PSProvider       : Microsoft.PowerShell.Core\Registry
+
+
+
+== Run (HKLM) ==
+
+SecurityHealth : C:\Windows\system32\SecurityHealthSystray.exe
+RtkAudUService : "C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_7e93164ae8ff6bf7\RtkAudUServi
+                 ce64.exe" -background
+PSPath         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+PSParentPath   : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion
+PSChildName    : Run
+PSDrive        : HKLM
+PSProvider     : Microsoft.PowerShell.Core\Registry
+
+
+
+== Run (HKCU) ==
+
+MicrosoftEdgeAutoLaunch_05DA9AA9770AAD34DC167A9AD7BBD113 : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.ex
+                                                           e" --no-startup-window --win-session-start
+Steam                                                    : "D:\program\steam\steam.exe" -silent
+BaiduYunDetect                                           : "D:\program\BaiduNetdisk\YunDetectService.exe"
+com.lbyczf.clashwin                                      : D:\program\Clash.for.Windows-0.20.16.4-ikuuu\Clash.for.Windo
+                                                           ws-0.20.16-ikuuu\Clash for Windows.exe
+MicrosoftEdgeAutoLaunch_80A15691C0D005A853C58BD3889CD5AC : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.ex
+                                                           e" --no-startup-window --win-session-start
+PSPath                                                   : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\SOFTWA
+                                                           RE\Microsoft\Windows\CurrentVersion\Run
+PSParentPath                                             : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\SOFTWA
+                                                           RE\Microsoft\Windows\CurrentVersion
+PSChildName                                              : Run
+PSDrive                                                  : HKCU
+PSProvider                                               : Microsoft.PowerShell.Core\Registry
+
+
+
+== Services (闈炵郴缁熺洏璺緞) ==== 璁″垝浠诲姟 ==== 鍚姩鏂囦欢澶?==Tailscale.lnk Ollama.lnk.bak
