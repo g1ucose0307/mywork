@@ -1,0 +1,614 @@
+{
+  "evidence_id": "P2-COMM-E12-20261027",
+  "at": "2026-10-27T11:49:04.963500+08:00",
+  "roots": [
+    "C:\\Program Files (x86)\\Moog\\AeroTEST",
+    "C:\\FcsTests"
+  ],
+  "files": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2025-09-05_14.36.36.log",
+      "length": 1702,
+      "sha256": "39b486dd89c1aa820c792d7404bc8bb9582aeb2bce18c0f386526ac0dd5a584a",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2025-09-06_15.32.10.log",
+      "length": 1706,
+      "sha256": "704d844279b5a28a68fc552a3a2336d8a9479f90245ae624d59ea6038eb45499",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2025-09-08_17.21.28.log",
+      "length": 1698,
+      "sha256": "773ecb2364fdf8bb7aecd9ed9a6cb79c2a34e23d7af8345df780010dccea0d7a",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-04-11_16.30.15.log",
+      "length": 1672,
+      "sha256": "cd5c3d893791e4c0f043966cc41b9640488ff150a12e378a46f5e77ab0139960",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-04-11_16.46.39.log",
+      "length": 1644,
+      "sha256": "b716061bff81958bda9afd4a4c341acfd32b3c7920c54289cf9ec74593cb1a41",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-04-27_17.28.26.log",
+      "length": 1672,
+      "sha256": "433b893dbe61ac7b4223aa70f1476df05b04a795fd45b51f7343887fc28db3e8",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-07-13_15.18.55.log",
+      "length": 1672,
+      "sha256": "2c7c58528677aaac597758dd4f0222b2f0eb5f2a19327962c6c6af5807121440",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-07-13_15.51.25.log",
+      "length": 1644,
+      "sha256": "d49817c6b31265fb8e894ccdff77ea5d9d9a205a82b2a9a55ab7c1808017c358",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-07-17_20.34.37.log",
+      "length": 1669,
+      "sha256": "cfca65f86bbfa8d3b3a37202005751c9a7873158d721fe42fb1447eebe054b1b",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-07-17_21.04.15.log",
+      "length": 1668,
+      "sha256": "5658012c3b989cf0647e5971722c3e1f9416aa0ce8eb1cb47a119359a20d4f7f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-07-30_21.22.25.log",
+      "length": 1641,
+      "sha256": "53ef3e25f992240fc86ae3226bee5593d53ee66b08cdc777f276e0030c583aa8",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-09-30_17.28.26.log",
+      "length": 1847,
+      "sha256": "bba22fe6181f825ede71be3162bf01e2b39b2a5dae2193a78410019c4ff97b0d",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_11.41.50.log",
+      "length": 1845,
+      "sha256": "452cd63ae1b1018aa8f22892a6c715728ff9de51bd8765b6bb2ce529de4e0789",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_11.43.24.log",
+      "length": 1761,
+      "sha256": "05084550a960fcdb8cd629d8192ee33059757532f19d06af1397434ebfcd17c6",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_19.48.27.log",
+      "length": 1853,
+      "sha256": "b6fc628e07deb77ccbe0edac5b6f365df8036fe184782e314e84397f9a2b5670",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_19.50.28.log",
+      "length": 1761,
+      "sha256": "0e073bf6e8e59e151c471f4218d08c6311f6bceed4839ae327002dab2e482c43",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-19_10.14.46.log",
+      "length": 1853,
+      "sha256": "c26d15d2c005019bcf0851413bef53be745875c4a3b549a1214ec009d323122e",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-03_19.20.53.log",
+      "length": 2197,
+      "sha256": "a91443adbc0fbe180ab3f3bf5e851170fa42bb42207eab915016e03044a8a7db",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-03_19.22.17.log",
+      "length": 1719,
+      "sha256": "94e17f3c0f2522f2a8bf6807eaa9506954cebcdaf070a3bb67c82b5afc4b8988",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-03_19.29.08.log",
+      "length": 1719,
+      "sha256": "1744edc99f69ddd0c8752c30e1923abf80e30793270b6eb6d29666ee52edc532",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-03_19.30.50.log",
+      "length": 1715,
+      "sha256": "7440bd176382b654b67953a26ea9552bce1765d134a129762e9f7d3a7ae6182d",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-03_19.49.36.log",
+      "length": 1715,
+      "sha256": "f76fbb56649d0a8d8483f002f11450b686c7d20f2602909253afd13cc384d74c",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_10.12.43.log",
+      "length": 1633,
+      "sha256": "55e30440d7e2b948b4fd7ba6fee84a220401af1ffeda89c6e229d2833d11396f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_10.13.10.log",
+      "length": 1633,
+      "sha256": "d8ab4996cb9629b60a4db848c238cc6932a11d2e1aadff1ff4c62b9dc25ef1d4",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_11.02.43.log",
+      "length": 1719,
+      "sha256": "b6f4ccbd341bbf5993724402613729db9db7d302ef82fb00d32ef5376fb6d5e2",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_12.22.14.log",
+      "length": 1629,
+      "sha256": "f3683b3dc48d1a59c94d158bc920f437f62a6603f6925679c7cc5558dbce7554",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_12.24.33.log",
+      "length": 1723,
+      "sha256": "c08cd5ccbc5084625e0a6ca5d07e1f34985ab7be00f8c7a01d1006d35d2031ad",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_14.21.25.log",
+      "length": 1719,
+      "sha256": "d3ea078fd96bb4b56eb6dbe8a7f19b79fb7b7c2a9a9280bf009b6178a1e65ff7",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_14.30.18.log",
+      "length": 1719,
+      "sha256": "f77efc48b0eb70d4cfc37c233d142c95b2941e22a11c5c8b208ad29d2eca6e61",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_14.30.39.log",
+      "length": 1719,
+      "sha256": "c0b2bb0eead04e204a3aa53038857a9395f9ed1d9663282ba2204fab84e5d778",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-05_14.33.49.log",
+      "length": 1719,
+      "sha256": "ecdd049d543be43ba8e25e417c7cf73ebe03cc6bac84a61ccb57bf218568c2bc",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-06_20.57.41.log",
+      "length": 1691,
+      "sha256": "13a7554a4a2533b39e8cdefe521ed7600d95a502a8135a52ae8ba02b2f566cc6",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-08_17.23.36.log",
+      "length": 1715,
+      "sha256": "755aba5f6fd9f0cc2f83e1de6d7cbe4f303ded66b83667a53a81e97e641ba84f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-08_17.27.44.log",
+      "length": 1715,
+      "sha256": "cd193689b5c7009a262196224a02d0f3208f0493ee5a31066625ea335af6deac",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-09_15.43.29.log",
+      "length": 1687,
+      "sha256": "dc4e960d93f7917446b8c35eaaf8285794cf2df4e785dbecf76b0744f9820596",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-10_14.59.10.log",
+      "length": 1719,
+      "sha256": "3d31eda5d46cd44e07e635e6a2497d3d7edccd143c2f9e2260aa753ba34e890d",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-09-11_10.25.22.log",
+      "length": 1687,
+      "sha256": "c321b3328f4e22ebf64ebfddf088b3e8b0a64e86972a28c067e831992622e7d3",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-13_15.13.12.log",
+      "length": 1719,
+      "sha256": "416f8109c97b8f137f4392b3ebe424d86d3219bbf8b7806cb5546319a63f4925",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_14.14.20.log",
+      "length": 1715,
+      "sha256": "a9ce15e9926c10612985eb86fe84504084f9455326a9b3fd4b93b72efffca36d",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_14.54.39.log",
+      "length": 1719,
+      "sha256": "c71cd535e6c6439be1ea1d42f6f55a2f2079bb2ace82cfadc28dbe6b4d1f7451",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_14.55.01.log",
+      "length": 1719,
+      "sha256": "fab3f1325a54a878d5c095e4a53855ec15fb9bb52fc96f9af8a4f90d6ae6dac3",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_15.02.39.log",
+      "length": 1715,
+      "sha256": "4f27c2626a0421b3e2abf359361faee74f01a2ef5924f323773af95795369a34",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_15.25.07.log",
+      "length": 1715,
+      "sha256": "0e77c5410e523f3bcc41dd9d8b5c145ee930ccf38c2f4c6cff0fa95414c418da",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_15.39.51.log",
+      "length": 1715,
+      "sha256": "63d4d7d0e41bc00f0c3f3f9bcf804557ae526b0ed3ffb13de1f304c2b18d1793",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_15.51.07.log",
+      "length": 1715,
+      "sha256": "caec5ce5065ae928309f3839c0bf86e58c733242a540e6f78c6d5d453cc3641f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_15.58.35.log",
+      "length": 1719,
+      "sha256": "3c2a36a4e6711bd73bb0c073dd2a84a20babc7e2168d919238350dc158e9b301",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_16.25.38.log",
+      "length": 1719,
+      "sha256": "21d3f22cccdd67e618b5bf1fd84f708d34af780cd1c03cdd4f1d96458c7bdcab",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_16.38.14.log",
+      "length": 1715,
+      "sha256": "08ef134f143eda229895742ee0c2da6e31a03b55c420a1d8a0e27ee15e58e9f5",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-19_16.48.39.log",
+      "length": 1719,
+      "sha256": "eea729b20f91420157542c42b3cfdc126835b48f927b66abc0a7e2b218f70de8",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-10-20_10.02.57.log",
+      "length": 1691,
+      "sha256": "0a51bce580a1c152d796fd65d63058226082dd5a122cc3c58d98fbf5f81dc2e9",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2025-11-19_15.28.41.log",
+      "length": 1715,
+      "sha256": "a163db9d6204efb2a21087232da48137a82256cb18d85e51d87af9163063fa34",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-04-11_16.29.33.log",
+      "length": 1715,
+      "sha256": "f6e70b02033f0479015bcbbaea3332099e68202411dde2a014317cf3c720bd27",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-04-27_17.24.41.log",
+      "length": 1719,
+      "sha256": "661d5688ccc0180a608089f9c0e30ea971a7308c60e3b9a6528488f3c882a24f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-05-26_09.30.43.log",
+      "length": 1715,
+      "sha256": "26591561715d8b68028fe1d7fc954102247924b5abea7caa27eba6227e0f590f",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-05-26_09.34.35.log",
+      "length": 1715,
+      "sha256": "4a9730313201a2dbea86f597024084bf4746f3e0ed5cc636bc6a78415cb84b27",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-05-26_09.34.53.log",
+      "length": 1715,
+      "sha256": "58740bca7eae648baa76a8f06be239af033bb0081f5ad776be142efdf025baf4",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-07-13_15.08.48.log",
+      "length": 1687,
+      "sha256": "7896c702859adb4ab1b4bf601b4d726bdb6a965c47203ff8dff715bbdc0298fa",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-07-15_18.34.49.log",
+      "length": 1715,
+      "sha256": "fc90836587f793a9848b0e5004e1ea051bfd567b6c9a5f5ff9b24ea173a081ae",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-07-17_20.34.17.log",
+      "length": 1716,
+      "sha256": "e12c51af4e9d3199bd5fdd667564b0cdfac5176dc1f1031dfe8f76de55f260c6",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-07-17_20.37.16.log",
+      "length": 1720,
+      "sha256": "fecd8bc6244bc0622cfb4743f200b095c29a75c711048772cd7e1791a0379fc1",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-07-17_21.03.35.log",
+      "length": 1691,
+      "sha256": "27ef870a8335a02e5c2f3032436d154172a145b14822fc5ff49261bfa8393a3d",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-09-22_16.31.48.log",
+      "length": 1792,
+      "sha256": "864993a87ac5be7e7368df8667848ceef26cca0c0cd06bf0a0f8f952d4607354",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-09-22_16.38.03.log",
+      "length": 1792,
+      "sha256": "171ec4cf3f8ac5f2cb79ebe0855976785ef46fe89c373f779f3a3350d02320cd",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-09-30_11.59.45.log",
+      "length": 1599,
+      "sha256": "68e0e44b3a331e4fac7894e1f45d39ecef712383055c189bb2ac7e0d983f05bd",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-10-07_11.38.37.log",
+      "length": 1748,
+      "sha256": "f3c98f105e74aa92561bcb9fdcc873f7db7bba3466fde63168110e9c173f45bc",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestManager_2026-07-13_15.18.27.log",
+      "length": 1652,
+      "sha256": "bc319d4950edca552fefe124074aa2f25b5bb454159f956e0bd32cf29a809896",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestManager_2026-07-17_21.03.42.log",
+      "length": 1654,
+      "sha256": "e622c013c01a85d6eddd30299031fc49e106055cffdca6739f391e3a2626a497",
+      "decoded_as": "utf-8-sig",
+      "matching_lines_total": 0,
+      "lines": [],
+      "truncated": false
+    }
+  ],
+  "limit": "Scoped historical log text only. No live RTFE traffic or complete action timeline is established. Secret/license-like lines are not retained."
+}

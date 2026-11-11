@@ -1,0 +1,465 @@
+{
+  "evidence_id": "P2-DB-E07-20261027",
+  "at": "2026-10-27T11:21:32.486057+08:00",
+  "current_storage": [
+    {
+      "project": "C:\\FcsTests\\NewTest",
+      "sample_directories": [
+        "C:\\FcsTests\\NewTest\\samples"
+      ],
+      "files": [
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\db.V71.DIARY.dat",
+          "size": 53248,
+          "sha256": "f9f475314ed8e722c656ba87b072836710ef14f04c740944abd28c8778c71072",
+          "prefix_hex": "53514c69746520666f726d617420330010000101004020200000004a0000000d",
+          "sqlite_header": true,
+          "ascii_preview": "SQLite format 3\u0000\u0010\u0000\u0001\u0001\u0000@  \u0000\u0000\u0000J\u0000\u0000\u0000\r\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000J\u0000.[0\r\u000f\\xf8\u0000\u0004\u000bL\u0000\f\\x9e\u000f\\xbf\u000bL\fa\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-13_15.18.27_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "90ed0b4867a86c4f5d53fd95883357e45adf892201a1c4bb191d75612417ed68",
+          "prefix_hex": "01000000323032362d30372d313331353a31383a32382e3435374e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-13_15.19.16_V71.DIARY.001",
+          "size": 9400,
+          "sha256": "33423038abd3cc9e73f590b0219961ca08862bc2e9506f77ae73412827d5fd93",
+          "prefix_hex": "01000000323032362d30372d313331353a31393a31362e3837334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-13_15.51.38_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "94962279929218138764b47bf107e8d48ba6ede648aedfddb5b66aa426c7e829",
+          "prefix_hex": "01000000323032362d30372d313331353a35313a33382e3636324e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_10.14.24_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "c2a92affb5fcbad555086a7ec8bbafd5501f8df520f61bfa60eeab4c9e77f747",
+          "prefix_hex": "01000000323032362d30372d313431303a31343a32342e3837334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_10.17.02_V71.DIARY.001",
+          "size": 11280,
+          "sha256": "ce1390417c50df43cb08ae8e0286dd9291a83096ce9ec0f7fea24799b2026468",
+          "prefix_hex": "01000000323032362d30372d313431303a31373a30332e3331394e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_10.30.46_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "1684541f533309cae689da3ab5d0ffc2e3ff52ab7b4a8defe8464985cee73746",
+          "prefix_hex": "01000000323032362d30372d313431303a33303a34372e3132314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_11.24.16_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "7a21cab9eb753455276a4f337a870ff4cad0b7fc4d0b7cc50097bee9e514ae46",
+          "prefix_hex": "01000000323032362d30372d313431313a32343a31362e3635364e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_11.25.59_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "9c48578e68902555bf7b080fadd13cc381da689bd586557c0ea2ed57a56879ba",
+          "prefix_hex": "01000000323032362d30372d313431313a32363a30302e3236334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.39.08_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "6ec1124e94eb59e1c98fb3f27d072e1a1e41cdc7fc54f264cb770771168e85a2",
+          "prefix_hex": "01000000323032362d30372d313431383a33393a30382e3737334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.40.07_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "d15509e1848c0980a22d0d0e1a3f177a5ccf78f9362a7d2bbc52085b105ef54d",
+          "prefix_hex": "01000000323032362d30372d313431383a34303a30382e3432354e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.41.11_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "6f7ddc5ef7d66668b0d299de470e39605a5438f27b404e3e3ed81618e28e4bd9",
+          "prefix_hex": "01000000323032362d30372d313431383a34313a31322e3431314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.42.01_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "ac661a56005ed965b3f04aefe9f03329e3f469d663c2d81441ab90bedec04113",
+          "prefix_hex": "01000000323032362d30372d313431383a34323a30322e3130304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.43.25_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "44bd853dd68bea201c4fcdcfbb60960cb76e2d40e2250607471785442df34db9",
+          "prefix_hex": "01000000323032362d30372d313431383a34333a32352e3936394e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-14_18.47.38_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "60c05f2647306635bbd61bb157b99a073a483ef580d07c2d97bb1424dd842b85",
+          "prefix_hex": "01000000323032362d30372d313431383a34373a33392e3432384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-15_18.14.28_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "79a7497fde4810fc4690ce664a46538bd5d5eb9e7aa3dd191d7e124c3c18f9e2",
+          "prefix_hex": "01000000323032362d30372d313531383a31343a32382e3736334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-15_18.52.43_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "e34c86d63644f72855bd704b29d92aec2adf85630936680d367d1b9d3de1901f",
+          "prefix_hex": "01000000323032362d30372d313531383a35323a34342e3432334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-15_18.56.26_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "685b877510d3bb66af03c2aafd547945bbabfeeb6758a2e626ba1c328f7629b0",
+          "prefix_hex": "01000000323032362d30372d313531383a35363a32372e3033304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-15_19.00.24_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "a5ed7f9a3c7c14a4d1b2d1a4a27f65af92199945949e78dd09bdd7ec548e9474",
+          "prefix_hex": "01000000323032362d30372d313531393a30303a32352e3431364e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-26_10.30.27_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "06d5475914d250743ec0047468d41db5017dd2ef79702e9d6cee72c0b0633f38",
+          "prefix_hex": "01000000323032362d30392d323631303a33303a32372e3738354e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-26_10.30.44_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "b54fdb3e72ec96d4241bea93bf9687b047665b864af269893b7c2b711a6ab131",
+          "prefix_hex": "01000000323032362d30392d323631303a33303a34352e3237384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-27_13.19.26_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "901ba957dbb2e59456d8af9b9fd5d142354471a6f80f1ef818a867dc4587a53b",
+          "prefix_hex": "01000000323032362d30392d323731333a31393a32362e3739354e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-27_13.21.10_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "13d83e621ed7f8a8ee43207d62824dc82b663e3e5a94c3342bd25cad3239ed5c",
+          "prefix_hex": "01000000323032362d30392d323731333a32313a31312e3336304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-27_14.02.17_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "8b36134329d5b551232c3e9e142d4697039459f603b57e60f25aead9d80f88c1",
+          "prefix_hex": "01000000323032362d30392d323731343a30323a31382e3036304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-27_14.04.58_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "183680380187728503d7d89f11a6b8263df6bbea99fd516c877acaa281d0bdf3",
+          "prefix_hex": "01000000323032362d30392d323731343a30343a35392e3138324e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-27_14.33.32_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "f1a2f9d5b78ebdea58faa1c59ef36a18ea752e4c87cdc1f5b94901da35e04dd6",
+          "prefix_hex": "01000000323032362d30392d323731343a33333a33322e3939364e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-09-28_21.40.52_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "90229e74f4615e87ba6cd2fdf4a26fb59e14ed37567629eeaeb5eb485393ae8c",
+          "prefix_hex": "01000000323032362d30392d323832313a34303a35322e3937354e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest\\spectrum_check_results",
+          "size": 791,
+          "sha256": "26525091a122bb92be0fd99d60f78b1ee58586f27c85565e1ec19c17715bba41",
+          "prefix_hex": "5465737420706174683a20433a5c46637354657374735c4e6577546573745c73",
+          "sqlite_header": false,
+          "ascii_preview": "Test path: C:\\FcsTests\\NewTest\\spectrum_check_results\r\nDate: 2026-9-28 21:40:54\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking top-level\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Conditions\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Sequence Steps\r\nLevel 1 :\r\nCheck P"
+        }
+      ]
+    },
+    {
+      "project": "C:\\FcsTests\\NewTest_2",
+      "sample_directories": [
+        "C:\\FcsTests\\NewTest_2\\samples"
+      ],
+      "files": [
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\db.V71.DIARY.dat",
+          "size": 40960,
+          "sha256": "2be83060fd05f5f99d25cc295ab60adb32493305dc84f3ccff8750d16b1431c4",
+          "prefix_hex": "53514c69746520666f726d61742033001000010100402020000000320000000a",
+          "sqlite_header": true,
+          "ascii_preview": "SQLite format 3\u0000\u0010\u0000\u0001\u0001\u0000@  \u0000\u0000\u00002\u0000\u0000\u0000\n\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00002\u0000.[0\r\u000f\\xf8\u0000\u0004\u000bL\u0000\f\\x9e\u000f\\xbf\u000bL\fa\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-15_19.01.39_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "3b30cbafbe38106b0f2a305de81ac993b2149477f314f77c7e54ff485871f655",
+          "prefix_hex": "01000000323032362d30372d313531393a30313a34302e3334334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_18.18.23_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "bfa12f5c9e0b22b1bb6f2767112ff0a0cf9f4aa9c4e8026a2db28d7b8061c329",
+          "prefix_hex": "01000000323032362d30372d313731383a31383a32332e3639364e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_20.34.45_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "8df62eda2e51bb897c2a948d773b2c1273df131e3637c6bc18bc2be94f34ce2f",
+          "prefix_hex": "01000000323032362d30372d313732303a33343a34362e3434374e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_20.59.55_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "bbb9801322ba974df389f2eef580116fdf8c85dedb0354b1e02aff129917d1bc",
+          "prefix_hex": "01000000323032362d30372d313732303a35393a35352e3830354e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_21.01.36_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "f30df6291d2f6b418c7bd0624030cfe9c690956580979e84644b4ff539f4a96b",
+          "prefix_hex": "01000000323032362d30372d313732313a30313a33372e3235314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_21.03.42_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "a8ba1c72b888052f4f8c673fab6694139e6218f235f1c7ba123163fb70d99579",
+          "prefix_hex": "01000000323032362d30372d313732313a30333a34322e3635344e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_21.04.25_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "637e9b1402ad62af2de4b0c36a124591112a61e9cd2545b01fcc1f99129cfc5e",
+          "prefix_hex": "01000000323032362d30372d313732313a30343a32352e3630324e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-21_11.56.02_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "a19cc1d5fb5db1f1847879b76f7f0e2edb2619fcbc513dca6cb530ffb0e8a746",
+          "prefix_hex": "01000000323032362d30372d323131313a35363a30322e3830304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-21_11.59.49_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "9a46397c1ca3ba3e3dd0d0d925fb82845c1eb840d8dd570ffcc3112efd020d32",
+          "prefix_hex": "01000000323032362d30372d323131313a35393a34392e3935364e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-21_12.02.47_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "9e8e6f3930bd499e3acc0bb8a4e8863484e955447500d10c8cc19c59c57ab987",
+          "prefix_hex": "01000000323032362d30372d323131323a30323a34372e3630374e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-25_20.38.31_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "167723396a37c762f4b0e3fa3c3fa3e98e45e90ac2b01975d10e79120a72ed25",
+          "prefix_hex": "01000000323032362d30372d323532303a33383a33312e3936344e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-25_20.43.53_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "64d91d736c8df9fbcf89bf346a04aeaa8b8e2d7ee6eb147a6bf1fbacaa8958d8",
+          "prefix_hex": "01000000323032362d30372d323532303a34333a35342e3239384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-25_20.45.45_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "e1bf96cd21c865e2755ea927dcea53925ae8b3200a8a38aa490f189b92e67061",
+          "prefix_hex": "01000000323032362d30372d323532303a34353a34362e3437304e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-25_21.06.57_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "12a98adc6fe3d5c91d3ed4265520cf60566e97292ea30659de7e3991279438fc",
+          "prefix_hex": "01000000323032362d30372d323532313a30363a35382e3034384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-26_11.50.53_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "76c6a4462af51098fb3281bff88c129db740e6974356177909433a223eb1d529",
+          "prefix_hex": "01000000323032362d30372d323631313a35303a35342e3232314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-30_21.22.34_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "f7fca6c527a816bc275e03ab0acb7e4eddcfa94b4297483a127383cd5f320f7b",
+          "prefix_hex": "01000000323032362d30372d333032313a32323a33352e3235394e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-08-25_20.01.15_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "dd68d9615f3dc140e66d5a797e89a20bb9072c36207a21a46c0c77022b5ab44a",
+          "prefix_hex": "01000000323032362d30382d323532303a30313a31362e3434314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-09-24_15.22.38_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "e9064cd30540ddb5f366ca13b67cd4d47f897ed8a0302469da1688a3cf6db81e",
+          "prefix_hex": "01000000323032362d30392d323431353a32323a33382e3635334e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-09-24_15.24.24_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "f333fcff8f888655ae18a1b09fe163c7f881d46a6b0fe7597509ab52edbfa472",
+          "prefix_hex": "01000000323032362d30392d323431353a32343a32342e3632394e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-09-30_17.41.14_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "544500df912b6d393eb4896ccb403632ecf2ae958a0d6211e8d762d15031cfef",
+          "prefix_hex": "01000000323032362d30392d333031373a34313a31352e3035384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-10-07_17.13.05_V71.DIARY.001",
+          "size": 1880,
+          "sha256": "547317aeca5df64322da9314599c760887d5a4d7f7bdfe0af8f4b3687cab3dd2",
+          "prefix_hex": "01000000323032362d31302d303731373a31333a30352e3931394e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\SmarTEST.lock",
+          "size": 2,
+          "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+          "prefix_hex": "0d0a",
+          "sqlite_header": false,
+          "ascii_preview": "\r\n"
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_2\\spectrum_check_results",
+          "size": 793,
+          "sha256": "b5fb2103f2c6e77aeedc08383eedf112211ab70e05244fd3de4c28a5e4ace871",
+          "prefix_hex": "5465737420706174683a20433a5c46637354657374735c4e6577546573745f32",
+          "sqlite_header": false,
+          "ascii_preview": "Test path: C:\\FcsTests\\NewTest_2\\spectrum_check_results\r\nDate: 2026-10-7 17:13:11\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking top-level\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Conditions\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Sequence Steps\r\nLevel 1 :\r\nCheck"
+        }
+      ]
+    },
+    {
+      "project": "C:\\FcsTests\\NewTest_3",
+      "sample_directories": [
+        "C:\\FcsTests\\NewTest_3\\samples"
+      ],
+      "files": [
+        {
+          "path": "C:\\FcsTests\\NewTest_3\\diary\\db.V71.DIARY.dat",
+          "size": 20480,
+          "sha256": "816d2eae64999927cdc9f772c4bedbae39db84d69dd4eee8cc58f3cf897ba470",
+          "prefix_hex": "53514c69746520666f726d617420330010000101004020200000000a00000005",
+          "sqlite_header": true,
+          "ascii_preview": "SQLite format 3\u0000\u0010\u0000\u0001\u0001\u0000@  \u0000\u0000\u0000\n\u0000\u0000\u0000\u0005\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\n\u0000.[0\r\u000f\\xf8\u0000\u0004\u000bL\u0000\f\\x9e\u000f\\xbf\u000bL\fa\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_3\\diary\\DIARY_2026-09-24_15.17.19_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "a3e978897f42d05bf7d59f74a09432f3b191fe561104a923b5b291b944d644b2",
+          "prefix_hex": "01000000323032362d30392d323431353a31373a32302e3531314e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_3\\diary\\DIARY_2026-09-24_15.19.02_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "f3792f23e6478737623747de4f290544be547a65657651eccc2293fcad25450e",
+          "prefix_hex": "01000000323032362d30392d323431353a31393a30322e3538384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_3\\diary\\DIARY_2026-09-24_15.21.04_V71.DIARY.001",
+          "size": 5640,
+          "sha256": "ec23ac4bf23b2f3f21e393577de109660ba2b4f127b134cbb7b15050a1c68441",
+          "prefix_hex": "01000000323032362d30392d323431353a32313a30342e3537384e2f41202020",
+          "sqlite_header": false
+        },
+        {
+          "path": "C:\\FcsTests\\NewTest_3\\spectrum_check_results",
+          "size": 792,
+          "sha256": "c981c55af17c5b8a640f5ee5a60e281c097c062567ab1d1a1f17fd14b351760a",
+          "prefix_hex": "5465737420706174683a20433a5c46637354657374735c4e6577546573745f33",
+          "sqlite_header": false,
+          "ascii_preview": "Test path: C:\\FcsTests\\NewTest_3\\spectrum_check_results\r\nDate: 2026-9-24 15:21:5\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking top-level\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Conditions\r\nCheck PASSED\r\n--------------------------------------------------------------------------------\r\nSPECTRUM CHECK Checking for Incorrect Sequence Steps\r\nLevel 1 :\r\nCheck "
+        }
+      ]
+    }
+  ],
+  "historical_mdb": [
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_before_20261007.mdb",
+      "size": 477184,
+      "sha256": "0d44dd7c69a65c894c992133b5ad7d32e3a02ed93c94edaa59e646394ad2cf53",
+      "prefix_hex": "000100005374616e64617264204a65742044420000000000b56e03626009c255",
+      "method": "Historical evidence file bytes only; no Access connection; no schema or records parsed"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_before_static.mdb",
+      "size": 477184,
+      "sha256": "0d44dd7c69a65c894c992133b5ad7d32e3a02ed93c94edaa59e646394ad2cf53",
+      "prefix_hex": "000100005374616e64617264204a65742044420000000000b56e03626009c255",
+      "method": "Historical evidence file bytes only; no Access connection; no schema or records parsed"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_static.mdb",
+      "size": 477184,
+      "sha256": "578b9d383f080c4b7aaefc54a8ea11dea0c6ae5d009d9f5d3cf27fed39d99437",
+      "prefix_hex": "000100005374616e64617264204a65742044420000000000b56e03626009c255",
+      "method": "Historical evidence file bytes only; no Access connection; no schema or records parsed"
+    }
+  ],
+  "history_comparison": {
+    "byte_length_before": 477184,
+    "byte_length_after": 477184,
+    "different_byte_count": 93,
+    "meaning": "Historical files differ; no record/table/transaction meaning inferred from byte count"
+  }
+}

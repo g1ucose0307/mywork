@@ -1,0 +1,90 @@
+{
+  "at": "2026-10-27T16:54:57.756829+08:00",
+  "provenance": "Exact OEM maintenance onload-aero.js Info button mappings to infoSh -> POST /shellScripts/info.sh; diagnostic command names only, no bootpc/rtfe/power/format scripts",
+  "results": [
+    {
+      "command": "kernelversion",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.764825+08:00",
+      "status": 200,
+      "length": 112,
+      "sha256": "e441f5aa95e0c4f350b8f8832a6be14d6d65c5c301e1c3e318b371390d00442f",
+      "archive_relative": "diagnostic-kernelversion.json",
+      "exitCode": 0,
+      "stdout": "Linux rtfe 4.9.20-rt16 #1 SMP 2020-09-01T00:00:00+00:00 i686 GNU/Linux\n",
+      "stdError": ""
+    },
+    {
+      "command": "showrtfeps",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.783783+08:00",
+      "status": 200,
+      "length": 2952,
+      "sha256": "e6483a2482813bba0d466badd4b88bb0ab225b4e3beb1bde0563eb0bd8095ff3",
+      "archive_relative": "diagnostic-showrtfeps.json",
+      "exitCode": 0,
+      "stdout": "  PID  PPID   TID CLS RTPRIO PRI PSR %CPU STAT WCHAN              COMMAND\n  385     1   385 FF       1  41   0  0.0 Sl   futex_wait_queue_m linux_rtfe\n  385     1   388 TS       -  19   6  0.0 Sl   poll_schedule_time linux_rtfe\n  385     1   389 FF       1  41   5  0.0 Sl   futex_wait_queue_m linux_rtfe\n  385     1   391 FF      60 100   5  0.0 Sl   futex_wait_queue_m disk_io\n  385     1   392 FF      42  82   5  0.0 Sl   futex_wait_queue_m raid_update_tas\n  385     1   393 FF      52  92   0  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   394 FF      52  92   5  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   395 FF      52  92   1  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   396 FF      52  92   0  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   397 FF      52  92   5  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   398 FF      52  92   1  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   399 FF      52  92   0  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   400 FF      52  92   5  0.0 Sl   futex_wait_queue_m das_server_task\n  385     1   401 FF      54  94   0  0.5 Sl   hrtimer_nanosleep. smartnet_cmd_ha\n  385     1   402 FF      61 101   5  0.0 Sl   skb_wait_for_more_ smartnet_rt_han\n  385     1   403 FF      56  96   5  0.0 Sl   futex_wait_queue_m fnet_update_tas\n  385     1   404 FF      48  88   1  0.0 Sl   hrtimer_nanosleep. sds_cmd_handler\n  385     1   405 FF      59  99   4  0.5 Sl   futex_wait_queue_m generation_task\n  385     1   406 FF      58  98   1  0.0 Sl   futex_wait_queue_m storage_task\n  385     1   407 FF      43  83   1  0.0 Sl   futex_wait_queue_m diary_export\n  385     1   408 FF      49  89   7  0.0 Sl   futex_wait_queue_m est\n  385     1   409 FF      53  93   1  0.0 Sl   futex_wait_queue_m config_backup\n  385     1   410 FF      47  87   1  0.0 Sl   poll_schedule_time rtfe_api_hander\n  385     1   411 FF      50  90   1  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   412 FF      50  90   4  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   413 FF      50  90   1  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   414 FF      50  90   2  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   415 FF      50  90   2  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   416 FF      50  90   0  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   417 FF      50  90   4  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   418 FF      50  90   3  0.0 Sl   hrtimer_nanosleep. rtfe_api_tasks(\n  385     1   419 FF      55  95   2  0.4 Sl   futex_wait_queue_m sbc\n  385     1   420 FF      45  85   2  0.0 Sl   futex_wait_queue_m disk_sync\n  385     1   422 FF      63 103   6  0.2 Sl   futex_wait_queue_m scheduler_task\n  385     1   423 FF      46  86   6  0.0 Sl   futex_wait_queue_m save_task\n",
+      "stdError": ""
+    },
+    {
+      "command": "showNetwork",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.821804+08:00",
+      "status": 200,
+      "length": 1273,
+      "sha256": "73d2e31607709ff320b0ee910532f5db731414222b438cd95294dc5ca439bb23",
+      "archive_relative": "diagnostic-showNetwork.json",
+      "exitCode": 0,
+      "stdout": "eth0      Link encap:Ethernet  HWaddr CC:82:7F:83:FF:DE  \n          inet addr:10.30.208.220  Bcast:10.30.255.255  Mask:255.255.0.0\n          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1\n          RX packets:4632 errors:0 dropped:1 overruns:0 frame:0\n          TX packets:3229 errors:0 dropped:0 overruns:0 carrier:0\n          collisions:0 txqueuelen:1000 \n          RX bytes:743711 (726.2 KiB)  TX bytes:386158 (377.1 KiB)\n          Memory:df100000-df11ffff \n\neth1      Link encap:Ethernet  HWaddr CC:82:7F:83:FF:DD  \n          inet addr:192.168.123.220  Bcast:192.168.123.255  Mask:255.255.255.0\n          UP BROADCAST MULTICAST  MTU:1500  Metric:1\n          RX packets:0 errors:0 dropped:0 overruns:0 frame:0\n          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0\n          collisions:0 txqueuelen:1000 \n          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)\n          Interrupt:16 Memory:df200000-df220000 \n\nlo        Link encap:Local Loopback  \n          LOOPBACK  MTU:65536  Metric:1\n          RX packets:0 errors:0 dropped:0 overruns:0 frame:0\n          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0\n          collisions:0 txqueuelen:1 \n          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)\n\n",
+      "stdError": ""
+    },
+    {
+      "command": "showComedi",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.845544+08:00",
+      "status": 200,
+      "length": 100,
+      "sha256": "66f87b5a1263e5db5beb7ac394b287014d6099297c24155119bee32032022f96",
+      "archive_relative": "diagnostic-showComedi.json",
+      "exitCode": 0,
+      "stdout": "/usr/sbin/comedi_config /dev/comedi0 adv_pci_dio 0x03,0x0c\n",
+      "stdError": ""
+    },
+    {
+      "command": "showbootpc",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.879614+08:00",
+      "status": 200,
+      "length": 425,
+      "sha256": "e37f7049e4d91a8582aa078e2fb9690c144607181c7a9c9e0e32d619e2be704f",
+      "archive_relative": "diagnostic-showbootpc.json",
+      "exitCode": 0,
+      "stdout": "/var/bootpc/ROUTER :            0.0.0.0\n/var/bootpc/NTPSRV :            10.30.145.2 10.30.208.200\n/var/bootpc/IPADDR :            10.30.208.220\n/var/bootpc/BROADCAST :         10.30.255.255\n/var/bootpc/NETMASK :           255.255.0.0\n/var/bootpc/SMARTNET_IP :       192.168.123.220\n/var/bootpc/BOOTFILE :          RTFE\\pxelinux.0\n/var/bootpc/SERVER :            10.30.208.200\n",
+      "stdError": ""
+    },
+    {
+      "command": "timeStatus",
+      "method": "POST",
+      "path": "/shellScripts/info.sh",
+      "started_at": "2026-10-27T16:54:57.914743+08:00",
+      "status": 200,
+      "length": 2781,
+      "sha256": "2eb2549badf27f8008004fcd4c865141ec2ee31080d5336c51030f4c8ec566dc",
+      "archive_relative": "diagnostic-timeStatus.json",
+      "exitCode": 0,
+      "stdout": "chronyc tracking\nReference ID    : 00000000 ()\nStratum         : 0\nRef time (UTC)  : Thu Jan 01 00:00:00 1970\nSystem time     : 0.000000000 seconds fast of NTP time\nLast offset     : +0.000000000 seconds\nRMS offset      : 0.000000000 seconds\nFrequency       : 0.000 ppm slow\nResidual freq   : +0.000 ppm\nSkew            : 0.000 ppm\nRoot delay      : 1.000000000 seconds\nRoot dispersion : 1.000000000 seconds\nUpdate interval : 0.0 seconds\nLeap status     : Not synchronised\nhwclock         : Tue Oct 27 08:57:08 2026 0.000000 seconds\ndate            : Tue Oct 27 08:57:08 UTC 2026\n\nchronyc sources -v\n\n  .-- Source mode  '^' = server, '=' = peer, '#' = local clock.\n / .- Source state '*' = current best, '+' = combined, '-' = not combined,\n| /             'x' = may be in error, '~' = too variable, '?' = unusable.\n||                                                 .- xxxx [ yyyy ] +/- zzzz\n||      Reachability register (octal) -.           |  xxxx = adjusted offset,\n||      Log2(Polling interval) --.      |          |  yyyy = measured offset,\n||                                \\     |          |  zzzz = estimated error.\n||                                 |    |           \\\nMS Name/IP address         Stratum Poll Reach LastRx Last sample               \n===============================================================================\n#? PTP0                          0   2     0     -     +0ns[   +0ns] +/-    0ns\n^? 10.30.145.2                   0   4     0     -     +0ns[   +0ns] +/-    0ns\n^? 10.30.208.200                 0   4     0     -     +0ns[   +0ns] +/-    0ns\n\nchronyc sourcestats -v\n                             .- Number of sample points in measurement set.\n                            /    .- Number of residual runs with same sign.\n                           |    /    .- Length of measurement set (time).\n                           |   |    /      .- Est. clock freq error (ppm).\n                           |   |   |      /           .- Est. error in freq.\n                           |   |   |     |           /         .- Est. offset.\n                           |   |   |     |          |          |   On the -.\n                           |   |   |     |          |          |   samples. \\\n                           |   |   |     |          |          |             |\nName/IP Address            NP  NR  Span  Frequency  Freq Skew  Offset  Std Dev\n==============================================================================\nPTP0                        0   0     0     +0.000   2000.000     +0ns  4000ms\n10.30.145.2                 0   0     0     +0.000   2000.000     +0ns  4000ms\n10.30.208.200               0   0     0     +0.000   2000.000     +0ns  4000ms\n",
+      "stdError": ""
+    }
+  ],
+  "interpretation": [
+    "Tasks exist; no active DAQ or business acceptance is inferred",
+    "eth0 DE versus eth1 DD accounts for two current MAC fields",
+    "Comedi configuration line is not a functional board test",
+    "No NTP/PTP, power, RTFE state or network setting changed"
+  ]
+}

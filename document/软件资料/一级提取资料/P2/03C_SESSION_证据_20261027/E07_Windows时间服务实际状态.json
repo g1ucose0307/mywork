@@ -1,0 +1,46 @@
+{
+  "at": "2026-10-27T17:00:48.292243+08:00",
+  "scope": "Read-only PC time-service role and port check; no W32Time or firewall modification",
+  "rc": 0,
+  "state": {
+    "w32time": {
+      "Name": "W32Time",
+      "Status": 1,
+      "StartType": 3
+    },
+    "ntp_server_enabled": 0,
+    "udp123": [],
+    "product_processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 16616,
+        "SessionId": 1
+      }
+    ]
+  }
+}

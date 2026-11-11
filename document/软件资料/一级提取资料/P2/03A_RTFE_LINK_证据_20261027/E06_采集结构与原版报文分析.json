@@ -1,0 +1,246 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E06-20261027",
+  "analyses": [
+    {
+      "source_evidence": "E05",
+      "pcap_archive_relative": "targeted_ipv4_raw.pcap",
+      "pcap_sha256": "dcb404d996a55d748d26ab964e34a611f7cca5dbb29c87cad253be09e3896e15",
+      "linktype": 101,
+      "packet_records": 67,
+      "unique_by_full_ip_bytes": 38,
+      "source_counts": {
+        "10.30.208.200": 59,
+        "192.168.1.112": 8
+      },
+      "destination_port_counts": {
+        "8000": 10,
+        "8203": 15,
+        "8204": 15,
+        "8200": 9,
+        "8201": 8,
+        "8202": 10
+      },
+      "original_discovery_record_count": 8,
+      "original_discovery_unique_ip_count": 4,
+      "original_discovery_samples": [
+        {
+          "timestamp_epoch": 1793076246.1914802,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34343a30363b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:44:06;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076248.1940117,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34343a30383b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:44:08;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076251.1985128,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34343a31313b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:44:11;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076253.2002466,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34343a31333b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:44:13;port=8200;\u0000",
+          "payload_bytes": 58
+        }
+      ],
+      "original_announcement_records": 57,
+      "original_announcement_payloads": [
+        "SmarTESTExplorer;port=0;name=DESKTOP-QIGSGG1;server=:0;version=4;type=explorer;browsertype=;commtype=corba;build=2022.1.2.96\n;\u0000"
+      ],
+      "candidate_rtfe_source_records": 0,
+      "rtfe_identity_text_records": 0,
+      "passive_only": false,
+      "raw_receive_disabled": true,
+      "limitations": [
+        "Duplicate observations are not wire retransmission evidence",
+        "Multiple local IPv4 source addresses observed despite bind; no Ethernet/MAC/ARP records",
+        "Timestamps and apparent intervals are short-window observations, not exact scheduler constants",
+        "Local outbound checksum offload may leave checksums unfinished in host capture",
+        "Only retained ports/IPs are analyzed; not all traffic on the LAN and not an independent receiving RTFE trace"
+      ]
+    },
+    {
+      "source_evidence": "E08",
+      "pcap_archive_relative": "original_only_ipv4_raw.pcap",
+      "pcap_sha256": "0a4eba36ef0605c9740c2aee1e4ad8996cfab099e44058ce3a1ba6e493d1ad8a",
+      "linktype": 101,
+      "packet_records": 163,
+      "unique_by_full_ip_bytes": 91,
+      "source_counts": {
+        "10.30.208.200": 145,
+        "192.168.1.112": 18
+      },
+      "destination_port_counts": {
+        "8204": 31,
+        "8000": 24,
+        "8200": 24,
+        "8201": 24,
+        "8202": 30,
+        "8203": 30
+      },
+      "original_discovery_record_count": 24,
+      "original_discovery_unique_ip_count": 12,
+      "original_discovery_samples": [
+        {
+          "timestamp_epoch": 1793076381.332147,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a32313b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:21;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076383.334681,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a32333b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:23;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076386.3401453,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a32363b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:26;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076388.341931,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a32383b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:28;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076391.3463972,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a33313b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:31;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076393.3495097,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a33333b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:33;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076396.3532655,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a33363b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:36;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076398.356483,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a33383b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:38;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076401.3616285,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a34313b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:41;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076403.3647337,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a34333b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:43;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076406.367762,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a34363b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:46;port=8200;\u0000",
+          "payload_bytes": 58
+        },
+        {
+          "timestamp_epoch": 1793076408.3715897,
+          "src_ip": "10.30.208.200",
+          "src_port": 8001,
+          "dst_ip": "10.30.255.255",
+          "dst_port": 8000,
+          "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34363a34383b706f72743d383230303b00",
+          "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:46:48;port=8200;\u0000",
+          "payload_bytes": 58
+        }
+      ],
+      "original_announcement_records": 139,
+      "original_announcement_payloads": [
+        "SmarTESTExplorer;port=0;name=DESKTOP-QIGSGG1;server=:0;version=4;type=explorer;browsertype=;commtype=corba;build=2022.1.2.96\n;\u0000"
+      ],
+      "candidate_rtfe_source_records": 0,
+      "rtfe_identity_text_records": 0,
+      "passive_only": true,
+      "raw_receive_disabled": true,
+      "limitations": [
+        "Duplicate observations are not wire retransmission evidence",
+        "Multiple local IPv4 source addresses observed despite bind; no Ethernet/MAC/ARP records",
+        "Timestamps and apparent intervals are short-window observations, not exact scheduler constants",
+        "Local outbound checksum offload may leave checksums unfinished in host capture",
+        "Only retained ports/IPs are analyzed; not all traffic on the LAN and not an independent receiving RTFE trace"
+      ]
+    }
+  ],
+  "conclusion": "Original upper-PC discovery and advertisements observed. No identifiable RTFE response in these scoped windows. No RTFE session established; not proof RTFE is absent/offline.",
+  "endpoint_attribution": "Source8001 maps to original PID1656 in neighboring endpoint snapshots, not per-packet kernel PID tracing.",
+  "capture_api_reference": "https://learn.microsoft.com/en-us/windows/win32/winsock/sio-rcvall"
+}

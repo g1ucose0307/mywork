@@ -1,0 +1,153 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E03-20261027",
+  "at": "2026-10-27T12:42:18.092898+08:00",
+  "tcp_connect_checks": [
+    {
+      "ip": "10.30.208.220",
+      "port": 22,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "ip": "10.30.208.220",
+      "port": 80,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "ip": "10.30.208.220",
+      "port": 443,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "ip": "10.30.208.221",
+      "port": 22,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "ip": "10.30.208.221",
+      "port": 80,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    },
+    {
+      "ip": "10.30.208.221",
+      "port": 443,
+      "connected": false,
+      "error": "TimeoutError('timed out')"
+    }
+  ],
+  "method": "Known configured RTFE IPs only; TCP handshakes without authentication or application commands. DHCP management root GET is on original Windows host loopback only.",
+  "dhcp_management": {
+    "status": 200,
+    "content_type": "text/html",
+    "text_prefix": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\">\r\n<html>\r\n<head>\r\n<title>DHCP Server</title>\r\n<meta http-equiv=\"REFRESH\" content=\"0;url=dhcpstatus.xml\"></HEAD>\r\n<BODY>\r\nRedirect to DHCP Server Status\r\n</BODY>\r\n</HTML>\r\n\r\n"
+  },
+  "dhcp_ini_sections": [
+    "[SETTINGS]",
+    "[GENERAL]",
+    "[GENERAL_1]",
+    "[GENERAL_2]",
+    "[DNS-SETTINGS]",
+    "[TFTP-SETTINGS]",
+    "[HTTP-SETTINGS]"
+  ],
+  "query_rc": 0,
+  "network_after": {
+    "neighbors": [
+      {
+        "IPAddress": "255.255.255.255",
+        "LinkLayerAddress": "FF-FF-FF-FF-FF-FF",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.255.255.253",
+        "LinkLayerAddress": "01-00-5E-7F-FF-FD",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.255.255.250",
+        "LinkLayerAddress": "01-00-5E-7F-FF-FA",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.238.237.236",
+        "LinkLayerAddress": "01-00-5E-6E-ED-EC",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.192.152.143",
+        "LinkLayerAddress": "01-00-5E-40-98-8F",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.1.60",
+        "LinkLayerAddress": "01-00-5E-00-01-3C",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.252",
+        "LinkLayerAddress": "01-00-5E-00-00-FC",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.251",
+        "LinkLayerAddress": "01-00-5E-00-00-FB",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.167",
+        "LinkLayerAddress": "01-00-5E-00-00-A7",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.22",
+        "LinkLayerAddress": "01-00-5E-00-00-16",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.2",
+        "LinkLayerAddress": "01-00-5E-00-00-02",
+        "State": 6
+      },
+      {
+        "IPAddress": "169.254.255.255",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.255.255",
+        "LinkLayerAddress": "FF-FF-FF-FF-FF-FF",
+        "State": 6
+      },
+      {
+        "IPAddress": "10.30.208.221",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.145.2",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      }
+    ],
+    "counters": [],
+    "devices": [
+      {
+        "FriendlyName": "Realtek PCIe GbE Family Controller",
+        "Status": "OK"
+      },
+      {
+        "FriendlyName": "Realtek Gaming 2.5GbE Family Controller",
+        "Status": "OK"
+      }
+    ]
+  }
+}

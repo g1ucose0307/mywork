@@ -1,0 +1,233 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E04-20261027",
+  "at": "2026-10-27T12:42:42.858421+08:00",
+  "url": "http://127.0.0.1:5000/dhcpstatus.xml",
+  "method": "Read-only GET of the status page named by the existing original DHCP server redirect. No configuration request.",
+  "status": 200,
+  "content_type": "text/xml",
+  "byte_length": 6246,
+  "truncated": false,
+  "element_counts": {
+    "autoconfig": 2,
+    "bind": 3,
+    "bind_index": 3,
+    "chaddr": 3,
+    "ciaddr": 3,
+    "client": 2,
+    "clients": 1,
+    "connection": 3,
+    "connections": 1,
+    "desc_text": 11,
+    "dhcppacket": 3,
+    "dhcppackets": 1,
+    "file": 3,
+    "flags": 3,
+    "giaddr": 3,
+    "hex": 14,
+    "hlen": 3,
+    "hops": 3,
+    "hostname": 2,
+    "htype": 3,
+    "id": 2,
+    "index": 4,
+    "ipaddr": 5,
+    "lease_end": 2,
+    "lease_end_utc": 2,
+    "len": 17,
+    "magiccookie": 3,
+    "name": 1,
+    "op": 3,
+    "option": 17,
+    "options": 3,
+    "partner_ipaddr": 3,
+    "partner_port": 3,
+    "port": 3,
+    "relay": 3,
+    "secs": 3,
+    "server": 1,
+    "servers": 1,
+    "siaddr": 3,
+    "sname": 3,
+    "status": 3,
+    "tag": 17,
+    "timestamp": 3,
+    "timestamp_utc": 3,
+    "type": 3,
+    "value_text": 8,
+    "xid": 3,
+    "yiaddr": 3
+  },
+  "query_rc": 0,
+  "state": {
+    "statistics": [
+      {
+        "Name": "以太网",
+        "ReceivedBytes": 1402312962,
+        "ReceivedUnicastPackets": 1079086,
+        "ReceivedBroadcastPackets": 15459353,
+        "ReceivedMulticastPackets": 1264979,
+        "SentBytes": 1667886308,
+        "SentUnicastPackets": 5026152,
+        "SentBroadcastPackets": 3954114,
+        "SentMulticastPackets": 573305
+      }
+    ],
+    "udp": [
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 56952,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 56951,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 56950,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 54538,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 53923,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 53922,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 53371,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 53370,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 53367,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 49715,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 8201,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 8200,
+        "OwningProcess": 1656
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 8001,
+        "OwningProcess": 1656
+      }
+    ],
+    "process_ids": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 1656,
+        "SessionId": 1
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 11004,
+        "SessionId": 1
+      }
+    ]
+  },
+  "relevant_clients": [
+    {
+      "id": "CC-82-7F-83-FF-DE",
+      "autoconfig": "09/03/2025 19:13:28",
+      "ipaddr": "10.30.208.220",
+      "hostname": "",
+      "lease_end": "4294967295",
+      "lease_end_utc": "Tue Jan 19 11:14:07 2038"
+    },
+    {
+      "id": "9C-47-82-4F-4B-7C",
+      "autoconfig": "09/05/2025 11:10:40",
+      "ipaddr": "10.30.208.221",
+      "hostname": "DESKTOP-QIGSGG1",
+      "lease_end": "4294967295",
+      "lease_end_utc": "Tue Jan 19 11:14:07 2038"
+    }
+  ],
+  "bindings": [
+    {
+      "index": "0",
+      "bind_index": "IPBIND_2",
+      "bind": "10.30.208.200",
+      "ipaddr": "10.30.208.200",
+      "type": "DHCP Server",
+      "port": "67",
+      "status": "Operating"
+    },
+    {
+      "index": "1",
+      "bind_index": "IPBIND_2",
+      "bind": "10.30.208.200",
+      "ipaddr": "10.30.208.200",
+      "type": "TFTP",
+      "port": "69",
+      "status": "Operating"
+    },
+    {
+      "index": "",
+      "bind_index": "IPBIND_1",
+      "bind": "192.168.123.200",
+      "ipaddr": "",
+      "type": "",
+      "port": "",
+      "status": "Configured"
+    }
+  ],
+  "raw_http_body": {
+    "archive_relative": "dhcp_status.xml",
+    "length": 6246,
+    "sha256": "f8a3b5d26c00dcabc10c93cdb3b2360862d67dcf7aad1f89cb4b5982e66e2871",
+    "limit": "ASCII body round-tripped exactly from captured response text; byte length preserved. Other DHCP packet/client details omitted from repository extract."
+  }
+}

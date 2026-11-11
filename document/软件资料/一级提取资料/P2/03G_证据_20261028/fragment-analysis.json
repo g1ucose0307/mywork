@@ -1,0 +1,165 @@
+{
+  "pcap_sha256": "ab415c9b417034c1dfd57ad5a982574314620850f157ce38b6ae3e8c81695050",
+  "flow": "10.30.208.220:49484 -> 10.30.208.200:8501 UDP type 2",
+  "records": 973,
+  "sequence_min": 1,
+  "sequence_max": 973,
+  "gaps": [],
+  "ordered": true,
+  "marker_count": {
+    "0": 568,
+    "1": 202,
+    "2": 1,
+    "3": 202
+  },
+  "group_patterns": {
+    "0": 568,
+    "1/2/3": 1,
+    "1/3": 201
+  },
+  "reconstructed_groups": 770,
+  "errors_under_candidate_rule": [],
+  "transitions": {
+    "(0, 0)": 564,
+    "(0, 1)": 3,
+    "(1, 2)": 1,
+    "(2, 3)": 1,
+    "(3, 1)": 199,
+    "(1, 3)": 201,
+    "(3, 0)": 3
+  },
+  "first_fragment_groups": [
+    {
+      "sequence": [
+        3,
+        4,
+        5
+      ],
+      "markers": [
+        1,
+        2,
+        3
+      ],
+      "lengths": [
+        1400,
+        1400,
+        953
+      ],
+      "combined_length": 3753,
+      "combined_sha256": "0b15ebf48f2c5c12dae380034b21e9b3e1e96e76dd8d232b3a782a6274bab638"
+    },
+    {
+      "sequence": [
+        6,
+        7
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        380
+      ],
+      "combined_length": 1780,
+      "combined_sha256": "fc7444795e06303237e68d6503c7fe7d8a08ceb1d1c23a11336e5f858363665e"
+    },
+    {
+      "sequence": [
+        54,
+        55
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        391
+      ],
+      "combined_length": 1791,
+      "combined_sha256": "76960bae7ea6dc6dc8d2896e53cfcb68dcc34d7f5fa10eeac8ae2dd762698d12"
+    },
+    {
+      "sequence": [
+        56,
+        57
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        438
+      ],
+      "combined_length": 1838,
+      "combined_sha256": "8157f3ece8618697cd8306a3fd65799fefe96ad2e156c1e56e26a836478457a5"
+    },
+    {
+      "sequence": [
+        58,
+        59
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        380
+      ],
+      "combined_length": 1780,
+      "combined_sha256": "b91429b80f0477cab8df41b1b8485d1029712e36963de866e3846942f082a1c3"
+    },
+    {
+      "sequence": [
+        60,
+        61
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        438
+      ],
+      "combined_length": 1838,
+      "combined_sha256": "f9e7d59fe96cbcabfb38c6b2d7bc3c31e052c3e705f5e5ba7b97825b02990291"
+    },
+    {
+      "sequence": [
+        62,
+        63
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        380
+      ],
+      "combined_length": 1780,
+      "combined_sha256": "4b70f28355c21c3c8c699a79873a7f99679caba8a1d8bdb0cee0d0bc2afcae46"
+    },
+    {
+      "sequence": [
+        64,
+        65
+      ],
+      "markers": [
+        1,
+        3
+      ],
+      "lengths": [
+        1400,
+        438
+      ],
+      "combined_length": 1838,
+      "combined_sha256": "7f1fee858686111493ccd1b1589bb1f20fe85ab21dc127ce3cfb9f0c214fe2c1"
+    }
+  ],
+  "interpretation": "The 0-alone,1-first,2-middle,3-last model is a candidate derived from this one capture; it is not a complete protocol spec. No injected or loss/reorder tests."
+}

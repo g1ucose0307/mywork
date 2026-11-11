@@ -1,0 +1,186 @@
+{
+  "source_sha256": "b9937a52990560692aea423343269a9a63eeb4252a00c409b4b20bb52ae01b0b",
+  "record_count": 817,
+  "flows": {
+    "('10.30.208.200', 50120, '10.30.208.220', 9100)": {
+      "count": 111,
+      "types": {
+        "2": 111
+      },
+      "bodies": {
+        "00000010": 111
+      },
+      "first_sequence": 3184,
+      "last_sequence": 3294,
+      "interval_seconds_min_median_max": [
+        1.0055,
+        1.0154,
+        1.0256
+      ],
+      "first_three": [
+        {
+          "t": 1793179160.34979,
+          "seq": 3184,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        },
+        {
+          "t": 1793179161.372164,
+          "seq": 3185,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        },
+        {
+          "t": 1793179162.380955,
+          "seq": 3186,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        }
+      ]
+    },
+    "('10.30.208.220', 53134, '10.30.208.200', 8500)": {
+      "count": 111,
+      "types": {
+        "1": 111
+      },
+      "bodies": {
+        "": 111
+      },
+      "first_sequence": 3184,
+      "last_sequence": 3294,
+      "interval_seconds_min_median_max": [
+        0.9997,
+        1.0193500000000002,
+        1.0304
+      ],
+      "first_three": [
+        {
+          "t": 1793179160.356656,
+          "seq": 3184,
+          "type": 1,
+          "field8": 0,
+          "field10": 1,
+          "length": 12,
+          "body_hex": ""
+        },
+        {
+          "t": 1793179161.37669,
+          "seq": 3185,
+          "type": 1,
+          "field8": 0,
+          "field10": 1,
+          "length": 12,
+          "body_hex": ""
+        },
+        {
+          "t": 1793179162.386447,
+          "seq": 3186,
+          "type": 1,
+          "field8": 0,
+          "field10": 1,
+          "length": 12,
+          "body_hex": ""
+        }
+      ]
+    },
+    "('10.30.208.220', 49484, '10.30.208.200', 8501)": {
+      "count": 111,
+      "types": {
+        "2": 111
+      },
+      "bodies": {
+        "00000010": 111
+      },
+      "first_sequence": 4099,
+      "last_sequence": 4209,
+      "interval_seconds_min_median_max": [
+        1.0089,
+        1.01,
+        1.011
+      ],
+      "first_three": [
+        {
+          "t": 1793179160.366654,
+          "seq": 4099,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        },
+        {
+          "t": 1793179161.37669,
+          "seq": 4100,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        },
+        {
+          "t": 1793179162.386447,
+          "seq": 4101,
+          "type": 2,
+          "field8": 0,
+          "field10": 4,
+          "length": 16,
+          "body_hex": "00000010"
+        }
+      ]
+    },
+    "('10.30.208.200', 8501, '10.30.208.220', 9102)": {
+      "count": 111,
+      "types": {
+        "1": 111
+      },
+      "bodies": {
+        "": 111
+      },
+      "first_sequence": 4099,
+      "last_sequence": 4209,
+      "interval_seconds_min_median_max": [
+        1.0005,
+        1.0101499999999999,
+        1.0193
+      ],
+      "first_three": [
+        {
+          "t": 1793179160.369184,
+          "seq": 4099,
+          "type": 1,
+          "field8": 0,
+          "field10": 0,
+          "length": 12,
+          "body_hex": ""
+        },
+        {
+          "t": 1793179161.378251,
+          "seq": 4100,
+          "type": 1,
+          "field8": 0,
+          "field10": 0,
+          "length": 12,
+          "body_hex": ""
+        },
+        {
+          "t": 1793179162.391458,
+          "seq": 4101,
+          "type": 1,
+          "field8": 0,
+          "field10": 0,
+          "length": 12,
+          "body_hex": ""
+        }
+      ]
+    }
+  }
+}

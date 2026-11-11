@@ -1,0 +1,52 @@
+{
+  "homepage": [
+    {
+      "url": "http://10.30.208.220/",
+      "status": 200,
+      "final_url": "http://10.30.208.220/maintenance/",
+      "content_type": "text/html; charset=UTF-8",
+      "length": 13658,
+      "sha256": "2a647dc5dd606c1211008c8a7d7c346d565dcbb31a27932e1ea050be5bc253ae"
+    }
+  ],
+  "scripts": [
+    {
+      "url": "http://10.30.208.220/maintenance/scripts/onload-aero.js",
+      "status": 200,
+      "length": 3334,
+      "sha256": "f57de7875f8c91595a97c477e73b9e25971962be7d2ba11a373330d5e5ca6dc2"
+    },
+    {
+      "url": "http://10.30.208.220/maintenance/scripts/weblib.js",
+      "status": 200,
+      "length": 40779,
+      "sha256": "3355ea0698dbab0204973175e9e895d02c8835606ba9bdcc9f2fe9e602dc891a"
+    }
+  ],
+  "script_mapping": {
+    "GET": [
+      "/controller/status",
+      "/controller/hardwareInfo",
+      "/rtc/network/interfaces",
+      "/rtc/time/reference/status"
+    ],
+    "diagnostic_endpoint": "POST /shellScripts/info.sh",
+    "diagnostic_request_example": [
+      {
+        "name": "command",
+        "value": "kernelversion"
+      }
+    ],
+    "tested_diagnostic_commands": [
+      "kernelversion",
+      "showrtfeps",
+      "showNetwork",
+      "showComedi",
+      "showbootpc",
+      "timeStatus"
+    ]
+  },
+  "variant_limit": "Shared weblib defines loadNetworkTools, but Aero loadAeroPage does not invoke it. Direct /rtc/network/interfaces test is not proof the normal Aero page must fail.",
+  "no_javascript_execution": true,
+  "no_authentication_attempts": true
+}

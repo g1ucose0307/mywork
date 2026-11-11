@@ -1,0 +1,1172 @@
+{
+  "evidence_id": "P2-DB-E06-20261027",
+  "schema_differences": [
+    {
+      "name": "Project_NewTest",
+      "basis": "Template_Dynamic",
+      "missing_tables": [
+        "channel_rvc_03001"
+      ],
+      "additional_tables": [
+        "channel_tcu"
+      ],
+      "tables": [
+        {
+          "table": "channel_pseudo",
+          "added_columns": [
+            [
+              36,
+              "MCU_EM_BUTTON_PRESSED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              37,
+              "MCU_INTERLOCKED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "channel_scu_04200",
+          "added_columns": [
+            [
+              319,
+              "AMPLITUDE_GAIN",
+              "REAL",
+              0,
+              "1.0",
+              0
+            ],
+            [
+              60,
+              "CHANNEL_COUPLING_HP_FILTER_CROSSOVER",
+              "REAL",
+              0,
+              "1.0",
+              0
+            ],
+            [
+              306,
+              "FORCE_B_ACTIVITY",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              308,
+              "FORCE_ERROR_ACTIVITY",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              122,
+              "FORCE_ERROR_HYSTERESIS",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              82,
+              "FORCE_PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              86,
+              "FORCE_PACING_START_ERROR_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              83,
+              "FORCE_PEAK_VALLEY_PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              87,
+              "FORCE_PEAK_VALLEY_PACING_START_ERROR_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              205,
+              "FORCE_SENSE_VOLTAGE_A_CHECK_ENABLED",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              285,
+              "FORCE_SENSE_VOLTAGE_A_CHECK_ENABLED_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              206,
+              "FORCE_SENSE_VOLTAGE_B_CHECK_ENABLED",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              286,
+              "FORCE_SENSE_VOLTAGE_B_CHECK_ENABLED_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              232,
+              "MCU_24V_FAILED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              230,
+              "MCU_EM_BUTTON_PRESSED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              231,
+              "MCU_INTERLOCKED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              233,
+              "MCU_OUTPUT_DRIVER_FAILED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              320,
+              "OFFSET",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              309,
+              "POSITION_ERROR_ACTIVITY",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              139,
+              "POSITION_ERROR_HYSTERESIS",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              84,
+              "POSITION_PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              88,
+              "POSITION_PACING_START_ERROR_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              85,
+              "POSITION_PEAK_VALLEY_PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              89,
+              "POSITION_PEAK_VALLEY_PACING_START_ERROR_",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              215,
+              "RTFE_CPU_TEMPERATURE_TOO_HIGH",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              307,
+              "SERVO_OUT_ACTIVITY",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              97,
+              "SERVOVALVE_CONTROL_AFTER_SWITCHOFF",
+              "VARCHAR(160)",
+              0,
+              "'SERVOVALVE_OFFSET'",
+              0
+            ],
+            [
+              95,
+              "SERVOVALVE_FADEOUT_TIME",
+              "REAL",
+              0,
+              "2.0",
+              0
+            ],
+            [
+              103,
+              "SHUNT_TOLERANCE",
+              "REAL",
+              0,
+              "100.0",
+              0
+            ],
+            [
+              220,
+              "SMC_AMBIENT_TEMPERATURE_TOO_HIGH",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              229,
+              "SMC_CPU_FAN_NOT_RUNNING",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              216,
+              "SMC_CPU_TEMPERATURE_ALARM",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              218,
+              "SMC_CPU_TEMPERATURE_FAILSAFE",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              217,
+              "SMC_CPU_TEMPERATURE_SCRIPT",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              219,
+              "SMC_PCB_TEMPERATURE_TOO_HIGH",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              225,
+              "SMC_POWER_12V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              227,
+              "SMC_POWER_1_05V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              221,
+              "SMC_POWER_1_25V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              228,
+              "SMC_POWER_1_35V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              223,
+              "SMC_POWER_1_5V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              226,
+              "SMC_POWER_3_3V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              224,
+              "SMC_POWER_5V_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              222,
+              "SMC_POWER_VCORE_ERROR",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              93,
+              "STEP_OPTIMIZATION_HYSTERESIS",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              91,
+              "STEP_OPTIMIZATION_PEAK_VALLEY_LIMIT",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              92,
+              "STEP_OPTIMIZATION_PEAK_VALLEY_WINDOW",
+              "REAL",
+              0,
+              "80.0",
+              0
+            ],
+            [
+              90,
+              "STEP_OPTIMIZATION_START_LIMIT",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              321,
+              "TIME_CORRECTION",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ]
+          ],
+          "removed_columns": [
+            [
+              60,
+              "CHANNEL_COUPLING_DELAY",
+              "INTEGER",
+              0,
+              "0",
+              0
+            ],
+            [
+              191,
+              "FORCE_SENSE_VOLTAGE_FAILSAFE",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              251,
+              "FORCE_SENSE_VOLTAGE_FAILSAFE_ACT",
+              "VARCHAR(160)",
+              0,
+              "'ON'",
+              0
+            ],
+            [
+              82,
+              "PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              83,
+              "PEAK_VALLEY_PACING_START_ERROR",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ],
+            [
+              84,
+              "STEP_OPTIMIZED_LIMIT",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ]
+          ],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "condition1",
+          "added_columns": [
+            [
+              16,
+              "amplitude_2",
+              "REAL",
+              0,
+              "0",
+              0
+            ],
+            [
+              19,
+              "file_name_2",
+              "VARCHAR(160)",
+              0,
+              "''",
+              0
+            ],
+            [
+              17,
+              "frequency_2",
+              "REAL",
+              0,
+              "0",
+              0
+            ],
+            [
+              18,
+              "phase_shift_2",
+              "REAL",
+              0,
+              "0",
+              0
+            ],
+            [
+              14,
+              "setpoint2_2",
+              "REAL",
+              0,
+              "0",
+              0
+            ],
+            [
+              13,
+              "setpoint_2",
+              "REAL",
+              0,
+              "0",
+              0
+            ],
+            [
+              15,
+              "waveform_2",
+              "VARCHAR(160)",
+              0,
+              "'NONE'",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "instruction",
+          "added_columns": [
+            [
+              12,
+              "optimized_counter",
+              "INTEGER",
+              0,
+              "0",
+              0
+            ],
+            [
+              13,
+              "optimizer_enabled",
+              "VARCHAR(3)",
+              0,
+              "'YES'",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "project",
+          "added_columns": [
+            [
+              50,
+              "AUTOMATIC_SHUNT_VERIFICATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              51,
+              "AUTOMATIC_STEP_TIME_OPTIMIZATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              48,
+              "AUTOMATIC_STORAGE_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              49,
+              "AUTOMATIC_VIEW_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              52,
+              "DECREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              57,
+              "EXTERNAL_POWER_ON_FUNCTION",
+              "VARCHAR(160)",
+              0,
+              "'1'",
+              0
+            ],
+            [
+              53,
+              "INCREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              58,
+              "MASTER_SPAN",
+              "REAL",
+              0,
+              "100.0",
+              0
+            ],
+            [
+              59,
+              "MASTER_SPAN_RATE_LIMIT",
+              "REAL",
+              0,
+              "20.0",
+              0
+            ],
+            [
+              56,
+              "RANGE_CHECK",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              55,
+              "STO_ALARM_LIMIT",
+              "INTEGER",
+              0,
+              "10",
+              0
+            ],
+            [
+              54,
+              "STO_HYSTERESIS",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        }
+      ],
+      "tokenized_ddl_same_as_dynamic": false
+    },
+    {
+      "name": "Project_NewTest_2",
+      "basis": "Template_Dynamic",
+      "missing_tables": [
+        "channel_rvc_03001"
+      ],
+      "additional_tables": [
+        "channel_tcu"
+      ],
+      "tables": [
+        {
+          "table": "channel_pseudo",
+          "added_columns": [
+            [
+              36,
+              "MCU_EM_BUTTON_PRESSED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              37,
+              "MCU_INTERLOCKED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "instruction",
+          "added_columns": [
+            [
+              12,
+              "optimized_counter",
+              "INTEGER",
+              0,
+              "0",
+              0
+            ],
+            [
+              13,
+              "optimizer_enabled",
+              "VARCHAR(3)",
+              0,
+              "'YES'",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "project",
+          "added_columns": [
+            [
+              50,
+              "AUTOMATIC_SHUNT_VERIFICATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              51,
+              "AUTOMATIC_STEP_TIME_OPTIMIZATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              48,
+              "AUTOMATIC_STORAGE_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              49,
+              "AUTOMATIC_VIEW_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              52,
+              "DECREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              57,
+              "EXTERNAL_POWER_ON_FUNCTION",
+              "VARCHAR(160)",
+              0,
+              "'1'",
+              0
+            ],
+            [
+              53,
+              "INCREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              58,
+              "MASTER_SPAN",
+              "REAL",
+              0,
+              "100.0",
+              0
+            ],
+            [
+              59,
+              "MASTER_SPAN_RATE_LIMIT",
+              "REAL",
+              0,
+              "20.0",
+              0
+            ],
+            [
+              56,
+              "RANGE_CHECK",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              55,
+              "STO_ALARM_LIMIT",
+              "INTEGER",
+              0,
+              "10",
+              0
+            ],
+            [
+              54,
+              "STO_HYSTERESIS",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        }
+      ],
+      "tokenized_ddl_same_as_dynamic": false
+    },
+    {
+      "name": "Project_NewTest_3",
+      "basis": "Template_Dynamic",
+      "missing_tables": [
+        "channel_rvc_03001"
+      ],
+      "additional_tables": [
+        "channel_tcu"
+      ],
+      "tables": [
+        {
+          "table": "channel_pseudo",
+          "added_columns": [
+            [
+              36,
+              "MCU_EM_BUTTON_PRESSED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ],
+            [
+              37,
+              "MCU_INTERLOCKED",
+              "REAL",
+              0,
+              "0.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "instruction",
+          "added_columns": [
+            [
+              12,
+              "optimized_counter",
+              "INTEGER",
+              0,
+              "0",
+              0
+            ],
+            [
+              13,
+              "optimizer_enabled",
+              "VARCHAR(3)",
+              0,
+              "'YES'",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        },
+        {
+          "table": "project",
+          "added_columns": [
+            [
+              50,
+              "AUTOMATIC_SHUNT_VERIFICATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              51,
+              "AUTOMATIC_STEP_TIME_OPTIMIZATION",
+              "VARCHAR(3)",
+              0,
+              "'NO'",
+              0
+            ],
+            [
+              48,
+              "AUTOMATIC_STORAGE_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              49,
+              "AUTOMATIC_VIEW_ON_FAILSAFE",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              52,
+              "DECREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              57,
+              "EXTERNAL_POWER_ON_FUNCTION",
+              "VARCHAR(160)",
+              0,
+              "'1'",
+              0
+            ],
+            [
+              53,
+              "INCREASE_STEP_TIME",
+              "REAL",
+              0,
+              "50.0",
+              0
+            ],
+            [
+              56,
+              "RANGE_CHECK",
+              "VARCHAR(5)",
+              0,
+              "'TRUE'",
+              0
+            ],
+            [
+              55,
+              "STO_ALARM_LIMIT",
+              "INTEGER",
+              0,
+              "10",
+              0
+            ],
+            [
+              54,
+              "STO_HYSTERESIS",
+              "REAL",
+              0,
+              "200.0",
+              0
+            ]
+          ],
+          "removed_columns": [],
+          "changed_column_definitions": []
+        }
+      ],
+      "tokenized_ddl_same_as_dynamic": false
+    },
+    {
+      "name": "Template_Dynamic",
+      "basis": "Template_Dynamic",
+      "missing_tables": [],
+      "additional_tables": [],
+      "tables": [],
+      "tokenized_ddl_same_as_dynamic": true
+    },
+    {
+      "name": "Template_Endurance",
+      "basis": "Template_Dynamic",
+      "missing_tables": [],
+      "additional_tables": [],
+      "tables": [],
+      "tokenized_ddl_same_as_dynamic": true
+    },
+    {
+      "name": "Template_Static",
+      "basis": "Template_Dynamic",
+      "missing_tables": [],
+      "additional_tables": [],
+      "tables": [],
+      "tokenized_ddl_same_as_dynamic": true
+    }
+  ],
+  "candidate_relationships": [
+    {
+      "name": "Project_NewTest",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [
+          {
+            "number": 2,
+            "channel": 0
+          }
+        ],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 2,
+        "channel_detail": 2,
+        "actuators": 2,
+        "control_groups": 1,
+        "monitor_channels": 64,
+        "monitor_groups": 1,
+        "instruction_steps": 1,
+        "instruction_headers": 1,
+        "sequence_steps": 1,
+        "sequence_headers": 1
+      }
+    },
+    {
+      "name": "Project_NewTest_2",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 1,
+        "channel_detail": 1,
+        "actuators": 1,
+        "control_groups": 1,
+        "monitor_channels": 80,
+        "monitor_groups": 4,
+        "instruction_steps": 1,
+        "instruction_headers": 1,
+        "sequence_steps": 1,
+        "sequence_headers": 1
+      }
+    },
+    {
+      "name": "Project_NewTest_3",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 1,
+        "channel_detail": 1,
+        "actuators": 1,
+        "control_groups": 1,
+        "monitor_channels": 64,
+        "monitor_groups": 1,
+        "instruction_steps": 1,
+        "instruction_headers": 1,
+        "sequence_steps": 1,
+        "sequence_headers": 1
+      }
+    },
+    {
+      "name": "Template_Dynamic",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 1,
+        "channel_detail": 1,
+        "actuators": 1,
+        "control_groups": 1,
+        "monitor_channels": 64,
+        "monitor_groups": 1,
+        "instruction_steps": 1,
+        "instruction_headers": 1,
+        "sequence_steps": 1,
+        "sequence_headers": 1
+      }
+    },
+    {
+      "name": "Template_Endurance",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 1,
+        "channel_detail": 1,
+        "actuators": 1,
+        "control_groups": 1,
+        "monitor_channels": 64,
+        "monitor_groups": 1,
+        "instruction_steps": 1,
+        "instruction_headers": 1,
+        "sequence_steps": 1,
+        "sequence_headers": 1
+      }
+    },
+    {
+      "name": "Template_Static",
+      "status": "Candidate logical relationship checks on snapshot rows only; mismatches are leads, not confirmed product defects",
+      "checks": {
+        "channel_index_to_detail_missing": [],
+        "detail_without_channel_index": [],
+        "actuator_group_not_in_control_group": [],
+        "actuator_channel_not_in_channel": [],
+        "monitor_group_not_in_group_table": [],
+        "instruction_header_count_differences": [],
+        "sequence_header_count_differences": [],
+        "sequence_file_name_not_matching_instruction_header": [],
+        "sequence_level_not_in_project_level": []
+      },
+      "counts": {
+        "channel_index": 1,
+        "channel_detail": 1,
+        "actuators": 1,
+        "control_groups": 1,
+        "monitor_channels": 64,
+        "monitor_groups": 1,
+        "instruction_steps": 2,
+        "instruction_headers": 2,
+        "sequence_steps": 2,
+        "sequence_headers": 1
+      }
+    }
+  ],
+  "ddl_comparison_method": "Compare SQL token streams preserving quoted string literals, with keyword/identifier case and outside whitespace normalized; additionally compare SQLite column/index metadata; no regex-only whitespace hash used as sole semantic proof"
+}

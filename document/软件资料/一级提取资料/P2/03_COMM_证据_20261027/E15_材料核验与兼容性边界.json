@@ -1,0 +1,81 @@
+{
+  "evidence_id": "P2-COMM-E15-20261027",
+  "checks": {
+    "baseline_fingerprint_equal": true,
+    "nine_synthetic_vectors": true,
+    "maintenance_buffer80_wire40": true,
+    "eight_nonmaintenance_wire80": true,
+    "twelve_frame_model_assertions": true,
+    "historical_confirm18_consumed12_preserved": true,
+    "pcapng_zero_packet_records_explicit": true,
+    "counter_discrepancy_explicit": true,
+    "seven_product_pids_unchanged": true,
+    "five_services_running_at_end": true,
+    "own_capture_stopped_filters_empty": true,
+    "thirteen_open_gaps": true,
+    "sixtyseven_scoped_logs": true,
+    "historical_manual_transport_limit_explicit": true,
+    "all_document_links_resolve_in_package_or_existing_D_tree": true
+  },
+  "verification_scope": "Artifact consistency and extracted-rule model assertions only; not original native execution, not original RTFE wire acceptance",
+  "compatibility_verified": false,
+  "original_native_functions_executed": false,
+  "live_rtfe_handshake_or_command_executed": false,
+  "kylin_execution_performed": false,
+  "open_gap_ids": [
+    "COMM-G01",
+    "COMM-G02",
+    "COMM-G03",
+    "COMM-G04",
+    "COMM-G05",
+    "COMM-G06",
+    "COMM-G07",
+    "COMM-G08",
+    "COMM-G09",
+    "COMM-G10",
+    "COMM-G11",
+    "COMM-G12",
+    "COMM-G13"
+  ],
+  "raw_archive": {
+    "archive_id": "P2-COMM-20261027",
+    "source_host": "DESKTOP-QIGSGG1",
+    "destination_host": "development PC",
+    "destination_path": "D:\\DE-evidence\\P2-COMM-20261027",
+    "capture_started_at": "2026-10-27T11:36:27.987515+08:00",
+    "capture_stopped_at": "2026-10-27T11:36:58.668622+08:00",
+    "method": "Passive PktMon capture on device NIC component 13 only; existing application traffic only; no injected packet, no UI action, no simulator or RTFE operation",
+    "files": [
+      {
+        "relative_path": "original_idle_device_nic_30s.etl",
+        "source_host": "DESKTOP-QIGSGG1",
+        "remote_path": "D:\\DE-evidence\\P2-COMM-20261027\\original_idle_device_nic_30s.etl",
+        "length": 12004,
+        "sha256": "d7ded8d47adc4b875c86f37db7ba632578877a9c0be38b3986eb963ea1ca8ec6"
+      },
+      {
+        "relative_path": "original_idle_device_nic_30s.pcapng",
+        "source_host": "DESKTOP-QIGSGG1",
+        "remote_path": "D:\\DE-evidence\\P2-COMM-20261027\\original_idle_device_nic_30s.pcapng",
+        "length": 176,
+        "sha256": "e45168f3f3704370b3c77f540f2be0e6c5f008b2c3d250b367f748b3e84bbc72"
+      }
+    ],
+    "packet_records": 0,
+    "counter_caveat": {
+      "nic_counter_tx_packets": 72,
+      "nic_counter_tx_bytes": 11340,
+      "nic_counter_rx_packets": 0,
+      "exported_packet_records": 0,
+      "interpretation": "PktMon counters report NIC transmit activity while exported capture contains zero packet records. Counter/filter/component semantics and capture-path effectiveness are not resolved. This result is not proof of no matching wire traffic; require a known-positive capture and an independent capture point before protocol acceptance."
+    },
+    "status": "Original own capture files preserved byte-for-byte; NOT a positive protocol reference"
+  },
+  "notes": [
+    "40-byte maintenance comes from actual sendto length parameter static trace; not packet capture",
+    "Current frame parser and historical18-byte response are not fully reconciled",
+    "Zero exported packets with positive NIC Tx counter is an unresolved capture limitation",
+    "Historical manual page does not establish transport TCP/UDP",
+    "Product source files were read only; runtime process and service checks do not prove all business state is unchanged"
+  ]
+}

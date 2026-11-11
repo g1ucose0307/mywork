@@ -1,0 +1,171 @@
+{
+  "at": "2026-10-27T11:38:24.9360610+08:00",
+  "adapters": [
+    {
+      "Name": "WLAN 2",
+      "InterfaceIndex": 15,
+      "Status": "Up",
+      "MediaConnectionState": 1,
+      "LinkSpeed": "207 Mbps"
+    },
+    {
+      "Name": "以太网",
+      "InterfaceIndex": 6,
+      "Status": "Up",
+      "MediaConnectionState": 1,
+      "LinkSpeed": "1 Gbps"
+    },
+    {
+      "Name": "Tailscale",
+      "InterfaceIndex": 5,
+      "Status": "Up",
+      "MediaConnectionState": 1,
+      "LinkSpeed": "100 Gbps"
+    },
+    {
+      "Name": "以太网 2",
+      "InterfaceIndex": 4,
+      "Status": "Disconnected",
+      "MediaConnectionState": 2,
+      "LinkSpeed": "0 bps"
+    }
+  ],
+  "ip": [
+    {
+      "InterfaceAlias": "本地连接* 10",
+      "InterfaceIndex": 20,
+      "IPAddress": "169.254.227.122",
+      "PrefixLength": 16
+    },
+    {
+      "InterfaceAlias": "本地连接* 9",
+      "InterfaceIndex": 12,
+      "IPAddress": "169.254.215.240",
+      "PrefixLength": 16
+    },
+    {
+      "InterfaceAlias": "以太网 2",
+      "InterfaceIndex": 4,
+      "IPAddress": "169.254.200.202",
+      "PrefixLength": 16
+    },
+    {
+      "InterfaceAlias": "WLAN 2",
+      "InterfaceIndex": 15,
+      "IPAddress": "192.168.1.112",
+      "PrefixLength": 24
+    },
+    {
+      "InterfaceAlias": "以太网",
+      "InterfaceIndex": 6,
+      "IPAddress": "10.30.208.200",
+      "PrefixLength": 16
+    },
+    {
+      "InterfaceAlias": "Tailscale",
+      "InterfaceIndex": 5,
+      "IPAddress": "100.100.10.122",
+      "PrefixLength": 32
+    },
+    {
+      "InterfaceAlias": "Loopback Pseudo-Interface 1",
+      "InterfaceIndex": 1,
+      "IPAddress": "127.0.0.1",
+      "PrefixLength": 8
+    }
+  ],
+  "udp": [
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 56952,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 56951,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 56950,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 54538,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 53923,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 53922,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 53371,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 53370,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 53367,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49715,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 8201,
+      "OwningProcess": 11004
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 8200,
+      "OwningProcess": 1656
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 8001,
+      "OwningProcess": 1656
+    }
+  ],
+  "tcp": [
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5925,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0,
+      "State": 2,
+      "OwningProcess": 4500
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5924,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0,
+      "State": 2,
+      "OwningProcess": 4456
+    },
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5923,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0,
+      "State": 2,
+      "OwningProcess": 4468
+    }
+  ],
+  "core_sha256": "785E1CF89213B59FFA6E892B6809BE43557315C5B2DD50B51D215E6FDCDDBDBF"
+}

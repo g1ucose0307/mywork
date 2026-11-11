@@ -1,0 +1,977 @@
+[
+  {
+    "pid": 1656,
+    "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\TestExplorer.exe",
+    "version": "v2022.1.2-b96"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+    "version": "10.0.19041.4842 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+    "version": "10.0.19041.5915 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+    "version": "10.0.19041.5915 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\PSAPI.DLL",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\WS2_32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\RPCRT4.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\UxTheme.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\USER32.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\msvcrt.dll",
+    "version": "7.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\OPENGL32.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\win32u.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\combase.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\GDI32.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\sechost.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\ucrtbase.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\gdi32full.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WINMM.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\msvcp_win.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\bcrypt.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\COMDLG32.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\shcore.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\SHLWAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\SHELL32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\ole32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\mfc140.dll",
+    "version": "14.32.31326.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\GLU32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\IMM32.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\WinSxS\\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_a865dda286726b5c\\COMCTL32.dll",
+    "version": "5.82 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140.dll",
+    "version": "14.38.33135.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\urlmon.dll",
+    "version": "11.00.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll",
+    "version": "14.32.31326.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\NETAPI32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\iertutil.dll",
+    "version": "11.00.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\srvcli.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\netutils.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\Wldp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\napinsp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\pnrpnsp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\wshbth.dll",
+    "version": "10.0.19041.5848 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\NLAapi.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\mswsock.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\DNSAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\NSI.dll",
+    "version": "10.0.19041.5438 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\winrnr.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\imagehlp.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll",
+    "version": "10.0.19041.3758 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\bcryptPrimitives.dll",
+    "version": "10.0.19041.5438 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\MSCTF.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\textinputframework.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll",
+    "version": "10.0.19041.5915"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CoreUIComponents.dll",
+    "version": "10.0.19041.3636"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\ntmarta.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\wintypes.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\TextShaping.dll",
+    "version": null
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\fwpuclnt.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\Windows\\System32\\rasadhlp.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dhcpcsvc.DLL",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\netbios.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\clbcatq.dll",
+    "version": "2001.12.10941.16384 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\dataexchange.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\d3d11.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\dcomp.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\dxgi.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\twinapi.appcore.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\SspiCli.dll",
+    "version": "10.0.19041.6328 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\Program Files (x86)\\Common Files\\Microsoft Shared\\DAO\\dao360.dll",
+    "version": "03.60.9765.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\MSJET40.DLL",
+    "version": "4.00.9801.32"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\mswstr10.dll",
+    "version": "4.00.9765.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\expsrv.dll",
+    "version": "6.0.9589"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\Windows\\System32\\msrd3x40.dll",
+    "version": "4.00.9801.27"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\Windows\\System32\\msjtes40.dll",
+    "version": "4.00.9801.0"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VBAJET32.DLL",
+    "version": "6.1.9431"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispig.inf_amd64_0afec3f2050014a0\\nvoglv32.dll",
+    "version": "32.0.15.6094"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\SETUPAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\cfgmgr32.dll",
+    "version": "10.0.19041.3996 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WTSAPI32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\msasn1.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\CRYPT32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\cryptbase.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\drvstore.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\devobj.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\WINTRUST.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTSP.dll",
+    "version": "10.0.19041.5856 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\system32\\rsaenh.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispig.inf_amd64_0afec3f2050014a0\\nvgpucomp32.dll",
+    "version": "32.0.15.6094"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dxcore.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dwmapi.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\powrprof.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll",
+    "version": null
+  },
+  {
+    "pid": 1656,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WINSTA.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\TestExplorer.exe",
+    "version": "v2022.1.2-b96"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+    "version": "10.0.19041.4842 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+    "version": "10.0.19041.5915 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+    "version": "10.0.19041.5915 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\apphelp.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\PSAPI.DLL",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\WS2_32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\RPCRT4.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\OPENGL32.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\USER32.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\msvcrt.dll",
+    "version": "7.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\UxTheme.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\win32u.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\combase.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\GDI32.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\sechost.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\ucrtbase.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\gdi32full.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\bcrypt.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\msvcp_win.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\COMDLG32.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\shcore.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WINMM.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\SHLWAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\IPHLPAPI.DLL",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\mfc140.dll",
+    "version": "14.32.31326.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\SHELL32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\ole32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\IMM32.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\GLU32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\WinSxS\\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_a865dda286726b5c\\COMCTL32.dll",
+    "version": "5.82 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140.dll",
+    "version": "14.38.33135.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\urlmon.dll",
+    "version": "11.00.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll",
+    "version": "14.32.31326.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\NETAPI32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\srvcli.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\iertutil.dll",
+    "version": "11.00.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\netutils.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\Wldp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\napinsp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\pnrpnsp.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\wshbth.dll",
+    "version": "10.0.19041.5848 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\NLAapi.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\mswsock.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\DNSAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\NSI.dll",
+    "version": "10.0.19041.5438 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\winrnr.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\imagehlp.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll",
+    "version": "10.0.19041.3758 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\bcryptPrimitives.dll",
+    "version": "10.0.19041.5438 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\MSCTF.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\textinputframework.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CoreUIComponents.dll",
+    "version": "10.0.19041.3636"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll",
+    "version": "10.0.19041.5915"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\ntmarta.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\wintypes.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\TextShaping.dll",
+    "version": null
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\fwpuclnt.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\Windows\\System32\\rasadhlp.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dhcpcsvc.DLL",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\netbios.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\clbcatq.dll",
+    "version": "2001.12.10941.16384 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\dataexchange.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\dcomp.dll",
+    "version": "10.0.19041.6157 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\d3d11.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\dxgi.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\twinapi.appcore.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\SspiCli.dll",
+    "version": "10.0.19041.6328 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\Program Files (x86)\\Common Files\\Microsoft Shared\\DAO\\dao360.dll",
+    "version": "03.60.9765.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\MSJET40.DLL",
+    "version": "4.00.9801.32"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\mswstr10.dll",
+    "version": "4.00.9765.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\expsrv.dll",
+    "version": "6.0.9589"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\Windows\\System32\\msrd3x40.dll",
+    "version": "4.00.9801.27"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\Windows\\System32\\msjtes40.dll",
+    "version": "4.00.9801.0"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\VBAJET32.DLL",
+    "version": "6.1.9431"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispig.inf_amd64_0afec3f2050014a0\\nvoglv32.dll",
+    "version": "32.0.15.6094"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\SETUPAPI.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\cfgmgr32.dll",
+    "version": "10.0.19041.3996 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WTSAPI32.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\msasn1.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\CRYPT32.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\cryptbase.dll",
+    "version": "10.0.19041.3636 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\drvstore.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\devobj.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\WINTRUST.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\CRYPTSP.dll",
+    "version": "10.0.19041.5856 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\system32\\rsaenh.dll",
+    "version": "10.0.19041.1 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispig.inf_amd64_0afec3f2050014a0\\nvgpucomp32.dll",
+    "version": "32.0.15.6094"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dxcore.dll",
+    "version": "10.0.19041.5794 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\dwmapi.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\powrprof.dll",
+    "version": "10.0.19041.4522 (WinBuild.160101.0800)"
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll",
+    "version": null
+  },
+  {
+    "pid": 11004,
+    "path": "C:\\WINDOWS\\SYSTEM32\\WINSTA.dll",
+    "version": "10.0.19041.6456 (WinBuild.160101.0800)"
+  }
+]

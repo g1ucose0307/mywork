@@ -1,0 +1,40 @@
+{
+  "evidence_id": "P2-COMM-E11-20261027",
+  "records": [
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\原厂资料\\moog 手册\\Documentation\\NewFeatures2014.pdf",
+      "sha256": "ba1dbbcb441fb21aca4200454bce2ca0bf58a2a58b607ade16675a8f0a67aa08",
+      "total_pages": 4,
+      "pages": [
+        {
+          "page_1based": 2,
+          "text": " \n \n2 of 4 \n \n1. \nMultiple DAQ connections to RTFE \nThis new feature will provide users of the Moog Test Controller a more automated process of \nsending Test Controller data to a Data Acquisition System when more than one test session is \nrunning on the RTFE. Each test session will only send the data that is defined in the test definition. \nThe number of DAQ connections available in the Moog Test Controller is determined by the \nnumber of host sessions available in the RTFE Key. Maximum 5 host sessions can be run on one \nRTFE. Each DAQ connection has a separate Ethernet port number assigned, starting with 5963 for \nthe first connection, 5964 for the second and so on. The range of the port numbers is from 5963 to \n5967 \n \nThe coupling of a test session to a specific DAQ connection is done in the TestManager or \nSmartBAR. Add a “virtual” digital output board to the test definition and specify the correct Monitor \nDevice Number. E.g. If you want to connect to the second DasServer with port 5964, use 2 for \nMonitor Device Number. See Table 1.  \n \n \n \n"
+        },
+        {
+          "page_1based": 3,
+          "text": " \n \n3 of 4 \n \n \n \n \n \nTable 1 DAQ connection and port number \nDAS Server Number \nPort Number \n1 \n5963 \n2 \n5964 \n3 \n5965 \n4 \n5966 \n5 \n5967 \n \nWhen you go online with these settings, the DAS output will be: all Shared Memory channels found \nin the RTFE plus the controller data of the controllers used in your test. \n \n"
+        }
+      ]
+    },
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\原厂资料\\moog 手册\\Documentation\\ST-1999-00-04 TestExplorer User Manual (8).pdf",
+      "sha256": "1bedfc2481c58efafb495dc44d20757248765f67bdb58070a8ab3744133f7083",
+      "total_pages": 83,
+      "pages": [
+        {
+          "page_1based": 66,
+          "text": " \n \n \n \n66 of 83\nDocument Number: ST-1999-00-04 \nIssue Number: 8 \n \n \n \n \n \n \nAll rights reserved. Disclosure to third parties of this document or any part thereof, or the use of any information contained \ntherein for purposes other than provided for this document, is not permitted, except with prior and express written permission.\nIssue Date: 13 January 2009 \n \nELEMENT \nDESCRIPTION \nComment \nIndicates a comment name for this object. \nSequence Nr. \nIndicates the sequence number of this object in case more equal objects are used. \nDAS-Server \nIndicates the IP address of the connected Data Acquisition System, otherwise this \nshows ‘not connected’ \nPort Number \nIndicates the port number of the connected Data Acquisition System, default port \nnumber is 5963. \nUpdate Rate \nIndicates the speed with which the control system signals are transmitted to the Data \nAcquisition System. Ranges are: Full, Div 2, Div 5, Div 10, Div 20, Div 50, Div 100 and \nNo Transmit. \nAddress \nIndicates the logical address of this object (IP Address : Port Number) \nBrowser Type \nIndicates the type of browser type for this object. \n \nThe DAS Server consists of 3 I/O objects. \n \nThe HBM_DIGITAL_IN and HBM_DIGITAL_OUT object consist each of 32 digital channels. The \nHBM_ANALOGUE_IN consists of 64 analogue channels. \nAll signals of type \n can be dragged to the graphics button \n or any open graphics window. \nEach signals of type \n has identical shortcut menu option: \nDAS Server Signals shortcut menu options \nOPTION \nDESCRIPTION \nCopy \nCopies component information in ASCII format onto the clipboard. \nOperator Window \nOpens the user-definable operator window in normal mode for this object. \nNew View \nOpens a new window with the selected object. \nRefresh \nUpdates displayed information with current data. \nSample \nOpens graphic window with the graph of the selected channel. \nProperties \nOpens the Properties Window for the channel selected. \n \nProperties Window \n \nProperties Window elements – DAS Server Channels \n"
+        }
+      ]
+    }
+  ],
+  "confirmed": [
+    "2014 manual describes five maximum host sessions, limited by RTFE key; separate DAQ connections use ports 5963..5967",
+    "DAS Server number / Monitor Device Number selects the DAQ connection in this historical manual",
+    "2009 TestExplorer manual gives default DAS port 5963 and configurable update rate"
+  ],
+  "not_confirmed": [
+    "The inspected manual pages say Ethernet port number; they do NOT explicitly specify TCP versus UDP. TCP is a prior secondary-report claim requiring independent packet/code verification.",
+    "These historical manual limits have not been checked against the actual RTFE key, firmware, licensed sessions or DAQ stream of the current baseline."
+  ]
+}

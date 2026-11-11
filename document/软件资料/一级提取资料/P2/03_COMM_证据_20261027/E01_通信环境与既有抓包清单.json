@@ -1,0 +1,55 @@
+{
+  "at": "2026-10-27T11:34:33.5184523+08:00",
+  "tools": [
+    {
+      "Name": "PktMon.exe",
+      "Source": "C:\\WINDOWS\\system32\\PktMon.exe"
+    }
+  ],
+  "known_tools": [],
+  "processes": [
+    {
+      "Name": "dhcpsrv.exe",
+      "ProcessId": 4416,
+      "SessionId": 0,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\DhcpServer\\dhcpsrv.exe"
+    },
+    {
+      "Name": "tftpd64_svc.exe",
+      "ProcessId": 4440,
+      "SessionId": 0,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TFtpdeamon\\tftpd64_svc.exe"
+    },
+    {
+      "Name": "SmarTESTBackupServer.exe",
+      "ProcessId": 4456,
+      "SessionId": 0,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTBackupServer.exe"
+    },
+    {
+      "Name": "SmarTESTDiaryServer.exe",
+      "ProcessId": 4468,
+      "SessionId": 0,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTDiaryServer.exe"
+    },
+    {
+      "Name": "SmarTESTDataServer.exe",
+      "ProcessId": 4500,
+      "SessionId": 0,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTDataServer.exe"
+    },
+    {
+      "Name": "TestExplorer.exe",
+      "ProcessId": 1656,
+      "SessionId": 1,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\TestExplorer.exe"
+    },
+    {
+      "Name": "TestExplorer.exe",
+      "ProcessId": 11004,
+      "SessionId": 1,
+      "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\TestExplorer.exe"
+    }
+  ],
+  "captures": []
+}

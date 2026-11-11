@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "capture_hash_matches": true,
+    "pcap_structure_verified": true,
+    "six_minute_capture_closed": true,
+    "144_identity_records": true,
+    "no_native_runtime_records": true,
+    "22_ntp_requests_22_matching_unreachable": true,
+    "four_GET_results_exactly_two_200_two_500": true,
+    "six_readonly_diagnostics_exit0": true,
+    "windows_ntp_role_unavailable": true,
+    "RDP_disabled_not_changed": true,
+    "product_PIDs_unchanged": true,
+    "five_services_still_running": true,
+    "original_exe_hash": true
+  },
+  "native_runtime_test_completed": false,
+  "original_native_GUI_actions": false,
+  "live_control_commands_executed": false,
+  "unknown_private_packet_injection": false,
+  "compatibility_acceptance_passed": false,
+  "kylin_tested": false,
+  "unresolved": [
+    "Native Connect/Disconnect, negotiation send lengths and response layouts",
+    "Object/parameter serializer and UI state associations",
+    "ACK remainder, matching/retransmission/window/session lifecycle",
+    "Start/Step/Hold/Continue/Stop/Shutdown business mappings",
+    "Actual DAQ, hardware I/O and database/file round-trip integrity",
+    "Failure injection/reboot, concurrent devices, firmware versions, Kylin"
+  ],
+  "new_limits": [
+    "Current Windows host is not serving RTFE configured NTP endpoint",
+    "RTFE diagnostics show Not synchronised; actual skew/accuracy not measured",
+    "Two GET paths return500; one generic script function not used by Aero loadAeroPage",
+    "Remote GUI channel unavailable: RustDesk bug, RDP disabled; no access changes made"
+  ]
+}

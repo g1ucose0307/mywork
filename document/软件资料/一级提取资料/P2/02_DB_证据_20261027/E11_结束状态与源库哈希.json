@@ -1,0 +1,132 @@
+{
+  "evidence_id": "P2-DB-E11-20261027",
+  "at": "2026-10-27T11:24:07.132110+08:00",
+  "sqlite_hashes": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\test.db",
+      "sha256": "a83a8c4f76f4baa24dbe004f78520158a43a27746e164f28d7c0994928fd5e59",
+      "length": 160768,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\test.db",
+      "sha256": "a76e8288e6c45c3ecce8f9daf4feb6886f5ddd5e6d161077e084e0959ff7ba9d",
+      "length": 163840,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\test.db",
+      "sha256": "55061829634f0c317341fc8946c1f1c5b60a49599a2ad91e0eb00578f0a0adae",
+      "length": 163840,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\test.db",
+      "sha256": "ccaf0c1952ad46fe560ceff7709e0c29170b4f03a4134fa3b12ab3259736aa46",
+      "length": 183296,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\test.db",
+      "sha256": "0f920c61cda3ad8df785b4c95cc711c3f69bd2ce038c57219d58ecd60912e003",
+      "length": 193536,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\test.db",
+      "sha256": "437f2481849751a065866a63c3a5fbccf56618a3cae94789ff6c8a69d01c3c68",
+      "length": 164864,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\diary\\db.V71.DIARY.dat",
+      "sha256": "f9f475314ed8e722c656ba87b072836710ef14f04c740944abd28c8778c71072",
+      "length": 53248,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\diary\\db.V71.DIARY.dat",
+      "sha256": "2be83060fd05f5f99d25cc295ab60adb32493305dc84f3ccff8750d16b1431c4",
+      "length": 40960,
+      "sidecars": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\diary\\db.V71.DIARY.dat",
+      "sha256": "816d2eae64999927cdc9f772c4bedbae39db84d69dd4eee8cc58f3cf897ba470",
+      "length": 20480,
+      "sidecars": []
+    }
+  ],
+  "process_query_rc": 0,
+  "process_state": {
+    "processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 1656,
+        "SessionId": 1
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 11004,
+        "SessionId": 1
+      }
+    ],
+    "services": [
+      {
+        "Name": "SmarTEST DHCP Server",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTBackupServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTDataServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTDiaryServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "TFTP Server",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      }
+    ]
+  }
+}

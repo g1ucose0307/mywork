@@ -1,0 +1,28 @@
+{
+  "rdp_readonly_check": {
+    "at": "2026-10-27T16:57:50.194144+08:00",
+    "scope": "Read-only remote-desktop configuration check; no service/network/firewall/authentication change",
+    "rc": 0,
+    "state": {
+      "rdp_denied": 1,
+      "rdp_port": 3389,
+      "term_service": {
+        "Name": "TermService",
+        "Status": 1,
+        "StartType": 3
+      },
+      "listeners": [],
+      "sessions": " SESSIONNAME       USERNAME                 ID  STATE   TYPE        DEVICE \r\n>services                                    0  Disc                        \r\n console           Administrator             1  Active                      \r\n"
+    }
+  },
+  "ui_runtime_findings": [
+    "Sky/native pipe unavailable",
+    "Orca computer API accessible outside sandbox; app/window inventory obtained",
+    "One RustDesk window matching laboratory host observed then disappeared before any input",
+    "User explicitly reported RustDesk bug and inability to remote-control desktop"
+  ],
+  "windows_input_actions_performed": 0,
+  "remote_login_automated": false,
+  "security_access_changes": false,
+  "scope": "UI access is a current external prerequisite for native Connect and object browsing, not evidence RTFE is absent"
+}

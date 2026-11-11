@@ -1,0 +1,573 @@
+{
+  "evidence_id": "P2-NATIVE-SESSION-CAPTURE-ANALYSIS",
+  "source_pcap_sha256": "ac7344258cd8a42761a7453059a6a104bad30cf4ab4c34b26a553db7a21bf0d9",
+  "capture_metadata": {
+    "capture_id": "P2-NATIVE-SESSION-20261027-164939",
+    "source_ip": "10.30.208.200",
+    "peer_ip": "10.30.208.220",
+    "started_at": "2026-10-27T16:49:39.699216+08:00",
+    "duration_limit_seconds": 360,
+    "byte_limit": 67108864,
+    "method": "Passive raw IPv4 IPLEVEL observer only; no packet injection, control or session command. Native original actions must be correlated externally.",
+    "linktype": 101,
+    "stop_reason": "duration_limit",
+    "raw_receive_disabled": true,
+    "ended_at": "2026-10-27T16:55:39.758867+08:00",
+    "counts": {
+      "all_ipv4": 1645,
+      "matching_ipv4": 1372,
+      "other": 1228,
+      "rtfe_identity": 144
+    },
+    "flows": {
+      "('10.30.208.200', 57887, '10.30.255.255', 8201, 17)": 144,
+      "('10.30.208.200', 8001, '10.30.255.255', 8000, 17)": 288,
+      "('10.30.208.200', 57888, '10.30.255.255', 8202, 17)": 144,
+      "('10.30.208.220', 8000, '10.30.208.200', 8001, 17)": 144,
+      "('10.30.208.200', 57889, '10.30.255.255', 8203, 17)": 144,
+      "('10.30.208.200', 57892, '10.30.255.255', 8204, 17)": 144,
+      "('10.30.208.200', 57886, '10.30.255.255', 8200, 17)": 144,
+      "('10.30.208.220', 36871, '10.30.255.255', 5224, 17)": 24,
+      "('10.30.208.220', 41281, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.200', None, '10.30.208.220', None, 1)": 22,
+      "('10.30.208.220', 52829, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 45820, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 55242, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 35678, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.200', 51073, '10.30.208.220', 80, 6)": 6,
+      "('10.30.208.220', 80, '10.30.208.200', 51073, 6)": 5,
+      "('10.30.208.200', 51074, '10.30.208.220', 80, 6)": 9,
+      "('10.30.208.220', 80, '10.30.208.200', 51074, 6)": 10,
+      "('10.30.208.220', 36739, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 53713, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 36090, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 54913, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.200', 51380, '10.30.208.220', 80, 6)": 5,
+      "('10.30.208.220', 80, '10.30.208.200', 51380, 6)": 5,
+      "('10.30.208.200', 51381, '10.30.208.220', 80, 6)": 5,
+      "('10.30.208.220', 80, '10.30.208.200', 51381, 6)": 5,
+      "('10.30.208.200', 51382, '10.30.208.220', 80, 6)": 5,
+      "('10.30.208.220', 80, '10.30.208.200', 51382, 6)": 5,
+      "('10.30.208.200', 51383, '10.30.208.220', 80, 6)": 5,
+      "('10.30.208.220', 80, '10.30.208.200', 51383, 6)": 5,
+      "('10.30.208.220', 44131, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 36897, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 35960, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 52667, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 42695, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 37696, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 45344, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 53894, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 36068, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 36357, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.200', 52123, '10.30.208.220', 80, 6)": 6,
+      "('10.30.208.220', 80, '10.30.208.200', 52123, 6)": 6,
+      "('10.30.208.200', 52124, '10.30.208.220', 80, 6)": 7,
+      "('10.30.208.220', 80, '10.30.208.200', 52124, 6)": 7,
+      "('10.30.208.200', 52125, '10.30.208.220', 80, 6)": 7,
+      "('10.30.208.220', 80, '10.30.208.200', 52125, 6)": 8,
+      "('10.30.208.200', 52126, '10.30.208.220', 80, 6)": 6,
+      "('10.30.208.220', 80, '10.30.208.200', 52126, 6)": 6,
+      "('10.30.208.200', 52127, '10.30.208.220', 80, 6)": 6,
+      "('10.30.208.220', 80, '10.30.208.200', 52127, 6)": 6,
+      "('10.30.208.200', 52128, '10.30.208.220', 80, 6)": 8,
+      "('10.30.208.220', 80, '10.30.208.200', 52128, 6)": 9,
+      "('10.30.208.220', 36283, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 36956, '10.30.208.200', 123, 17)": 1,
+      "('10.30.208.220', 42825, '10.30.208.200', 123, 17)": 1
+    },
+    "record_count": 1372,
+    "selected_record_metadata": [],
+    "file": {
+      "path": "D:\\DE-evidence\\P2-NATIVE-SESSION-20261027-164939\\original_native_session.pcap",
+      "length": 276468,
+      "sha256": "ac7344258cd8a42761a7453059a6a104bad30cf4ab4c34b26a553db7a21bf0d9"
+    }
+  },
+  "pcap_structure_valid": true,
+  "packet_records": 1372,
+  "unique_full_ip_packets": 868,
+  "rtfe_identity_record_count": 144,
+  "rtfe_identity_samples": [
+    {
+      "time_epoch": 1793090980.790853,
+      "src": "10.30.208.220",
+      "sport": 8000,
+      "dst": "10.30.208.200",
+      "dport": 8001,
+      "payload_ascii": "SmarTESTExplorer;port=9000;type=RTFE;commtype=realtimefrontend;NAME=RTFE;VERSION=1;HWTYPE=SmarTESTRtfe;SWVERSION=v2022.1.2-b96;"
+    },
+    {
+      "time_epoch": 1793090983.790245,
+      "src": "10.30.208.220",
+      "sport": 8000,
+      "dst": "10.30.208.200",
+      "dport": 8001,
+      "payload_ascii": "SmarTESTExplorer;port=9000;type=RTFE;commtype=realtimefrontend;NAME=RTFE;VERSION=1;HWTYPE=SmarTESTRtfe;SWVERSION=v2022.1.2-b96;"
+    }
+  ],
+  "negotiation_or_runtime_port_records": [],
+  "http_first_lines_record_counts": {
+    "GET /maintenance/scripts/onload-aero.js HTTP/1.1": 1,
+    "HTTP/1.1 200 OK": 10,
+    "GET /maintenance/scripts/weblib.js HTTP/1.1": 1,
+    "GET /controller/status HTTP/1.1": 1,
+    "GET /controller/hardwareInfo HTTP/1.1": 1,
+    "GET /rtc/network/interfaces HTTP/1.1": 1,
+    "HTTP/1.1 500 Internal Server Error": 2,
+    "GET /rtc/time/reference/status HTTP/1.1": 1,
+    "POST /shellScripts/info.sh HTTP/1.1": 6
+  },
+  "ntp_client_request_records": [
+    {
+      "time_epoch": 1793090994.099275,
+      "src": "10.30.208.220",
+      "sport": 41281,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091010.255577,
+      "src": "10.30.208.220",
+      "sport": 52829,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091026.520419,
+      "src": "10.30.208.220",
+      "sport": 45820,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091042.824941,
+      "src": "10.30.208.220",
+      "sport": 55242,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091059.036792,
+      "src": "10.30.208.220",
+      "sport": 35678,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091075.265793,
+      "src": "10.30.208.220",
+      "sport": 36739,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091091.479788,
+      "src": "10.30.208.220",
+      "sport": 53713,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091107.668113,
+      "src": "10.30.208.220",
+      "sport": 36090,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091123.897075,
+      "src": "10.30.208.220",
+      "sport": 54913,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091140.011358,
+      "src": "10.30.208.220",
+      "sport": 44131,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091156.052482,
+      "src": "10.30.208.220",
+      "sport": 36897,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091172.128351,
+      "src": "10.30.208.220",
+      "sport": 35960,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091188.170635,
+      "src": "10.30.208.220",
+      "sport": 52667,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091204.257685,
+      "src": "10.30.208.220",
+      "sport": 42695,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091220.270961,
+      "src": "10.30.208.220",
+      "sport": 37696,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091236.459016,
+      "src": "10.30.208.220",
+      "sport": 45344,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091252.740943,
+      "src": "10.30.208.220",
+      "sport": 53894,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091268.901418,
+      "src": "10.30.208.220",
+      "sport": 36068,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091285.1408,
+      "src": "10.30.208.220",
+      "sport": 36357,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091301.342128,
+      "src": "10.30.208.220",
+      "sport": 36283,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091317.474111,
+      "src": "10.30.208.220",
+      "sport": 36956,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    },
+    {
+      "time_epoch": 1793091333.632571,
+      "src": "10.30.208.220",
+      "sport": 42825,
+      "dst": "10.30.208.200",
+      "dport": 123,
+      "udp_payload_bytes": 48,
+      "mode": 3
+    }
+  ],
+  "icmp_port_unreachable_for_pc_udp123": [
+    {
+      "time_epoch": 1793090994.099275,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 41281,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091010.255577,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 52829,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091026.520419,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 45820,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091042.825938,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 55242,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091059.037789,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 35678,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091075.265793,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36739,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091091.480763,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 53713,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091107.668113,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36090,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091123.898074,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 54913,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091140.012352,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 44131,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091156.052482,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36897,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091172.128351,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 35960,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091188.171633,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 52667,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091204.258684,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 42695,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091220.270961,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 37696,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091236.460272,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 45344,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091252.741537,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 53894,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091268.901418,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36068,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091285.1418,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36357,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091301.343129,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36283,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091317.474111,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 36956,
+      "quoted_dport": 123
+    },
+    {
+      "time_epoch": 1793091333.633568,
+      "src": "10.30.208.200",
+      "dst": "10.30.208.220",
+      "icmp_type": 3,
+      "icmp_code": 3,
+      "quoted_src": "10.30.208.220",
+      "quoted_dst": "10.30.208.200",
+      "quoted_sport": 42825,
+      "quoted_dport": 123
+    }
+  ],
+  "ntp_request_count": 22,
+  "pc_udp123_unreachable_count": 22,
+  "interpretation": [
+    "No9000/9001 or8500..8596 native-session packet was observed in this window. No GUI action or runtime command is claimed.",
+    "RTFE requests NTP fromPC; quoted UDP123 ICMP port-unreachable responses are observed. Combine with separate current Windows port/service read, not a generic network-unreachable inference.",
+    "Capture is a host IPv4 observation, can contain duplicate observations or pre-offload checksums. No Ethernet/ARP header or independent physical tap.",
+    "HTTP diagnostic requests are investigator-generated management-plane reads, not evidence TestExplorer normally invokes these paths."
+  ]
+}

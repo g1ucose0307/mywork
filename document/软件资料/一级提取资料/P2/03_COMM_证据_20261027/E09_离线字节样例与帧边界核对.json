@@ -1,0 +1,283 @@
+{
+  "evidence_id": "P2-COMM-E09-20261027",
+  "scope": "Offline extracted-rule model checks; original native functions and RTFE were NOT executed. This is not wire compatibility acceptance.",
+  "negotiation_vectors": [
+    {
+      "id": "NEG-1-8500",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 1,
+      "port": 8500,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3520202020202020202020202020202020202020202020202020202020202020202020202020202038353030202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "73fdb29ad27d332c1d81714cf47aee5ba5ece216cc761eb07062d45cb25a546c"
+    },
+    {
+      "id": "NEG-1-8501",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 1,
+      "port": 8501,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3520202020202020202020202020202020202020202020202020202020202020202020202020202038353031202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "a079223165614eb480840f733a2702e2f1a5afccd6a86cb6cc2c0c4f173f47eb"
+    },
+    {
+      "id": "NEG-1-8502",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 1,
+      "port": 8502,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3520202020202020202020202020202020202020202020202020202020202020202020202020202038353032202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "a2603918b1ece671fb717e3c5fbb3944af0f6faf27a1e71674332e8a12fe1a5e"
+    },
+    {
+      "id": "NEG-1-8596",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 1,
+      "port": 8596,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3520202020202020202020202020202020202020202020202020202020202020202020202020202038353936202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "0ca96a52925383b10c76289d9a34f24881dea08ebffc9309e632bf9a53c18194"
+    },
+    {
+      "id": "NEG-2-8500",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 2,
+      "port": 8500,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3620202020202020202020202020202020202020202020202020202020202020202020202020202038353030202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "773f36c6f043dafc58398ed865e2023cff7c98c8ad55c477f6bb2f878cfdd09e"
+    },
+    {
+      "id": "NEG-2-8501",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 2,
+      "port": 8501,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3620202020202020202020202020202020202020202020202020202020202020202020202020202038353031202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "bd5a4042b2deb132a32fe5459a14d3f45cb6baf43d1a14305731c0d41140fd1b"
+    },
+    {
+      "id": "NEG-2-8502",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 2,
+      "port": 8502,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3620202020202020202020202020202020202020202020202020202020202020202020202020202038353032202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "498a8dd360702a157bd0ea1430994e69dae1847bd0f2e28a050a02244c04408c"
+    },
+    {
+      "id": "NEG-2-8596",
+      "provenance": "Synthesized offline fixture from baseline static builder AND sendto caller-length evidence; NOT captured traffic",
+      "kind": 2,
+      "port": 8596,
+      "builder_buffer_length": 80,
+      "wire_length": 80,
+      "wire_hex": "3620202020202020202020202020202020202020202020202020202020202020202020202020202038353936202020202020202020202020202020202020202020202020202020202020202020202020",
+      "wire_sha256": "0d0b9356eab1106553d5934281b90b9518010602328e0c3cfc4ee888ec759a5c"
+    },
+    {
+      "id": "NEG-MAINTENANCE",
+      "provenance": "Synthesized offline fixture: builder initializes 80 bytes, but baseline caller passes length 40 through the resolved sendto wrapper. NOT captured traffic.",
+      "kind": 0,
+      "builder_buffer_length": 80,
+      "wire_length": 40,
+      "wire_hex": "4d41494e54454e414e43452020202020202020202020202020202020202020202020202020202030",
+      "wire_sha256": "a1e9c10889e11a3aa851b24643a681ac616e97e0e6f9412daaf0576eb9c95746",
+      "unused_builder_tail_hex": "20202020202020202020202020202020202020202020202020202020202020202020202020202020"
+    }
+  ],
+  "framing_model_checks": [
+    {
+      "id": "secondary-report-request",
+      "input_hex": "00000041000000020000000400000010",
+      "source": "Hex transcribed from historical report, original PCAP absent",
+      "expected_status": "frame_candidate",
+      "expected_consumed": 16,
+      "model_result": {
+        "status": "frame_candidate",
+        "consumed": 16,
+        "sequence": 65,
+        "kind": 2,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 4,
+        "payload_hex": "00000010"
+      },
+      "check_passed": true
+    },
+    {
+      "id": "secondary-report-confirm-18bytes",
+      "input_hex": "000000410000000100000001000000000000",
+      "source": "Exact 18-byte hex transcribed from historical report; model consumes 12 and leaves 6 unexplained bytes. Original PCAP absent; do NOT infer all ACK datagrams are 12 bytes or the remainder is padding.",
+      "expected_status": "confirm_candidate",
+      "expected_consumed": 12,
+      "model_result": {
+        "status": "confirm_candidate",
+        "consumed": 12,
+        "sequence": 65,
+        "kind": 1,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 1
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-confirm-prefix",
+      "input_hex": "000000410000000100000001",
+      "source": "Synthetic 12-byte prefix, NOT the full historical response",
+      "expected_status": "confirm_candidate",
+      "expected_consumed": 12,
+      "model_result": {
+        "status": "confirm_candidate",
+        "consumed": 12,
+        "sequence": 65,
+        "kind": 1,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 1
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-confirm-length-zero",
+      "input_hex": "000000010000000100000000",
+      "source": "Synthetic",
+      "expected_status": "confirm_candidate",
+      "expected_consumed": 12,
+      "model_result": {
+        "status": "confirm_candidate",
+        "consumed": 12,
+        "sequence": 1,
+        "kind": 1,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 0
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-confirm-length-larger-than-remaining",
+      "input_hex": "00000001000000010000ffff",
+      "source": "Synthetic branch coverage only; original device behavior unknown",
+      "expected_status": "confirm_candidate",
+      "expected_consumed": 12,
+      "model_result": {
+        "status": "confirm_candidate",
+        "consumed": 12,
+        "sequence": 1,
+        "kind": 1,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 65535
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-truncated-data",
+      "input_hex": "0000000200000002000000044142",
+      "source": "Synthetic",
+      "expected_status": "incomplete",
+      "expected_consumed": 0,
+      "model_result": {
+        "status": "incomplete",
+        "consumed": 0,
+        "sequence": 2,
+        "kind": 2,
+        "declared_u16_at_10": 4
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-data-with-trailing-frame",
+      "input_hex": "00000002000000020000000441424344000000020000000100000000",
+      "source": "Synthetic outer-loop boundary check",
+      "expected_status": "frame_candidate",
+      "expected_consumed": 16,
+      "model_result": {
+        "status": "frame_candidate",
+        "consumed": 16,
+        "sequence": 2,
+        "kind": 2,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 4,
+        "payload_hex": "41424344"
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-sequence-max",
+      "input_hex": "ffffffff0000000200000000",
+      "source": "Synthetic; does not test sequence wrap lifecycle",
+      "expected_status": "frame_candidate",
+      "expected_consumed": 12,
+      "model_result": {
+        "status": "frame_candidate",
+        "consumed": 12,
+        "sequence": 4294967295,
+        "kind": 2,
+        "unknown_u16_at_8": 0,
+        "declared_u16_at_10": 0,
+        "payload_hex": ""
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-short-0",
+      "input_hex": "",
+      "source": "Synthetic",
+      "expected_status": "incomplete",
+      "expected_consumed": 0,
+      "model_result": {
+        "status": "incomplete",
+        "consumed": 0
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-short-1",
+      "input_hex": "00",
+      "source": "Synthetic",
+      "expected_status": "incomplete",
+      "expected_consumed": 0,
+      "model_result": {
+        "status": "incomplete",
+        "consumed": 0
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-short-7",
+      "input_hex": "00000000000000",
+      "source": "Synthetic",
+      "expected_status": "incomplete",
+      "expected_consumed": 0,
+      "model_result": {
+        "status": "incomplete",
+        "consumed": 0
+      },
+      "check_passed": true
+    },
+    {
+      "id": "synthetic-short-11",
+      "input_hex": "0000000000000000000000",
+      "source": "Synthetic",
+      "expected_status": "incomplete",
+      "expected_consumed": 0,
+      "model_result": {
+        "status": "incomplete",
+        "consumed": 0
+      },
+      "check_passed": true
+    }
+  ],
+  "unmodeled": [
+    "Full serializer and remote operation IDs",
+    "Field meaning at offset 8 and all classes",
+    "Packet/session identity and timeout/retry lifecycle",
+    "Fragmentation, concatenation in actual traffic, authentication, checksums and object update semantics"
+  ],
+  "model_difference": "Fixture generator rejects unknown kinds and ports outside the scoped allocator range; this is test input restriction, not proof of original rejection behavior."
+}

@@ -1,0 +1,85 @@
+{
+  "evidence_id": "P2-RTFE-RETRY-E03-20261027-1625",
+  "at": "2026-10-27T17:07:30.072840+08:00",
+  "query_rc": 0,
+  "state": {
+    "source_interface": {
+      "InterfaceIndex": 4,
+      "InterfaceAlias": "以太网 2",
+      "IPAddress": "10.30.208.200",
+      "PrefixLength": 16
+    },
+    "neighbor": [
+      {
+        "InterfaceIndex": 4,
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "CC-82-7F-83-FF-DE",
+        "State": 2
+      }
+    ],
+    "processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 16616,
+        "SessionId": 1
+      }
+    ],
+    "services": [
+      {
+        "Name": "SmarTEST DHCP Server",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTBackupServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTDataServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTDiaryServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "TFTP Server",
+        "State": "Running",
+        "StartMode": "Auto"
+      }
+    ],
+    "version": {
+      "FileVersion": "v2022.1.2-b96",
+      "ProductVersion": "v2022.1.2-b96"
+    }
+  },
+  "exe_sha256": "785e1cf89213b59ffa6e892b6809be43557315c5b2dd50b51d215e6fdcddbdbf"
+}

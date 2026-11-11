@@ -1,0 +1,39 @@
+{
+  "evidence_id": "P2-RTFE-RETRY-E05-20261027-1625",
+  "checks": {
+    "six_identity_responses": true,
+    "expected_rtfe_version": true,
+    "response_entry_9000": true,
+    "true_echo_replies": true,
+    "current_interface4": true,
+    "current_mac_matches_historical": true,
+    "product_pids_unchanged_during_retry": true,
+    "five_services_running": true,
+    "exe_hash_unchanged": true,
+    "raw_receive_disabled": true,
+    "capture_not_truncated": true,
+    "pcap_structure_valid": true,
+    "original_discovery_observed": true,
+    "no_runtime_session_claimed": true
+  },
+  "device_identity_confirmed": true,
+  "original_bidirectional_discovery_confirmed": true,
+  "runtime_session_verified": false,
+  "hardware_control_performed": false,
+  "business_flow_verified": false,
+  "kylin_verified": false,
+  "original_ui_operated": false,
+  "ui_blocker": "Computer Use native pipe unavailable; no UI fallback performed.",
+  "main_report_replacement_expected_hashes": {
+    "03_上下位机通信接口对齐摸索_20261027.md": "c6e8d10954f9f753420018e2cf70f7eeae1907725e066fe1a6f1db35cd01988e",
+    "03A_RTFE现场链路探测与限制澄清_20261027.md": "9eaea2a3c83f12345251af48d54114472ed773c7a5e3d21b50ec0de9eb57fd03",
+    "03_通信文档_SHA256.txt": "04001684ddcbf57282f85ad0ed80adb7237a1a6e8f5c54fe9e9013e309e030ff"
+  },
+  "raw_archive": "D:\\DE-evidence\\P2-RTFE-RETRY-20261027-1625",
+  "limitations": [
+    "Host IPv4 capture is not independent wire capture; duplicate observations and pre-offload checksums possible",
+    "Version agreement is not complete protocol interoperability",
+    "Current discovery is confirmed; missing end hardware is evaluated per business function, not assumed as a universal blocker",
+    "No failure root cause inferred solely from changed interface and restored reachability"
+  ]
+}

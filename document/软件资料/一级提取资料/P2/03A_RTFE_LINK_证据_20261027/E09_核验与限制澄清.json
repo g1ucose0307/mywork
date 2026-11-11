@@ -1,0 +1,34 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E09-20261027",
+  "checks": {
+    "original_pids_unchanged": true,
+    "five_services_running": true,
+    "original_exe_fingerprint": true,
+    "pktmon_idle_and_filters_empty": true,
+    "raw_socket_capture_disabled": true,
+    "original_only_no_probe_send": true,
+    "both_raw_pcap_structures_valid": true,
+    "original_discovery_with_nul_observed": true,
+    "no_false_positive_ping": true,
+    "rtfe_session_not_claimed": true,
+    "previous_absent_rtfe_claim_corrected": true
+  },
+  "original_rtfe_session_verified": false,
+  "rtfe_identity_confirmed": false,
+  "original_ui_operated": false,
+  "ui_blocker": "Computer Use native pipe is unavailable: failed to connect native pipe: 系统找不到指定的文件。 (os error2). Network read-only checks proceeded without UI fallback.",
+  "no_hardware_control": true,
+  "main_report_replacement_expected_hashes": {
+    "03_上下位机通信接口对齐摸索_20261027.md": "58b966075de3fcbc54496108833032e54f8068cae06d26d750a18643c35fc6cb",
+    "03_通信文档_SHA256.txt": "71a71fc449e3ac15ae2eb914e05c9ae7c5f894caba119bcc4221a6bb0cc444bc"
+  },
+  "main_report_new_sha256": "c6e8d10954f9f753420018e2cf70f7eeae1907725e066fe1a6f1db35cd01988e",
+  "important_distinctions": [
+    "Physical link Up is not peer identity or reachability",
+    "Historical DHCP record is not live lease/last seen evidence",
+    "Ping rc0 with locally generated destination-unreachable is not success",
+    "No RTFE identity response observed is not proof no RTFE exists",
+    "Missing end hardware, unavailable RTFE session, and incomplete evidence/code recovery are different limitations"
+  ],
+  "known_collection_issue": "E03 initial Get-NetAdapterStatistics -InterfaceIndex is unsupported; E04 pipeline query corrected this. Empty E03 statistics is not evidence of zero counters."
+}

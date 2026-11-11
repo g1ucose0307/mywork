@@ -1,0 +1,145 @@
+{
+  "evidence_id": "P2-OS-E06-20261027",
+  "purpose": "Read-only Windows baseline investigation; not functional acceptance or hardware validation",
+  "collection_start": "2026-10-27T10:53:30.3315516+08:00",
+  "collection_end": "2026-10-27T11:11:08.7296751+08:00",
+  "remote_operations": [
+    "Read OS, process/service metadata and recovery configuration",
+    "Read application registry values excluding secret-named fields",
+    "Read SMB shares, ACLs, network endpoints and matching firewall rules",
+    "Read known deployment configuration, existing logs and asset metadata",
+    "Hash core binaries and non-business config files; attempted MDB hash failed due to file lock",
+    "Enumerate GUI modules with 32-bit observation process"
+  ],
+  "not_executed": [
+    "No software install/uninstall/upgrade",
+    "No original application start/stop/restart",
+    "No service start/stop/restart",
+    "No lock removal or database record read/write",
+    "No settings, registry, network, ACL or firewall modification",
+    "No RTFE connect/control/boot/download or hardware operation",
+    "No sleep/logout/reboot or product fault injection",
+    "No packet capture or performance/long-duration trial",
+    "No Kylin execution"
+  ],
+  "collection_tool_failures": [
+    {
+      "operation": "Windows remote EncodedCommand with large script",
+      "outcome": "Command line length exceeded; no inventory obtained; retried using SSH stdin"
+    },
+    {
+      "operation": "Initial complete inventory",
+      "outcome": "MDB Get-FileHash failed due to another process using the file; repeated inventory records this query failure without unlocking the file"
+    },
+    {
+      "operation": "Deep PowerShell ConvertTo-Json of extended string properties",
+      "outcome": "Collector OutOfMemoryException; discarded its incomplete output; collected successfully with shallow pure-value output"
+    },
+    {
+      "operation": "Supplementary collector PID 15120",
+      "outcome": "Stopped only this own noninteractive collector after verifying its command line; no original application or service process was stopped"
+    },
+    {
+      "operation": "64-bit process module enumeration for x86 GUI",
+      "outcome": "Incomplete view; later collected GUI modules from a 32-bit observer; absence in E01 is not evidence of no dependency"
+    }
+  ],
+  "product_faults_inferred_from_collector_failures": false,
+  "after_state": {
+    "checked_at": "2026-10-27T11:11:08.7296751+08:00",
+    "processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 1656,
+        "SessionId": 1
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 11004,
+        "SessionId": 1
+      }
+    ],
+    "services": [
+      {
+        "Name": "SmarTEST DHCP Server",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTBackupServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTDataServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "SmarTESTDiaryServer",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      },
+      {
+        "Name": "TFTP Server",
+        "State": "Running",
+        "StartMode": "Auto",
+        "StartName": "LocalSystem"
+      }
+    ],
+    "collector_processes": []
+  },
+  "checks": {
+    "original_process_names_pids_sessions_unchanged": true,
+    "original_service_states_accounts_start_modes_unchanged": true,
+    "known_extra_collectors_absent": true
+  },
+  "business_data_integrity_limit": "No write operations were issued to business data. Locked live MDB could not be hashed; before/after database hash identity is NOT claimed.",
+  "evidence_transformations": [
+    "E04 log string wrappers flattened to values without altering log text",
+    "TFTP console credential value masked before transmission in final successful collection",
+    "Potential credential-related manual excerpt lines omitted; use original controlled PDF for full source",
+    "Primary source originals were not edited"
+  ],
+  "reproduction_queries": [
+    "Get-CimInstance Win32_OperatingSystem / Win32_Process / Win32_Service",
+    "sc.exe qfailure <service>",
+    "Get-ItemProperty/GetValue on the FCS Control Systems registry trees",
+    "Get-SmbShare; Get-SmbShareAccess; Get-Acl",
+    "Get-NetIPConfiguration; Get-NetTCPConnection; Get-NetUDPEndpoint; Get-NetFirewallApplicationFilter",
+    "Get-FileHash -Algorithm SHA256 on approved immutable binaries",
+    "32-bit PowerShell Get-Process -Id <current PID> then Modules",
+    "Local pefile analysis only after the local and remote binary SHA-256 values match",
+    "Local PDF text extraction with exact physical page number and original source hash"
+  ],
+  "implementation_note": "One-time collection/analysis scripts are not deliverables or product source; only evidence and findings are filed."
+}

@@ -1,0 +1,129 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E07-20261027",
+  "at": "2026-10-27T12:48:42.981190+08:00",
+  "query_rc": 0,
+  "state": {
+    "processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 1656,
+        "SessionId": 1
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 11004,
+        "SessionId": 1
+      }
+    ],
+    "services": [
+      {
+        "Name": "SmarTEST DHCP Server",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTBackupServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTDataServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "SmarTESTDiaryServer",
+        "State": "Running",
+        "StartMode": "Auto"
+      },
+      {
+        "Name": "TFTP Server",
+        "State": "Running",
+        "StartMode": "Auto"
+      }
+    ],
+    "adapters": [
+      {
+        "Name": "WLAN 2",
+        "InterfaceIndex": 15,
+        "Status": "Up",
+        "LinkSpeed": "155 Mbps"
+      },
+      {
+        "Name": "以太网",
+        "InterfaceIndex": 6,
+        "Status": "Up",
+        "LinkSpeed": "1 Gbps"
+      },
+      {
+        "Name": "Tailscale",
+        "InterfaceIndex": 5,
+        "Status": "Up",
+        "LinkSpeed": "100 Gbps"
+      },
+      {
+        "Name": "以太网 2",
+        "InterfaceIndex": 4,
+        "Status": "Disconnected",
+        "LinkSpeed": "0 bps"
+      }
+    ],
+    "neighbors": [
+      {
+        "IPAddress": "10.30.208.221",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      }
+    ]
+  },
+  "exe_sha256": "785e1cf89213b59ffa6e892b6809be43557315c5b2dd50b51d215e6fdcddbdbf",
+  "pktmon": [
+    {
+      "args": [
+        "pktmon",
+        "status"
+      ],
+      "rc": 0,
+      "stdout": "\r\n数据包监视器没有运行。\r\n"
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "list"
+      ],
+      "rc": 0,
+      "stdout": "数据包筛选器:\r\n    无\r\n"
+    }
+  ]
+}

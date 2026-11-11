@@ -1,0 +1,171 @@
+{
+  "evidence_id": "P2-DB-E12-20261027",
+  "checks": {
+    "six_test_db_integrity_ok": true,
+    "three_diary_db_integrity_ok": true,
+    "all_nine_source_hashes_unchanged": true,
+    "all_native_sources_reject_writes": true,
+    "all_42_experiments_rolled_back": true,
+    "all_native_copies_integrity_preserved": true,
+    "seven_product_processes_unchanged": true,
+    "five_services_running_at_end": true
+  },
+  "database_count": 9,
+  "engine_scenarios": 7,
+  "engine_scenario_executions": 42,
+  "source_reads": "SQLite READONLY flags/URI, Backup API to private memory; native source UPDATE negative tests rejected rc=8",
+  "mutation_location": "Private :memory: databases only; no original business mutation or GUI actions",
+  "library_version": "3.34.0",
+  "raw_archive": {
+    "archive_id": "P2-DB-20261027",
+    "destination_on_development_pc": "D:\\DE-evidence\\P2-DB-20261027",
+    "source_machine": "DESKTOP-QIGSGG1",
+    "capture_start": "2026-10-27T11:18:18.510036+08:00",
+    "capture_end": "2026-10-27T11:24:07.132110+08:00",
+    "scope": "Nine individual SQLite snapshots and six diary segments; not an atomic snapshot across these files and MDB; no mutation-test outputs",
+    "entries": [
+      {
+        "archive_relative": "sqlite/Template_Dynamic.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\test.db",
+        "source_sha256": "a83a8c4f76f4baa24dbe004f78520158a43a27746e164f28d7c0994928fd5e59",
+        "snapshot_sha256": "f7eb64ed4c7372703c739b555404ba58a26822864bac7c0ff9005fd6dfd346a7",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Template_Endurance.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\test.db",
+        "source_sha256": "a76e8288e6c45c3ecce8f9daf4feb6886f5ddd5e6d161077e084e0959ff7ba9d",
+        "snapshot_sha256": "7b8890102f4234dde4d953afeca4878cd464cc294d122e4885aafff04ab0e8f2",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Template_Static.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\test.db",
+        "source_sha256": "55061829634f0c317341fc8946c1f1c5b60a49599a2ad91e0eb00578f0a0adae",
+        "snapshot_sha256": "4aa5c0c657980aff65a6ffd76d951f2aef4aa983cb9b16c419c934220a1495d1",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Project_NewTest.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest\\test.db",
+        "source_sha256": "ccaf0c1952ad46fe560ceff7709e0c29170b4f03a4134fa3b12ab3259736aa46",
+        "snapshot_sha256": "0265ffd09d6b26c443f04aea7bcdd20bb24993b92e60f33a764e5a7355a37473",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Project_NewTest_2.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_2\\test.db",
+        "source_sha256": "0f920c61cda3ad8df785b4c95cc711c3f69bd2ce038c57219d58ecd60912e003",
+        "snapshot_sha256": "a4f33af2e92508706af7261114ad5a0aafae2c98cafd01771fc0301470323c50",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Project_NewTest_3.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_3\\test.db",
+        "source_sha256": "437f2481849751a065866a63c3a5fbccf56618a3cae94789ff6c8a69d01c3c68",
+        "snapshot_sha256": "298c797ec99a9088f03df7e395202be909f59ce785b588c80b67082c714913b3",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Diary_NewTest.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest\\diary\\db.V71.DIARY.dat",
+        "source_sha256": "f9f475314ed8e722c656ba87b072836710ef14f04c740944abd28c8778c71072",
+        "snapshot_sha256": "b80c32b588caf0df2c0e3a2d9a546582553077f50035bfa325104481b1923b90",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Diary_NewTest_2.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_2\\diary\\db.V71.DIARY.dat",
+        "source_sha256": "2be83060fd05f5f99d25cc295ab60adb32493305dc84f3ccff8750d16b1431c4",
+        "snapshot_sha256": "e7eaf1d1a4ac35aef8cf59797a3c148b96097752e39cb2675b9370b0cb3908af",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "sqlite/Diary_NewTest_3.db",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_3\\diary\\db.V71.DIARY.dat",
+        "source_sha256": "816d2eae64999927cdc9f772c4bedbae39db84d69dd4eee8cc58f3cf897ba470",
+        "snapshot_sha256": "a87b468a3b6d50f930669a6c5a6df031566b3f1cbad6308d745e20d1ed3f48b5",
+        "format": "SQLite serialized per-database consistent snapshot; never used for mutation tests"
+      },
+      {
+        "archive_relative": "segments/NewTest/DIARY_2026-07-13_15.18.27_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-13_15.18.27_V71.DIARY.001",
+        "sha256": "90ed0b4867a86c4f5d53fd95883357e45adf892201a1c4bb191d75612417ed68",
+        "format": "Unmodified historical diary segment byte sample"
+      },
+      {
+        "archive_relative": "segments/NewTest/DIARY_2026-07-13_15.19.16_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest\\diary\\DIARY_2026-07-13_15.19.16_V71.DIARY.001",
+        "sha256": "33423038abd3cc9e73f590b0219961ca08862bc2e9506f77ae73412827d5fd93",
+        "format": "Unmodified historical diary segment byte sample"
+      },
+      {
+        "archive_relative": "segments/NewTest_2/DIARY_2026-07-15_19.01.39_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-15_19.01.39_V71.DIARY.001",
+        "sha256": "3b30cbafbe38106b0f2a305de81ac993b2149477f314f77c7e54ff485871f655",
+        "format": "Unmodified historical diary segment byte sample"
+      },
+      {
+        "archive_relative": "segments/NewTest_2/DIARY_2026-07-17_18.18.23_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_2\\diary\\DIARY_2026-07-17_18.18.23_V71.DIARY.001",
+        "sha256": "bfa12f5c9e0b22b1bb6f2767112ff0a0cf9f4aa9c4e8026a2db28d7b8061c329",
+        "format": "Unmodified historical diary segment byte sample"
+      },
+      {
+        "archive_relative": "segments/NewTest_3/DIARY_2026-09-24_15.17.19_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_3\\diary\\DIARY_2026-09-24_15.17.19_V71.DIARY.001",
+        "sha256": "a3e978897f42d05bf7d59f74a09432f3b191fe561104a923b5b291b944d644b2",
+        "format": "Unmodified historical diary segment byte sample"
+      },
+      {
+        "archive_relative": "segments/NewTest_3/DIARY_2026-09-24_15.19.02_V71.DIARY.001",
+        "source_host": "DESKTOP-QIGSGG1",
+        "source_path": "C:\\FcsTests\\NewTest_3\\diary\\DIARY_2026-09-24_15.19.02_V71.DIARY.001",
+        "sha256": "f3792f23e6478737623747de4f290544be547a65657651eccc2293fcad25450e",
+        "format": "Unmodified historical diary segment byte sample"
+      }
+    ]
+  },
+  "not_verified": [
+    "Live MDB schema, password, record relations or transaction semantics",
+    "Application validation/save/copy/delete behavior",
+    "RTFE applied parameters, variable feedback, runtime safety and event generation",
+    "Real sample/download/export, global backup and recovery",
+    "Cross-file atomicity, concurrent clients, power-loss behavior or Kylin execution"
+  ],
+  "important_limits": [
+    "integrity_check is not domain correctness",
+    "foreign_key_check empty with no declared foreign keys does not prove logical references",
+    "Per-database backup is not an atomic snapshot across nine databases, MDB and resources",
+    "OFF-only historical diaries and empty samples do not cover online operation",
+    "Old version strings in diaries do not identify last test.db writer",
+    "Native engine mutations do not show what original application permits"
+  ],
+  "collection_issues": [
+    {
+      "stage": "initial SSH inventory",
+      "issue": "Connection timed out in sandbox",
+      "resolution": "Read-only query retried with approval outside sandbox; succeeded"
+    },
+    {
+      "stage": "local manual console output",
+      "issue": "Console GBK could not display a character; extracted JSON had already been written",
+      "resolution": "Re-ran using UTF-8 console output; original PDFs unchanged"
+    }
+  ],
+  "sensitive_data_handling": "No credential file content read, no password guessing or MDB bypass; manual credential-example lines excluded from final excerpts."
+}

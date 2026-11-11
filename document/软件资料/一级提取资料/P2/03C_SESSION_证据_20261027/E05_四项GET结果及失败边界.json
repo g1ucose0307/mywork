@@ -1,0 +1,56 @@
+{
+  "at": "2026-10-27T16:52:04.976971+08:00",
+  "method": "GET paths taken from the actual shared client script; no write/authentication",
+  "results": [
+    {
+      "path": "/controller/status",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "length": 43,
+      "sha256": "9d6bd021991ab4e1a56c4e2526d7860c962361b49864e3e90209dd596270c42b",
+      "archive_relative": "management-get-0.json",
+      "response_json": {
+        "status": {
+          "id": "waitingForSdkConnection"
+        }
+      }
+    },
+    {
+      "path": "/controller/hardwareInfo",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "length": 231,
+      "sha256": "3dc3abf2d86929f55612912b8c1643fdff910680ea39d377d2d9b619a30c1dfd",
+      "archive_relative": "management-get-1.json",
+      "hardware_info_keys": [
+        "SmarTESTInfo"
+      ],
+      "selected_fields": {
+        "Build": "v2022.1.2-b96",
+        "BuildBranch": "2022R1",
+        "BuildDate": "Mon Jan 30 13:33:43 CET 2023",
+        "IP": "10.30.208.220",
+        "MAC": "cc:82:7f:83:ff:dd"
+      },
+      "not_inferred": "Missing Rack in this response is not proof no controller hardware exists."
+    },
+    {
+      "path": "/rtc/network/interfaces",
+      "method": "GET",
+      "status": 500,
+      "error": "HTTP Error 500: Internal Server Error",
+      "body": "{\"error\":\"Failed to read settings file [/home/appl/linux.cfg]: Error: ENOENT: no such file or directory, open '/home/appl/linux.cfg'\"}",
+      "error_body_archive": "management-get-2-error.json"
+    },
+    {
+      "path": "/rtc/time/reference/status",
+      "method": "GET",
+      "status": 500,
+      "error": "HTTP Error 500: Internal Server Error",
+      "body": "{\"error\":\"ntpq: connect: Network is unreachable\\n\"}",
+      "error_body_archive": "management-get-3-error.json"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "evidence_id": "P2-RTFE-RETRY-E04-20261027-1625",
+  "pcap_sha256": "ab2405b92f5f9f0a7dc81cbc0a09cb1f685d663356108337fffa89ed6e651bc6",
+  "linktype": 101,
+  "pcap_record_count": 56,
+  "unique_ip_packets": 35,
+  "original_request_records": 13,
+  "original_request_unique_ip_packets": 7,
+  "rtfe_identity_response_count": 6,
+  "rtfe_response_fields": {
+    "port": "9000",
+    "type": "RTFE",
+    "commtype": "realtimefrontend",
+    "NAME": "RTFE",
+    "VERSION": "1",
+    "HWTYPE": "SmarTESTRtfe",
+    "SWVERSION": "v2022.1.2-b96"
+  },
+  "rtfe_response_payload_hex": "536d6172544553544578706c6f7265723b706f72743d393030303b747970653d525446453b636f6d6d747970653d7265616c74696d6566726f6e74656e643b4e414d453d525446453b56455253494f4e3d313b4857545950453d536d617254455354527466653b535756455253494f4e3d76323032322e312e322d6239363b",
+  "rtfe_response_payload_bytes": 127,
+  "rtfe_response_has_trailing_nul": false,
+  "rtfe_identity_response_times_epoch": [
+    1793089574.5094786,
+    1793089577.5192764,
+    1793089579.5198166,
+    1793089582.519113,
+    1793089584.5291898,
+    1793089587.5294435
+  ],
+  "captured_icmp_echo_replies_from_rtfe": 2,
+  "negotiation_9000_9001_records": 0,
+  "tuple_counts": {
+    "('10.30.208.200', None, '10.30.208.220', None, 1)": 3,
+    "('10.30.208.220', None, '10.30.208.200', None, 1)": 2,
+    "('10.30.208.200', 8001, '10.30.255.255', 8000, 17)": 13,
+    "('10.30.208.200', 57888, '10.30.255.255', 8202, 17)": 6,
+    "('10.30.208.220', 8000, '10.30.208.200', 8001, 17)": 6,
+    "('10.30.208.200', 57889, '10.30.255.255', 8203, 17)": 6,
+    "('10.30.208.200', 57892, '10.30.255.255', 8204, 17)": 6,
+    "('10.30.208.220', 36871, '10.30.255.255', 5224, 17)": 1,
+    "('10.30.208.200', 57886, '10.30.255.255', 8200, 17)": 6,
+    "('10.30.208.200', 57887, '10.30.255.255', 8201, 17)": 6,
+    "('10.30.208.220', 58408, '10.30.208.200', 123, 17)": 1
+  },
+  "interpretation": "Original upper-PC and RTFE bidirectional discovery is now evidenced. No runtime session or hardware business operation tested. Interface changed before this turn; cause of recovery not independently established."
+}

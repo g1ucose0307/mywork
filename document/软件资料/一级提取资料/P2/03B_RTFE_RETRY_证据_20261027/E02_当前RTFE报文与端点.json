@@ -1,0 +1,839 @@
+{
+  "evidence_id": "P2-RTFE-RETRY-E02-20261027-1625",
+  "started_at": "2026-10-27T16:26:13.613316+08:00",
+  "source_ip": "10.30.208.200",
+  "method": "Passive IPv4 observation of existing original program and bounded ICMP probes to configured RTFE candidates; no discovery packet injection, session negotiation, authentication, parameter download or hardware control.",
+  "icmp": [
+    {
+      "ip": "10.30.208.220",
+      "rc": 0,
+      "stdout": "\r\n正在 Ping 10.30.208.220 从 10.30.208.200 具有 32 字节的数据:\r\n来自 10.30.208.220 的回复: 字节=32 时间<1ms TTL=64\r\n来自 10.30.208.220 的回复: 字节=32 时间<1ms TTL=64\r\n\r\n10.30.208.220 的 Ping 统计信息:\r\n    数据包: 已发送 = 2，已接收 = 2，丢失 = 0 (0% 丢失)，\r\n往返行程的估计时间(以毫秒为单位):\r\n    最短 = 0ms，最长 = 0ms，平均 = 0ms\r\n"
+    },
+    {
+      "ip": "10.30.208.221",
+      "rc": 0,
+      "stdout": "\r\n正在 Ping 10.30.208.221 从 10.30.208.200 具有 32 字节的数据:\r\n请求超时。\r\n来自 10.30.208.200 的回复: 无法访问目标主机。\r\n\r\n10.30.208.221 的 Ping 统计信息:\r\n    数据包: 已发送 = 2，已接收 = 1，丢失 = 1 (50% 丢失)，\r\n"
+    }
+  ],
+  "raw_receive_disabled": true,
+  "counts": {
+    "all_ipv4": 57,
+    "matching_ipv4": 56,
+    "retained": 56
+  },
+  "file": {
+    "path": "D:\\DE-evidence\\P2-RTFE-RETRY-20261027-162613\\current_rtfe_link.pcap",
+    "length": 8829,
+    "sha256": "ab2405b92f5f9f0a7dc81cbc0a09cb1f685d663356108337fffa89ed6e651bc6",
+    "linktype": 101
+  },
+  "query_rc": 0,
+  "state_after": {
+    "addresses": [
+      {
+        "InterfaceIndex": 4,
+        "InterfaceAlias": "以太网 2",
+        "IPAddress": "10.30.208.200",
+        "PrefixLength": 16
+      }
+    ],
+    "neighbors": [
+      {
+        "InterfaceIndex": 4,
+        "IPAddress": "10.30.255.255",
+        "LinkLayerAddress": "FF-FF-FF-FF-FF-FF",
+        "State": 6
+      },
+      {
+        "InterfaceIndex": 4,
+        "IPAddress": "10.30.208.221",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "InterfaceIndex": 4,
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "CC-82-7F-83-FF-DE",
+        "State": 4
+      },
+      {
+        "InterfaceIndex": 6,
+        "IPAddress": "10.30.208.221",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "InterfaceIndex": 6,
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "InterfaceIndex": 6,
+        "IPAddress": "10.30.145.2",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      }
+    ],
+    "udp": [
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 57892,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 57889,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 57888,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 57887,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 57886,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 8200,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 8001,
+        "OwningProcess": 16616
+      },
+      {
+        "LocalAddress": "10.30.208.200",
+        "LocalPort": 69,
+        "OwningProcess": 4416
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 69,
+        "OwningProcess": 4440
+      },
+      {
+        "LocalAddress": "10.30.208.200",
+        "LocalPort": 67,
+        "OwningProcess": 4416
+      }
+    ],
+    "tcp": [
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 5925,
+        "RemoteAddress": "0.0.0.0",
+        "RemotePort": 0,
+        "State": 2,
+        "OwningProcess": 4500
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 5924,
+        "RemoteAddress": "0.0.0.0",
+        "RemotePort": 0,
+        "State": 2,
+        "OwningProcess": 4456
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 5923,
+        "RemoteAddress": "0.0.0.0",
+        "RemotePort": 0,
+        "State": 2,
+        "OwningProcess": 4468
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 5000,
+        "RemoteAddress": "0.0.0.0",
+        "RemotePort": 0,
+        "State": 2,
+        "OwningProcess": 4416
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 2994,
+        "RemoteAddress": "0.0.0.0",
+        "RemotePort": 0,
+        "State": 2,
+        "OwningProcess": 4440
+      }
+    ]
+  },
+  "ended_at": "2026-10-27T16:26:30.263353+08:00",
+  "record_metadata": [
+    {
+      "timestamp_epoch": 1793089573.6238408,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.208.220",
+      "protocol": 1,
+      "src_port": null,
+      "dst_port": null,
+      "ip_packet_bytes": 60,
+      "payload_bytes": 0,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp_epoch": 1793089573.6238408,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 1,
+      "src_port": null,
+      "dst_port": null,
+      "ip_packet_bytes": 60,
+      "payload_bytes": 0,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp_epoch": 1793089574.505941,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "7947c19d629667aeebdf097778941872399511fd8bf1ce97241b6e52afe1ab3c"
+    },
+    {
+      "timestamp_epoch": 1793089574.5063713,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "7947c19d629667aeebdf097778941872399511fd8bf1ce97241b6e52afe1ab3c"
+    },
+    {
+      "timestamp_epoch": 1793089574.5063713,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089574.506957,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089574.5094786,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089574.6348865,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.208.220",
+      "protocol": 1,
+      "src_port": null,
+      "dst_port": null,
+      "ip_packet_bytes": 60,
+      "payload_bytes": 0,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp_epoch": 1793089574.6348865,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 1,
+      "src_port": null,
+      "dst_port": null,
+      "ip_packet_bytes": 60,
+      "payload_bytes": 0,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp_epoch": 1793089575.5075536,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089575.5075536,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089576.508896,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089576.508896,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089577.4040194,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 36871,
+      "dst_port": 5224,
+      "ip_packet_bytes": 41,
+      "payload_bytes": 13,
+      "payload_sha256": "9f129225ff8b27038e1e8d5db3d3386f220a6fe80b574259237f60d90ee3db59"
+    },
+    {
+      "timestamp_epoch": 1793089577.5098045,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "3172522e1b505bdc3fd9d3af6212318d87e4b960681f89c943e4695fda66da6f"
+    },
+    {
+      "timestamp_epoch": 1793089577.5098045,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "3172522e1b505bdc3fd9d3af6212318d87e4b960681f89c943e4695fda66da6f"
+    },
+    {
+      "timestamp_epoch": 1793089577.5107718,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089577.5107718,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089577.5192764,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089578.5121777,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089578.5121777,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089579.5134556,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "3e51d5aa674e5f1d06f4ffda106ee1f77fb459ee6b5f8b1d6790f3a6d64dec65"
+    },
+    {
+      "timestamp_epoch": 1793089579.51375,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "3e51d5aa674e5f1d06f4ffda106ee1f77fb459ee6b5f8b1d6790f3a6d64dec65"
+    },
+    {
+      "timestamp_epoch": 1793089579.51375,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089579.5142581,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089579.5198166,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089580.514386,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089580.514386,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089581.5164516,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089581.5164516,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089582.5166786,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "5f43611dbac053313cc17777797e299724004da8269f0dcb15bac4d18eeb3bb4"
+    },
+    {
+      "timestamp_epoch": 1793089582.5166786,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "5f43611dbac053313cc17777797e299724004da8269f0dcb15bac4d18eeb3bb4"
+    },
+    {
+      "timestamp_epoch": 1793089582.5166786,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089582.5166786,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089582.519113,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089583.5174377,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089583.5174377,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089584.519834,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "24bd60011162ce85bf20005427cc8d75e87d156c987d3127e27cedaf65f84802"
+    },
+    {
+      "timestamp_epoch": 1793089584.519834,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "24bd60011162ce85bf20005427cc8d75e87d156c987d3127e27cedaf65f84802"
+    },
+    {
+      "timestamp_epoch": 1793089584.519834,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089584.519834,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57888,
+      "dst_port": 8202,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089584.5291898,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089585.520385,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089585.520385,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57889,
+      "dst_port": 8203,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089586.5217993,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089586.5217993,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57892,
+      "dst_port": 8204,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089587.52339,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "15686a68ac7bb470d28c20976964ca9af1419e9cf768a9535c049197ee2acd47"
+    },
+    {
+      "timestamp_epoch": 1793089587.524336,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "15686a68ac7bb470d28c20976964ca9af1419e9cf768a9535c049197ee2acd47"
+    },
+    {
+      "timestamp_epoch": 1793089587.524336,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089587.524919,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57886,
+      "dst_port": 8200,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089587.5294435,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 8000,
+      "dst_port": 8001,
+      "ip_packet_bytes": 155,
+      "payload_bytes": 127,
+      "payload_sha256": "b5bcee6397e62928466e064cd25c118094eb9f4da20f57236dc6bf7e2b254994"
+    },
+    {
+      "timestamp_epoch": 1793089587.553255,
+      "src_ip": "10.30.208.220",
+      "dst_ip": "10.30.208.200",
+      "protocol": 17,
+      "src_port": 58408,
+      "dst_port": 123,
+      "ip_packet_bytes": 76,
+      "payload_bytes": 48,
+      "payload_sha256": "3a6e5a349b91ae2f468eb9c8d12d580a71af9ba3e5b8d5cdbd35bdd85f12c602"
+    },
+    {
+      "timestamp_epoch": 1793089587.553255,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.208.220",
+      "protocol": 1,
+      "src_port": null,
+      "dst_port": null,
+      "ip_packet_bytes": 104,
+      "payload_bytes": 0,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp_epoch": 1793089588.5249083,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089588.5249083,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 57887,
+      "dst_port": 8201,
+      "ip_packet_bytes": 180,
+      "payload_bytes": 152,
+      "payload_sha256": "cf106ab0380a89289732193d315fbc006b4afce818b3f9646b91276fbae0259f"
+    },
+    {
+      "timestamp_epoch": 1793089589.525437,
+      "src_ip": "10.30.208.200",
+      "dst_ip": "10.30.255.255",
+      "protocol": 17,
+      "src_port": 8001,
+      "dst_port": 8000,
+      "ip_packet_bytes": 86,
+      "payload_bytes": 58,
+      "payload_sha256": "aec4a865e9ea51a4a0585863daf7de289a37f02c5a50ed09c482d009f030b843"
+    }
+  ],
+  "discovery_and_announcement_payload_samples": [
+    {
+      "hex": "536d6172544553544578706c6f7265723b706f72743d303b6e616d653d4445534b544f502d514947534747313b7365727665723d3a303b76657273696f6e3d343b747970653d6578706c6f7265723b62726f77736572747970653d3b636f6d6d747970653d636f7262613b6275696c643d323032322e312e322e39360a3b74696d653d323032362d31302d32372031363a30323a30363b00",
+      "text": "SmarTESTExplorer;port=0;name=DESKTOP-QIGSGG1;server=:0;version=4;type=explorer;browsertype=;commtype=corba;build=2022.1.2.96\n;time=2026-10-27 16:02:06;\u0000",
+      "bytes": 152
+    },
+    {
+      "hex": "536d6172544553544578706c6f7265723b706f72743d393030303b747970653d525446453b636f6d6d747970653d7265616c74696d6566726f6e74656e643b4e414d453d525446453b56455253494f4e3d313b4857545950453d536d617254455354527466653b535756455253494f4e3d76323032322e312e322d6239363b",
+      "text": "SmarTESTExplorer;port=9000;type=RTFE;commtype=realtimefrontend;NAME=RTFE;VERSION=1;HWTYPE=SmarTESTRtfe;SWVERSION=v2022.1.2-b96;",
+      "bytes": 127
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a31343b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:14;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a31373b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:17;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a31393b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:19;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a32323b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:22;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a32343b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:24;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a32373b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:27;port=8200;\u0000",
+      "bytes": 58
+    },
+    {
+      "hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031363a32363a32393b706f72743d383230303b00",
+      "text": "ping SmarTESTExplorer;time=2026/10/27 16:26:29;port=8200;\u0000",
+      "bytes": 58
+    }
+  ]
+}

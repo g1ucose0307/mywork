@@ -1,0 +1,35 @@
+[
+  {
+    "pcap": "D:\\DE-evidence\\P2-NATIVE-SESSION-20261028-162337\\original_native_session.pcap",
+    "sha256": "ab415c9b417034c1dfd57ad5a982574314620850f157ce38b6ae3e8c81695050",
+    "matches": [
+      {
+        "at": "2026-10-28T16:25:47.600877+08:00",
+        "src": "10.30.208.220",
+        "sport": 49484,
+        "dst": "10.30.208.200",
+        "dport": 8501,
+        "length": 85,
+        "message_offset": 36,
+        "payload_sha256": "dd136f79493b961bcb2dc6f9dad1341727d3e298f0d7c2a8b5b5f2e832bc5960",
+        "header_hex": "000000010000000200000049"
+      },
+      {
+        "at": "2026-10-28T16:25:48.329967+08:00",
+        "src": "10.30.208.220",
+        "sport": 49484,
+        "dst": "10.30.208.200",
+        "dport": 8501,
+        "length": 415,
+        "message_offset": 36,
+        "payload_sha256": "8b3e38339900ccb6fb85e91ade2e88345739c920aea436ea303eb4f37654835d",
+        "header_hex": "000000990000000200030193"
+      }
+    ]
+  },
+  {
+    "pcap": "C:\\Users\\yyy\\orca\\workspaces\\DE\\开发详细方案\\tmp\\p2-rtfe-followup-20261028\\original_native_session.pcap",
+    "sha256": "b9937a52990560692aea423343269a9a63eeb4252a00c409b4b20bb52ae01b0b",
+    "matches": []
+  }
+]

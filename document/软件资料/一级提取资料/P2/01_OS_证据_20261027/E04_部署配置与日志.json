@@ -1,0 +1,341 @@
+{
+  "evidence_id": "P2-OS-E04-20261027",
+  "collected_at": "2026-10-27T10:58:43.0048653+08:00",
+  "collector_bits": 64,
+  "share_access_text": "Name              : SmarTESTDB\r\nAccountName       : Everyone\r\nAccessControlType : Allow\r\nAccessRight       : Full\r\n\r\nName              : FcsTests\r\nAccountName       : Everyone\r\nAccessControlType : Allow\r\nAccessRight       : Full",
+  "database_acl": {
+    "Owner": "BUILTIN\\Administrators",
+    "AccessToString": "Everyone Allow  FullControl\nEveryone Allow  FullControl\nNT SERVICE\\TrustedInstaller Allow  FullControl\nNT SERVICE\\TrustedInstaller Allow  268435456\nNT AUTHORITY\\SYSTEM Allow  FullControl\nNT AUTHORITY\\SYSTEM Allow  268435456\nBUILTIN\\Administrators Allow  FullControl\nBUILTIN\\Administrators Allow  268435456\nBUILTIN\\Users Allow  ReadAndExecute, Synchronize\nBUILTIN\\Users Allow  -1610612736\nCREATOR OWNER Allow  268435456\nAPPLICATION PACKAGE AUTHORITY\\ALL APPLICATION PACKAGES Allow  ReadAndExecute, Synchronize\nAPPLICATION PACKAGE AUTHORITY\\ALL APPLICATION PACKAGES Allow  -1610612736\nAPPLICATION PACKAGE AUTHORITY\\所有受限制的应用程序包 Allow  ReadAndExecute, Synchronize\nAPPLICATION PACKAGE AUTHORITY\\所有受限制的应用程序包 Allow  -1610612736"
+  },
+  "dhcp_config": "[SETTINGS]\nBaseDir=\"C:\\ProgramData\\Moog\\AeroTEST\\Bootmodules\"\nIPPOOL_1=192.168.123.1-199\nIPBIND_1=192.168.123.200\nIPPOOL_2=10.30.208.220-221\nIPBIND_2=10.30.208.200\nAssociateBindsToPools=1\nConfigureUnknownClients=1\nIgnoreUnknownClients=0\nSERVICENAME=SmarTEST DHCP Server          ; Default: DHCP Server\nSERVICEDISPLAYNAME=SmarTEST DHCP Server   ; Default: DHCP Server\nTrace=1\nTraceFile=C:\\ProgramData\\Moog\\AeroTEST\\dhcpserver\\dhcptrc.txt\nDeleteOnRelease=0\nExpiredLeaseTimeout=3600\nInstallAsService=7\nDatabase=C:\\ProgramData\\Moog\\AeroTEST\\dhcpserver\\clients.ini\nPORT_80=5000\n\n[GENERAL]\nLEASETIME=infinite\nNODETYPE=8\n\n[GENERAL_1]\nSUBNETMASK=255.255.255.0\nBOOTFILE=SMC-M4\\pxelinux.0\nNEXTSERVER=$(IPBIND_1)\n\n[GENERAL_2]\nSUBNETMASK=255.255.0.0\nBOOTFILE=RTFE\\pxelinux.0\nNEXTSERVER=$(IPBIND_2)\nOPTION_28=10.30.255.255                 ;  broadcast address\nOPTION_42=10.30.145.2, 10.30.208.200    ;  gps grandmaster clock / PC-0\n\n[DNS-SETTINGS]\nEnableDNS=0\n\n[TFTP-SETTINGS]\nEnableTFTP=1\nROOT=$(BaseDir)\nWritePermission=1\nTransferWindow=1\n\n[HTTP-SETTINGS]\nEnableHTTP=1\nROOT=C:\\ProgramData\\Moog\\AeroTEST\\dhcpserver\\wwwroot\n\n\n",
+  "tftp_config": "[DHCP]\nLease_NumLeases=0\n[TFTPD32]\nBaseDirectory=C:\\ProgramData\\Moog\\AeroTEST\\Bootmodules\nTftpPort=69\nHide=0\nWinSize=0\nNegociate=1\nPXECompatibility=0\nDirText=0\nShowProgressBar=1\nTimeout=3\nMaxRetransmit=6\nSecurityLevel=1\nUnixStrings=1\nBeep=0\nVirtualRoot=0\nMD5=0\nLocalIP=\nServices=1\nTftpLogFile=\nSaveSyslogFile=\nPipeSyslogMsg=0\nLowestUDPPort=0\nHighestUDPPort=0\nMulticastPort=0\nMulticastAddress=\nPersistantLeases=1\nDHCP Ping=1\nDHCP LocalIP=\nMax Simultaneous Transfers=100\nUseEventLog=0\nConsole Password=[REDACTED]\nSupport for port Option=0\nUseEventLog=0\nKeep transfer Gui=5\nIgnore ack for last TFTP packet=0\nEnable IPv6=0\nUnicastBOOTP=0\nDHCP Double Answer=0\r\n",
+  "service_and_gui_logs": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-19_10.14.46.log",
+      "modified_utc": "2026-10-19T02:14:46.2709448Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 192.168.1.112 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 10.30.208.200 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "Adapter3 : 100.100.10.122 [6C-1F-F7-F0-CC-22] 192.168.1.255 192.168.1.112 255.255.255.0",
+        "DdeUpdateRate : 1"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_19.50.28.log",
+      "modified_utc": "2026-10-07T11:50:28.6672544Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 10.30.208.200 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 100.100.10.122 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "DdeUpdateRate : 1"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_19.48.27.log",
+      "modified_utc": "2026-10-07T11:48:27.5775504Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 192.168.1.112 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 10.30.208.200 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "Adapter3 : 100.100.10.122 [6C-1F-F7-F0-CC-22] 192.168.1.255 192.168.1.112 255.255.255.0",
+        "DdeUpdateRate : 1"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_11.43.24.log",
+      "modified_utc": "2026-10-07T03:43:24.6892715Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 10.30.208.200 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 100.100.10.122 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "DdeUpdateRate : 1"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\SmartBAR_2026-10-07_11.41.50.log",
+      "modified_utc": "2026-10-07T03:41:50.6474931Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 192.168.1.112 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 10.30.208.200 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "Adapter3 : 100.100.10.122 [6C-1F-F7-F0-CC-22] 192.168.1.255 192.168.1.112 255.255.255.0",
+        "DdeUpdateRate : 1"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Logs\\TestExplorer_2026-10-07_11.38.37.log",
+      "modified_utc": "2026-10-07T03:38:37.5460286Z",
+      "lines": [
+        "ApplicationDDEName : FcsExplorerDDE",
+        "ApplicationDDETopicName : Data",
+        "InterfaceVersion : 4",
+        "WebView2Version : ",
+        "FileVersion : v2022.1.2-b96",
+        "ProductVersion : v2022.1.2-b96",
+        "MscVersion : 1933",
+        "MfcVersion : E00",
+        "UsedAdapter : Any",
+        "Adapter1 : 10.30.208.200 [9C-47-82-4F-4B-7C] 10.30.255.255 10.30.208.200 255.255.0.0",
+        "Adapter2 : 100.100.10.122 [00-00-00-00-00-00] 100.100.10.122 100.100.10.122 255.255.255.255",
+        "DdeUpdateRate : 1"
+      ]
+    }
+  ],
+  "office_and_web_assets": [
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\RTFE Ringbuffer Analyzer\\RTFE Ringbuffer Analyser - 1.6.3.xlsm",
+      "Length": 113243
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\RTFE Ringbuffer Analyzer\\RTFE Ringbuffer Analyser.xlsm",
+      "Length": 113243
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\Control Group.Control Channel.fcsop",
+      "Length": 9953
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\default.fcsop",
+      "Length": 7974
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmarTEST.Dynamic test.fcsop",
+      "Length": 10833
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmarTEST.Endurance test.fcsop",
+      "Length": 10749
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmarTEST.Static test.fcsop",
+      "Length": 11422
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\Control Group.Control Channel.fcsop",
+      "Length": 6805
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\SmarTEST.Dynamic test.fcsop",
+      "Length": 3973
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\SmarTEST.Endurance test.fcsop",
+      "Length": 3973
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\SmarTEST.Static test.fcsop",
+      "Length": 3973
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\Tuning\\Force\\Control Group.Control Channel.fcsop",
+      "Length": 7050
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\DefaultOperatorWindows\\SmartBAR\\Tuning\\Position\\Control Group.Control Channel.fcsop",
+      "Length": 7059
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\Hardware Controller.chm",
+      "Length": 35032
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\SmartBAR.chm",
+      "Length": 81342
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\smartest host.chm",
+      "Length": 439288
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\SmarTEST Rtfe.chm",
+      "Length": 357324
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\SmarTEST.chm",
+      "Length": 319060
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\TestExplorer.chm",
+      "Length": 323527
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\Help\\TestManager.chm",
+      "Length": 315924
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.fcsop",
+      "Length": 8018
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.GraphicsComponents.fcsop",
+      "Length": 8018
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.Hardware.fcsop",
+      "Length": 8200
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.Hardware.SIMULATEDFRONTEND Systems.DESKTOP-QIGSGG1.DiskStorageSystem.fcsop",
+      "Length": 8018
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.Hardware.SIMULATEDFRONTEND Systems.DESKTOP-QIGSGG1.Sessions.Session_2.fcsop",
+      "Length": 8018
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\OperatorWindows\\SmarTEST.TestRigs.fcsop",
+      "Length": 8018
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\BooleanValueComponent.html",
+      "Length": 9276
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\cActuator.html",
+      "Length": 9864
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\DialComponent.html",
+      "Length": 10040
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\DialWithLabelsComponent.html",
+      "Length": 12518
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\DigitalCounter.html",
+      "Length": 7511
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\FLoop.html",
+      "Length": 30842
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\HorizontalSliderComponent.html",
+      "Length": 17200
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\IndicatorCircle_5.html",
+      "Length": 13065
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\Moog logo.html",
+      "Length": 2529
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ProgressBar.html",
+      "Length": 11677
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ToggleSwitch.html",
+      "Length": 6512
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ToggleSwitch_green.html",
+      "Length": 6517
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ToggleSwitch_red.html",
+      "Length": 6507
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\TriggerLight.html",
+      "Length": 5277
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ValueComponent.html",
+      "Length": 5424
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\ValueWithLimitsComponent.html",
+      "Length": 13626
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\SynopticComponents\\VerticalSliderComponent.html",
+      "Length": 17068
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TFtpdeamon\\tftpd32.chm",
+      "Length": 337332
+    }
+  ],
+  "webview_processes": [
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 6804,
+      "ParentProcessId": 6284,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 9700,
+      "ParentProcessId": 6804,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 9736,
+      "ParentProcessId": 6804,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 8880,
+      "ParentProcessId": 6804,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 4692,
+      "ParentProcessId": 6804,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 2248,
+      "ParentProcessId": 6804,
+      "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\155.0.4283.62\\msedgewebview2.exe"
+    }
+  ]
+}

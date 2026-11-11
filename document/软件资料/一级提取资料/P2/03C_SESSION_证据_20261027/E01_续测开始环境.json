@@ -1,0 +1,278 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E01-20261027",
+  "host": "DESKTOP-QIGSGG1",
+  "rc": 0,
+  "state": {
+    "at": "2026-10-27T16:33:52.2275813+08:00",
+    "adapters": [
+      {
+        "Name": "WLAN 2",
+        "InterfaceDescription": "Ugreen USB WiFi",
+        "InterfaceIndex": 15,
+        "Status": "Disconnected",
+        "LinkSpeed": "172 Mbps",
+        "MacAddress": "6C-1F-F7-F0-CC-22"
+      },
+      {
+        "Name": "以太网",
+        "InterfaceDescription": "Realtek PCIe GbE Family Controller",
+        "InterfaceIndex": 6,
+        "Status": "Up",
+        "LinkSpeed": "1 Gbps",
+        "MacAddress": "9C-47-82-4F-4B-7C"
+      },
+      {
+        "Name": "Tailscale",
+        "InterfaceDescription": "Tailscale Tunnel",
+        "InterfaceIndex": 5,
+        "Status": "Up",
+        "LinkSpeed": "100 Gbps",
+        "MacAddress": ""
+      },
+      {
+        "Name": "以太网 2",
+        "InterfaceDescription": "Realtek Gaming 2.5GbE Family Controller",
+        "InterfaceIndex": 4,
+        "Status": "Up",
+        "LinkSpeed": "1 Gbps",
+        "MacAddress": "D8-43-AE-BC-26-79"
+      }
+    ],
+    "addresses": [
+      {
+        "InterfaceAlias": "本地连接* 10",
+        "InterfaceIndex": 20,
+        "IPAddress": "169.254.227.122",
+        "PrefixLength": 16
+      },
+      {
+        "InterfaceAlias": "本地连接* 9",
+        "InterfaceIndex": 12,
+        "IPAddress": "169.254.215.240",
+        "PrefixLength": 16
+      },
+      {
+        "InterfaceAlias": "以太网 2",
+        "InterfaceIndex": 4,
+        "IPAddress": "10.30.208.200",
+        "PrefixLength": 16
+      },
+      {
+        "InterfaceAlias": "WLAN 2",
+        "InterfaceIndex": 15,
+        "IPAddress": "192.168.1.112",
+        "PrefixLength": 24
+      },
+      {
+        "InterfaceAlias": "以太网",
+        "InterfaceIndex": 6,
+        "IPAddress": "10.13.27.63",
+        "PrefixLength": 20
+      },
+      {
+        "InterfaceAlias": "Tailscale",
+        "InterfaceIndex": 5,
+        "IPAddress": "100.100.10.122",
+        "PrefixLength": 32
+      },
+      {
+        "InterfaceAlias": "Loopback Pseudo-Interface 1",
+        "InterfaceIndex": 1,
+        "IPAddress": "127.0.0.1",
+        "PrefixLength": 8
+      }
+    ],
+    "routes": [
+      {
+        "DestinationPrefix": "255.255.255.255/32",
+        "NextHop": "0.0.0.0",
+        "RouteMetric": 256
+      },
+      {
+        "DestinationPrefix": "224.0.0.0/4",
+        "NextHop": "0.0.0.0",
+        "RouteMetric": 256
+      },
+      {
+        "DestinationPrefix": "10.13.31.255/32",
+        "NextHop": "0.0.0.0",
+        "RouteMetric": 256
+      },
+      {
+        "DestinationPrefix": "10.13.27.63/32",
+        "NextHop": "0.0.0.0",
+        "RouteMetric": 256
+      },
+      {
+        "DestinationPrefix": "10.13.16.0/20",
+        "NextHop": "0.0.0.0",
+        "RouteMetric": 256
+      },
+      {
+        "DestinationPrefix": "0.0.0.0/0",
+        "NextHop": "10.13.16.1",
+        "RouteMetric": 0
+      }
+    ],
+    "neighbors": [
+      {
+        "IPAddress": "255.255.255.255",
+        "LinkLayerAddress": "FF-FF-FF-FF-FF-FF",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.255.255.253",
+        "LinkLayerAddress": "01-00-5E-7F-FF-FD",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.255.255.250",
+        "LinkLayerAddress": "01-00-5E-7F-FF-FA",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.238.237.236",
+        "LinkLayerAddress": "01-00-5E-6E-ED-EC",
+        "State": 6
+      },
+      {
+        "IPAddress": "239.192.152.143",
+        "LinkLayerAddress": "01-00-5E-40-98-8F",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.1.60",
+        "LinkLayerAddress": "01-00-5E-00-01-3C",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.252",
+        "LinkLayerAddress": "01-00-5E-00-00-FC",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.251",
+        "LinkLayerAddress": "01-00-5E-00-00-FB",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.167",
+        "LinkLayerAddress": "01-00-5E-00-00-A7",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.22",
+        "LinkLayerAddress": "01-00-5E-00-00-16",
+        "State": 6
+      },
+      {
+        "IPAddress": "224.0.0.2",
+        "LinkLayerAddress": "01-00-5E-00-00-02",
+        "State": 6
+      },
+      {
+        "IPAddress": "169.254.255.255",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.208.221",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.208.220",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.30.145.2",
+        "LinkLayerAddress": "00-00-00-00-00-00",
+        "State": 0
+      },
+      {
+        "IPAddress": "10.13.31.255",
+        "LinkLayerAddress": "FF-FF-FF-FF-FF-FF",
+        "State": 6
+      },
+      {
+        "IPAddress": "10.13.16.1",
+        "LinkLayerAddress": "18-C0-09-8B-54-01",
+        "State": 5
+      }
+    ],
+    "processes": [
+      {
+        "Name": "dhcpsrv.exe",
+        "ProcessId": 4416,
+        "SessionId": 0,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\DhcpServer\\dhcpsrv.exe"
+      },
+      {
+        "Name": "tftpd64_svc.exe",
+        "ProcessId": 4440,
+        "SessionId": 0,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TFtpdeamon\\tftpd64_svc.exe"
+      },
+      {
+        "Name": "SmarTESTBackupServer.exe",
+        "ProcessId": 4456,
+        "SessionId": 0,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTBackupServer.exe"
+      },
+      {
+        "Name": "SmarTESTDiaryServer.exe",
+        "ProcessId": 4468,
+        "SessionId": 0,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTDiaryServer.exe"
+      },
+      {
+        "Name": "SmarTESTDataServer.exe",
+        "ProcessId": 4500,
+        "SessionId": 0,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Server\\SmarTESTDataServer.exe"
+      },
+      {
+        "Name": "TestExplorer.exe",
+        "ProcessId": 16616,
+        "SessionId": 1,
+        "ExecutablePath": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TestExplorer\\TestExplorer.exe"
+      }
+    ],
+    "sessions": " 会话名            用户名                   ID  状态    类型        设备 \r\n>services                                    0  断开                        \r\n console           Administrator             1  运行中                      \r\n"
+  },
+  "dhcp_files": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\DhcpServer\\dhcpsrv.ini",
+      "length": 1113,
+      "network_lines": [
+        "IPPOOL_1=192.168.123.1-199",
+        "IPBIND_1=192.168.123.200",
+        "IPPOOL_2=10.30.208.220-221",
+        "IPBIND_2=10.30.208.200",
+        "DeleteOnRelease=0",
+        "BOOTFILE=RTFE\\pxelinux.0",
+        "OPTION_28=10.30.255.255                 ;  broadcast address",
+        "OPTION_42=10.30.145.2, 10.30.208.200    ;  gps grandmaster clock / PC-0"
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\DhcpServer\\readme.txt",
+      "length": 5575,
+      "network_lines": [
+        "exception list of the windows firewall. Please hit the configure button and ",
+        "Please visit my web site regularily to check for updates and any further reading."
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TFtpdeamon\\license-tftpd32_SE.txt",
+      "length": 151,
+      "network_lines": []
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\TFtpdeamon\\tftpd32.ini",
+      "length": 653,
+      "network_lines": []
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "evidence_id": "P2-DB-E02-20261027",
+  "at": "2026-10-27T11:18:18.510036+08:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "observer_sqlite_version": "3.49.1",
+  "method": "SQLite URI mode=ro; query_only=ON; online backup to memory; serialize memory; no on-disk backup on test machine",
+  "scope": "Per-database snapshot only; not a transaction across MDB, SQLite and resources",
+  "databases": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "a83a8c4f76f4baa24dbe004f78520158a43a27746e164f28d7c0994928fd5e59",
+      "source_mtime_ns_before": 1675168484000000000,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "f7eb64ed4c7372703c739b555404ba58a26822864bac7c0ff9005fd6dfd346a7",
+      "snapshot_length": 160768,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "a83a8c4f76f4baa24dbe004f78520158a43a27746e164f28d7c0994928fd5e59",
+      "source_mtime_ns_after": 1675168484000000000,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "a76e8288e6c45c3ecce8f9daf4feb6886f5ddd5e6d161077e084e0959ff7ba9d",
+      "source_mtime_ns_before": 1675168484000000000,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "7b8890102f4234dde4d953afeca4878cd464cc294d122e4885aafff04ab0e8f2",
+      "snapshot_length": 163840,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "a76e8288e6c45c3ecce8f9daf4feb6886f5ddd5e6d161077e084e0959ff7ba9d",
+      "source_mtime_ns_after": 1675168484000000000,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "55061829634f0c317341fc8946c1f1c5b60a49599a2ad91e0eb00578f0a0adae",
+      "source_mtime_ns_before": 1675168484000000000,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "4aa5c0c657980aff65a6ffd76d951f2aef4aa983cb9b16c419c934220a1495d1",
+      "snapshot_length": 163840,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "55061829634f0c317341fc8946c1f1c5b60a49599a2ad91e0eb00578f0a0adae",
+      "source_mtime_ns_after": 1675168484000000000,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "ccaf0c1952ad46fe560ceff7709e0c29170b4f03a4134fa3b12ab3259736aa46",
+      "source_mtime_ns_before": 1783995264351615400,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "0265ffd09d6b26c443f04aea7bcdd20bb24993b92e60f33a764e5a7355a37473",
+      "snapshot_length": 183296,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "ccaf0c1952ad46fe560ceff7709e0c29170b4f03a4134fa3b12ab3259736aa46",
+      "source_mtime_ns_after": 1783995264351615400,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "0f920c61cda3ad8df785b4c95cc711c3f69bd2ce038c57219d58ecd60912e003",
+      "source_mtime_ns_before": 1784606229907180500,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "a4f33af2e92508706af7261114ad5a0aafae2c98cafd01771fc0301470323c50",
+      "snapshot_length": 193536,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "0f920c61cda3ad8df785b4c95cc711c3f69bd2ce038c57219d58ecd60912e003",
+      "source_mtime_ns_after": 1784606229907180500,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\test.db",
+      "sidecars_before": [],
+      "source_sha256_before": "437f2481849751a065866a63c3a5fbccf56618a3cae94789ff6c8a69d01c3c68",
+      "source_mtime_ns_before": 1790234342070632400,
+      "connection_query_only": 1,
+      "observed_journal_mode": "delete",
+      "user_version": 0,
+      "application_id": 0,
+      "snapshot_sha256": "298c797ec99a9088f03df7e395202be909f59ce785b588c80b67082c714913b3",
+      "snapshot_length": 164864,
+      "integrity_on_snapshot": [
+        [
+          "ok"
+        ]
+      ],
+      "source_sha256_after": "437f2481849751a065866a63c3a5fbccf56618a3cae94789ff6c8a69d01c3c68",
+      "source_mtime_ns_after": 1790234342070632400,
+      "source_bytes_stable_during_capture": true,
+      "sidecars_after": []
+    }
+  ],
+  "resources": [
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\project.adm",
+      "length": 71,
+      "sha256": "9bde6e9d5c8dfe05472f1e2eec2e75fe8e8677eec29f7daee2fba865543d587a",
+      "ascii_text": "RUN_MODE                                                  :          0\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Dynamic\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\project.adm",
+      "length": 71,
+      "sha256": "3ceafff3c6ac0eb6fe1e90823ad818d35fbff9b93baded0fcbd3b9907ada0a39",
+      "ascii_text": "RUN_MODE                                                  :          2\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Endurance\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\project.adm",
+      "length": 71,
+      "sha256": "552aafa2e95d195b42ec6edd13537afd4bf2aad579b2fb1764dcf743dac8e71d",
+      "ascii_text": "RUN_MODE                                                  :          1\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Moog\\AeroTEST\\SmarTEST Host\\TestTemplates\\Static\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\project.adm",
+      "length": 71,
+      "sha256": "9bde6e9d5c8dfe05472f1e2eec2e75fe8e8677eec29f7daee2fba865543d587a",
+      "ascii_text": "RUN_MODE                                                  :          0\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\project.adm",
+      "length": 71,
+      "sha256": "9bde6e9d5c8dfe05472f1e2eec2e75fe8e8677eec29f7daee2fba865543d587a",
+      "ascii_text": "RUN_MODE                                                  :          0\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_2\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\host_script.adm",
+      "length": 496,
+      "sha256": "c539d488f5b5554bb94a4c6284d7f4862ad29a97d6d0caaa6165b038c51f7d9e",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :HostScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Host Script Files                                                 \nSECURITY LEVEL                                            :LOW\n\n- HOST SCRIPT ADMINISTRATION\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\project.adm",
+      "length": 71,
+      "sha256": "9bde6e9d5c8dfe05472f1e2eec2e75fe8e8677eec29f7daee2fba865543d587a",
+      "ascii_text": "RUN_MODE                                                  :          0\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\rtfe_script.adm",
+      "length": 1003,
+      "sha256": "787fb4cd28c49663640ef0b4cfcf1baaf8c95ee505c3aecf054aee8e2b8735c7",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RTFEScriptFiles                         \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of RTFE Scripts                                                      \nSECURITY LEVEL                                            :LOW\n\n- RTFE SCRIPT ADMINISTRATION\nFCS_controller_script                                                              Activates when controller limit is exceeded                                       LOW\nFCS_emergency_script                                                               Activates when network connection is lost                                         LOW\nFCS_pacing_script                                                                  Activates when pacing time-out limit is exceeded                                  LOW\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\rtfe_scripts\\FCS_controller_script",
+      "length": 103,
+      "sha256": "7d664637c14218c67cffe712dc6a0153d9041e366b19a249ef6c67d647d26dc5",
+      "ascii_text": "--This script defines the actions when the controller script limit is exceeeded.\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\rtfe_scripts\\FCS_emergency_script",
+      "length": 136,
+      "sha256": "2285acc44da76a4c08db6715b99819ca581bf1cbfaa7b92fd7e765d151146c23",
+      "ascii_text": "--This script defines the actions when the RTFE detects an unrecoverable error like a timed-out hostcommunication\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\rtfe_scripts\\FCS_pacing_script",
+      "length": 99,
+      "sha256": "ac71f6bc6b4201033e0ee94d94c604740a97af5d8cf0886ab3f553e6ceecf743",
+      "ascii_text": "--This script defines the actions when the pacing timeout has been activated\n\ngoto_rest_condition;\n"
+    },
+    {
+      "path": "C:\\FcsTests\\NewTest_3\\rwf.adm",
+      "length": 488,
+      "sha256": "a4aca3e66ac8c5d45d86b61c9ddba2a8b10ab6c1a873d45a2bc97c69f2747d55",
+      "ascii_text": "REVISION NUMBER                                           :V70\nFOLDER NAME                                               :RandomWaveformFiles                     \nFOLDER OWNER                                              :                                        \nFOLDER COMMENT                                            :Collection of Random Waveform Files                                             \nSECURITY LEVEL                                            :LOW\n\n- RWF ADMINISTRATION\n"
+    }
+  ],
+  "history_metadata": [
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\before_hash.txt",
+      "length": 87,
+      "modified": "2026-10-07T02:53:14.693318+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_cleanup.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:35:42.176631+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_close.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:37:25.182200+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_D1.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:11:01.254797+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_D1b.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:24:59.989363+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_DUP.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:30:11.048942+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_L.txt.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:26:25.707819+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_L2.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:28:13.957853+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_static.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T11:45:03.395332+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_after_T1.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:22:57.287203+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_before_20261007.mdb",
+      "length": 477184,
+      "modified": "2026-09-24T07:16:58.129409+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_before_restart.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:37:25.182200+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_before_static.mdb",
+      "length": 477184,
+      "modified": "2026-09-24T07:16:58.129409+00:00"
+    },
+    {
+      "path": "C:\\DE_ui\\mdb_snapshot\\SmarTEST_now.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:11:01.254797+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\README.md",
+      "length": 1501,
+      "modified": "2026-10-07T03:46:18.850787+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\result.md",
+      "length": 11093,
+      "modified": "2026-10-07T03:46:19.102039+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\diff_summary.md",
+      "length": 3011,
+      "modified": "2026-10-07T03:46:19.351973+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_80char_fail_1.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:11:01.254797+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_80char_fail_2.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:24:59.989363+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_cjk_illegal.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:28:13.957853+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_cleanup_attempt.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:35:42.176631+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_close_flush.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:37:25.182200+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_duplicates.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:30:11.048942+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_first_success.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:22:57.287203+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_after_length_batch.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:26:25.707819+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_before_baseline.mdb",
+      "length": 477184,
+      "modified": "2026-09-24T07:16:58.129409+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\data_diff\\mdb_before_restart.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T03:37:25.182200+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e10_log.txt",
+      "length": 634,
+      "modified": "2026-10-07T03:35:43.176180+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e11_log.txt",
+      "length": 60,
+      "modified": "2026-10-07T03:37:29.174637+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e12_log.txt",
+      "length": 238,
+      "modified": "2026-10-07T03:39:02.321440+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e14_log.txt",
+      "length": 228,
+      "modified": "2026-10-07T03:43:49.567692+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e1b_log.txt",
+      "length": 159,
+      "modified": "2026-10-07T03:11:03.227094+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e4_log.txt",
+      "length": 87,
+      "modified": "2026-10-07T03:25:04.404257+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e6_log.txt",
+      "length": 1576,
+      "modified": "2026-10-07T03:28:16.167331+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e7_log.txt",
+      "length": 556,
+      "modified": "2026-10-07T03:30:15.489899+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e8_log.txt",
+      "length": 322,
+      "modified": "2026-10-07T03:32:33.340526+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-02-20261007-rig-create\\logs\\e9_log.txt",
+      "length": 543,
+      "modified": "2026-10-07T03:33:50.150758+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\data\\SmarTEST_after_static.mdb",
+      "length": 477184,
+      "modified": "2026-10-07T11:45:03.395332+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\data\\SmarTEST_before_static.mdb",
+      "length": 477184,
+      "modified": "2026-09-24T07:16:58.129409+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w10_log.txt",
+      "length": 93,
+      "modified": "2026-10-07T11:46:06.227250+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w12_log.txt",
+      "length": 106,
+      "modified": "2026-10-07T11:49:20.167329+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w13_log.txt",
+      "length": 290,
+      "modified": "2026-10-07T11:50:54.559916+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w7_log.txt",
+      "length": 141,
+      "modified": "2026-10-07T11:42:03.378288+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w8_log.txt",
+      "length": 355,
+      "modified": "2026-10-07T11:43:42.029184+00:00"
+    },
+    {
+      "path": "D:\\DE-evidence\\E-05-20261007-static-sample\\logs\\w9_log.txt",
+      "length": 444,
+      "modified": "2026-10-07T11:45:10.259792+00:00"
+    }
+  ]
+}

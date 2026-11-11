@@ -1,0 +1,336 @@
+{
+  "evidence_id": "P2-RTFE-LINK-E02-20261027",
+  "started_at": "2026-10-27T12:40:29.044881+08:00",
+  "host": "DESKTOP-QIGSGG1",
+  "method": "Targeted ICMP checks and vendor-format read-only UDP discovery, NOT original application UI execution. No session negotiation, download, startup, control command or device state mutation.",
+  "capture_before": [
+    {
+      "args": [
+        "pktmon",
+        "status"
+      ],
+      "rc": 0,
+      "stdout": "\r\n数据包监视器没有运行。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "list"
+      ],
+      "rc": 0,
+      "stdout": "数据包筛选器:\r\n    无\r\n",
+      "stderr": ""
+    }
+  ],
+  "commands": [
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "add",
+        "P2L_IP_0",
+        "-i",
+        "10.30.208.220"
+      ],
+      "rc": 0,
+      "stdout": "已添加筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "add",
+        "P2L_IP_1",
+        "-i",
+        "10.30.208.221"
+      ],
+      "rc": 0,
+      "stdout": "已添加筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "add",
+        "P2L_IP_2",
+        "-i",
+        "10.30.145.2"
+      ],
+      "rc": 0,
+      "stdout": "已添加筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "add",
+        "P2L_IP_3",
+        "-i",
+        "10.30.255.255"
+      ],
+      "rc": 0,
+      "stdout": "已添加筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "add",
+        "P2L_ARP",
+        "-d",
+        "ARP"
+      ],
+      "rc": 0,
+      "stdout": "已添加筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "start",
+        "--capture",
+        "--comp",
+        "13",
+        "--type",
+        "all",
+        "--pkt-size",
+        "0",
+        "--flags",
+        "0x012",
+        "--file-name",
+        "D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.etl",
+        "--file-size",
+        "16",
+        "--log-mode",
+        "circular"
+      ],
+      "rc": 0,
+      "stdout": "\r\n记录程序参数:\r\n    记录程序名称:        PktMon\r\n    日志模式:       循环\r\n    日志文件:           D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.etl\r\n    最大文件大小:      16 MB\r\n    已用内存:        640 MB\r\n\r\n收集的数据:\r\n    数据包计数器，数据包捕获\r\n\r\n捕获类型:\r\n    所有数据包\r\n\r\n监视的组件:\r\n    ID 驱动程序         名称                                 \r\n    -- ----         --                                 \r\n    13 rt640x64.sys Realtek PCIe GbE Family Controller \r\n\r\n数据包筛选器:\r\n     # 名称       EtherType IP 地址         \r\n     - --       --------- -----         \r\n     1 P2L_IP_0           10.30.208.220 \r\n     2 P2L_IP_1           10.30.208.221 \r\n     3 P2L_IP_2           10.30.145.2   \r\n     4 P2L_IP_3           10.30.255.255 \r\n     5 P2L_ARP  ARP                     \r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "stop"
+      ],
+      "rc": 0,
+      "stdout": "正在刷新日志...\r\n正在合并元数据...\r\n日志文件: D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.etl (无事件丢失)\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "etl2pcap",
+        "D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.etl",
+        "--out",
+        "D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.pcapng"
+      ],
+      "rc": 0,
+      "stdout": "正在处理...\r\n\r\n数据包总数:       0\r\n数据包丢弃计数:   0\r\n格式化数据包数:   0\r\n已设置格式的文件:      D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.pcapng\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "remove",
+        "P2L_IP_0"
+      ],
+      "rc": 0,
+      "stdout": "已删除所有筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "remove",
+        "P2L_IP_1"
+      ],
+      "rc": 0,
+      "stdout": "已删除所有筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "remove",
+        "P2L_IP_2"
+      ],
+      "rc": 0,
+      "stdout": "已删除所有筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "remove",
+        "P2L_IP_3"
+      ],
+      "rc": 0,
+      "stdout": "已删除所有筛选器。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "remove",
+        "P2L_ARP"
+      ],
+      "rc": 0,
+      "stdout": "已删除所有筛选器。\r\n",
+      "stderr": ""
+    }
+  ],
+  "icmp": [
+    {
+      "args": [
+        "ping",
+        "-n",
+        "2",
+        "-w",
+        "1000",
+        "-S",
+        "10.30.208.200",
+        "10.30.208.220"
+      ],
+      "rc": 0,
+      "stdout": "\r\n正在 Ping 10.30.208.220 从 10.30.208.200 具有 32 字节的数据:\r\n请求超时。\r\n来自 10.30.208.200 的回复: 无法访问目标主机。\r\n\r\n10.30.208.220 的 Ping 统计信息:\r\n    数据包: 已发送 = 2，已接收 = 1，丢失 = 1 (50% 丢失)，\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "ping",
+        "-n",
+        "2",
+        "-w",
+        "1000",
+        "-S",
+        "10.30.208.200",
+        "10.30.208.221"
+      ],
+      "rc": 0,
+      "stdout": "\r\n正在 Ping 10.30.208.221 从 10.30.208.200 具有 32 字节的数据:\r\n请求超时。\r\n来自 10.30.208.200 的回复: 无法访问目标主机。\r\n\r\n10.30.208.221 的 Ping 统计信息:\r\n    数据包: 已发送 = 2，已接收 = 1，丢失 = 1 (50% 丢失)，\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "ping",
+        "-n",
+        "2",
+        "-w",
+        "1000",
+        "-S",
+        "10.30.208.200",
+        "10.30.145.2"
+      ],
+      "rc": 0,
+      "stdout": "\r\n正在 Ping 10.30.145.2 从 10.30.208.200 具有 32 字节的数据:\r\n请求超时。\r\n来自 10.30.208.200 的回复: 无法访问目标主机。\r\n\r\n10.30.145.2 的 Ping 统计信息:\r\n    数据包: 已发送 = 2，已接收 = 1，丢失 = 1 (50% 丢失)，\r\n",
+      "stderr": ""
+    }
+  ],
+  "udp_discovery": [
+    {
+      "sent_at": "2026-10-27T12:40:31.957059+08:00",
+      "destination": [
+        "10.30.208.220",
+        8000
+      ],
+      "length": 58,
+      "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:40:31;port=57683;",
+      "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34303a33313b706f72743d35373638333b",
+      "sendto_return": 58
+    },
+    {
+      "sent_at": "2026-10-27T12:40:31.960553+08:00",
+      "destination": [
+        "10.30.208.221",
+        8000
+      ],
+      "length": 58,
+      "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:40:31;port=57683;",
+      "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34303a33313b706f72743d35373638333b",
+      "sendto_return": 58
+    },
+    {
+      "sent_at": "2026-10-27T12:40:31.960553+08:00",
+      "destination": [
+        "10.30.255.255",
+        8000
+      ],
+      "length": 58,
+      "payload_ascii": "ping SmarTESTExplorer;time=2026/10/27 12:40:31;port=57683;",
+      "payload_hex": "70696e6720536d6172544553544578706c6f7265723b74696d653d323032362f31302f32372031323a34303a33313b706f72743d35373638333b",
+      "sendto_return": 58
+    }
+  ],
+  "discovery_socket": {
+    "source_ip": "10.30.208.200",
+    "source_port": 57683,
+    "limit": "Original socket/source-port behavior is not reproduced; response may target original program instead. Capture is retained for cross-check."
+  },
+  "udp_responses": [],
+  "counters": {
+    "args": [
+      "pktmon",
+      "counters"
+    ],
+    "rc": 0,
+    "stdout": "\r\nRealtek PCIe GbE Family Controller\r\n ID 名称                         计数器      方向               数据包             字节 | 方向               数据包             字节 \r\n -- --                         ---      --               ---             -- | --               ---             -- \r\n 13 Realtek PCIe GbE Family... Upper    Rx                34          2,040 | Tx                40          4,510 \r\n\r\n",
+    "stderr": ""
+  },
+  "capture_after": [
+    {
+      "args": [
+        "pktmon",
+        "status"
+      ],
+      "rc": 0,
+      "stdout": "\r\n数据包监视器没有运行。\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "pktmon",
+        "filter",
+        "list"
+      ],
+      "rc": 0,
+      "stdout": "数据包筛选器:\r\n    无\r\n",
+      "stderr": ""
+    }
+  ],
+  "arp_after": {
+    "args": [
+      "arp",
+      "-a",
+      "-N",
+      "10.30.208.200"
+    ],
+    "rc": 0,
+    "stdout": "\r\n接口: 10.30.208.200 --- 0x6\r\n  Internet 地址         物理地址              类型\r\n  10.30.255.255         ff-ff-ff-ff-ff-ff     静态        \r\n  224.0.0.2             01-00-5e-00-00-02     静态        \r\n  224.0.0.22            01-00-5e-00-00-16     静态        \r\n  224.0.0.167           01-00-5e-00-00-a7     静态        \r\n  224.0.0.251           01-00-5e-00-00-fb     静态        \r\n  224.0.0.252           01-00-5e-00-00-fc     静态        \r\n  224.0.1.60            01-00-5e-00-01-3c     静态        \r\n  239.192.152.143       01-00-5e-40-98-8f     静态        \r\n  239.238.237.236       01-00-5e-6e-ed-ec     静态        \r\n  239.255.255.250       01-00-5e-7f-ff-fa     静态        \r\n  239.255.255.253       01-00-5e-7f-ff-fd     静态        \r\n  255.255.255.255       ff-ff-ff-ff-ff-ff     静态        \r\n",
+    "stderr": ""
+  },
+  "files": [
+    {
+      "path": "D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.etl",
+      "length": 11915,
+      "sha256": "c54dbed0da4e26ffc15d2bb919ffb7b02a885da141d53f341af497a30b6cc6f9"
+    },
+    {
+      "path": "D:\\DE-evidence\\P2-RTFE-LINK-20261027-124029\\targeted_discovery.pcapng",
+      "length": 176,
+      "sha256": "e45168f3f3704370b3c77f540f2be0e6c5f008b2c3d250b367f748b3e84bbc72"
+    }
+  ],
+  "ended_at": "2026-10-27T12:40:39.928405+08:00"
+}

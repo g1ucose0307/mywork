@@ -1,0 +1,33 @@
+{
+  "evidence_id": "P2-COMM-E08-20261027",
+  "pcapng_sha256": "e45168f3f3704370b3c77f540f2be0e6c5f008b2c3d250b367f748b3e84bbc72",
+  "blocks": [
+    {
+      "type": "0xa0d0d0a",
+      "length": 120
+    },
+    {
+      "type": "0x1",
+      "length": 20
+    },
+    {
+      "type": "0x5",
+      "length": 36
+    }
+  ],
+  "packet_blocks": 0,
+  "capture_scope": "Only original idle traffic on one NIC; specific known discovery/negotiation/DAQ ports; not all adapters or all dynamic ports",
+  "conclusion": "No matching packet captured in this observation window",
+  "limitations": [
+    "No RTFE was contacted or simulated",
+    "No UI action, discovery trigger, handshake or runtime command was invoked",
+    "A quiet capture does not prove no peer, no protocol, network failure or product incompatibility"
+  ],
+  "counter_caveat": {
+    "nic_counter_tx_packets": 72,
+    "nic_counter_tx_bytes": 11340,
+    "nic_counter_rx_packets": 0,
+    "exported_packet_records": 0,
+    "interpretation": "PktMon counters report NIC transmit activity while exported capture contains zero packet records. Counter/filter/component semantics and capture-path effectiveness are not resolved. This result is not proof of no matching wire traffic; require a known-positive capture and an independent capture point before protocol acceptance."
+  }
+}

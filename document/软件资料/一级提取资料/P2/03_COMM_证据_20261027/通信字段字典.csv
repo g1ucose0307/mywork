@@ -1,0 +1,13 @@
+﻿ID,Message_or_field,Offset_zero_based,Width_bytes,Encoding,Observed_value,Builder_buffer_bytes,Send_or_parser_length,Evidence_grade,Source,Limit
+NEG-01,negotiation kind1,0,1,ASCII,5,80,80,S,E07/E10,Other bytes 0x20 except decimal port at40; no copied NUL
+NEG-02,negotiation kind2,0,1,ASCII,6,80,80,S,E07/E10,All channel semantics and 8502 use unresolved
+NEG-03,kind1/2 port,40,variable,ASCII decimal,local allocated port,80,80,S,E07/E10,8500..8596 allocator is scoped observation; not fixed endpoint per role
+NEG-04,maintenance marker,0,11,ASCII,MAINTENANCE,80,40,S,E07/E10,Builder length is not transmitted length
+NEG-05,maintenance suffix,39,1,ASCII,0,80,40,S,E07/E10,Offsets11..38 are space; bytes40..79 not sent by identified callers
+FRAME-01,sequence candidate,0,4,network big endian,u32,n/a,12+payload or special branch,S+H,E07,"Initialization, matching key, wrap and session scope unresolved"
+FRAME-02,frame kind,4,4,network big endian,u32; 1 confirm candidate,n/a,parser consumes12 for kind1,S,E07,Not proof every ACK datagram is12B
+FRAME-03,unknown_u16_at_8,8,2,network big endian,unknown; 0/1 affect branch,n/a,n/a,S,E07,Do not assign flags/session/fragment meaning
+FRAME-04,declared_payload_length,10,2,network big endian,u16,n/a,normal branch12+length,S,E07,Confirm branch is special; not full payload/fragmentation maximum specification
+FRAME-05,opaque payload,12,declared or special,unknown,unknown serializer,n/a,unknown per message family,U,E07/H reports,No Start/Stop/Hold opcode assignment
+FRAME-06,historical response remainder,12,6 in reported18B response,unknown,unexplained,n/a,historical datagram18B,H/U,Historical report/E09,Current parser consumes12; do not discard remainder as assumed padding
+DAQ-01,historical DAQ port table,n/a,n/a,transport not explicit in inspected manual,5963..5967,n/a,n/a,M,E11,Five sessions historical maximum depends on RTFE key; current transport/authorization unverified

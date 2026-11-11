@@ -1,0 +1,83 @@
+{
+  "evidence_id": "P2-COMM-E14-20261027",
+  "baseline_exe_sha256": "785e1cf89213b59ffa6e892b6809be43557315c5b2dd50b51d215e6fdcddbdbf",
+  "static_toolchain": "Local Python 3.13 + pefile + Capstone x86 decoder; exact static bytes and selected branches, not symbolic recovery or native function execution",
+  "sources": [
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\一级提取资料\\P1\\软件分析.md",
+      "exists": true,
+      "length": 61827,
+      "sha256": "3168ba6c18a01b970957c2984e1f26e748a2695efcf964339a7464dcc5830df2"
+    },
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\一级提取资料\\P1\\通信文档.md",
+      "exists": true,
+      "length": 28236,
+      "sha256": "08497597afdfa8aa677b45d7119f1d4d1ea3bc4409596d3eeb7de678213574df"
+    },
+    {
+      "path": "C:\\Users\\yyy\\orca\\workspaces\\DE\\开发详细方案\\document\\软件资料\\一级提取资料\\通信文档.md",
+      "exists": true,
+      "length": 29083,
+      "sha256": "03f901fe402d1beb23804601e4aa21cc154aede2f00cf9717acf4e80f2da540b"
+    },
+    {
+      "path": "C:\\Users\\yyy\\orca\\workspaces\\DE\\开发详细方案\\document\\通信取证\\RTFE_communication_forensics_integrated_report.md",
+      "exists": true,
+      "length": 25290,
+      "sha256": "6d471148505fddd0af380566a9f0d6963da17ab0cb05f47c175b2246711745a9"
+    },
+    {
+      "path": "D:\\project\\DE\\document\\通信取证\\RTFE_communication_forensics_integrated_report.md",
+      "exists": true,
+      "length": 24697,
+      "sha256": "a926f38a083572eae6abd891e4a85b7d5911f9beb4a16b0710febe4d4235b78e"
+    },
+    {
+      "path": "C:\\Users\\yyy\\orca\\workspaces\\DE\\开发详细方案\\field\\01-scenarios\\D2-rtfe-communication.md",
+      "exists": true,
+      "length": 5673,
+      "sha256": "588c11243b8f5995041841cf4dfabc734859fbacf341464c292fb125dbe9d6e4"
+    }
+  ],
+  "manual_sources": [
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\原厂资料\\moog 手册\\Documentation\\NewFeatures2014.pdf",
+      "sha256": "ba1dbbcb441fb21aca4200454bce2ca0bf58a2a58b607ade16675a8f0a67aa08",
+      "pages_1based": [
+        2,
+        3
+      ]
+    },
+    {
+      "path": "D:\\project\\DE\\document\\软件资料\\原厂资料\\moog 手册\\Documentation\\ST-1999-00-04 TestExplorer User Manual (8).pdf",
+      "sha256": "1bedfc2481c58efafb495dc44d20757248765f67bdb58070a8ab3744133f7083",
+      "pages_1based": [
+        66
+      ]
+    }
+  ],
+  "reference_limit": "Prior 2023 observations are secondary; current 2022 binary is fingerprinted separately. Scope-limited searches did not recover historical PCAP/timeline originals. Current 30s capture contains zero packet records and cannot be the positive wire reference.",
+  "official_web_references": [
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/pktmon/pktmon",
+      "consulted_date": "2026-10-27",
+      "use": "Capture tool capability; installed help is authoritative for actual invocation"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-sendto",
+      "consulted_date": "2026-10-27",
+      "use": "sendto length is a byte count"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/winsock/using-so-reuseaddr-and-so-exclusiveaddruse",
+      "consulted_date": "2026-10-27",
+      "use": "Windows socket reuse differences; not verification of original socket flags"
+    },
+    {
+      "url": "https://doc.qt.io/qt-6/qudpsocket.html",
+      "consulted_date": "2026-10-27",
+      "use": "Optional cross-platform datagram API; not a library selection or protocol acceptance"
+    }
+  ]
+}
