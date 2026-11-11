@@ -39,9 +39,12 @@ testexplorer/TestExplorermoog.zip
 document/.qa_technical_solution/rendered/
 document/.qa_technical_solution/rendered2/
 document/output/
-document/present/*
-# 例外：技术协议是合同性文件，不可再生，必须入库
-!document/present/技术协议/
+# 交付区：只跟踪正文源（md）与交付件（docx）；示意图 PNG、zip、校核 json 不入库。
+# 必须先整体排除、再逐层放开目录，否则 git 不会进入被排除的目录（见 DDR-006）。
+document/present/**
+!document/present/**/
+!document/present/**/*.md
+!document/present/**/*.docx
 document/~生成物/
 
 # ---- 4. 临时工作目录 -------------------------------------------------------

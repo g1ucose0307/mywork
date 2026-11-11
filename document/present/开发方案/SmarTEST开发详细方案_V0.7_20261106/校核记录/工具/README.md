@@ -1,0 +1,3 @@
+# 复核工具
+
+使用Python 3运行verify_sql.py，仅在内存SQLite执行合成数据检查。PostgreSQL语法解析需当前Python环境安装pglast；未安装时脚本明确记录未执行，不把SQLite通过当作PostgreSQL通过。verify_capture.py接受原始PCAP路径作为第一个参数，并先核对固定SHA-256；原始抓包不在本包中。两个脚本会更新对应JSON校核记录，复核前可复制整个包以保留原始交付记录。脚本不连接RTFE，不访问或修改原版数据库。
