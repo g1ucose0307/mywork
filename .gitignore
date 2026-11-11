@@ -39,7 +39,9 @@ testexplorer/TestExplorermoog.zip
 document/.qa_technical_solution/rendered/
 document/.qa_technical_solution/rendered2/
 document/output/
-document/present/
+document/present/*
+# 例外：技术协议是合同性文件，不可再生，必须入库
+!document/present/技术协议/
 document/~生成物/
 
 # ---- 4. 临时工作目录 -------------------------------------------------------
