@@ -1,0 +1,8 @@
+Default Display
+label Display SmarTESTSMC
+  menu label SmarTESTSMC
+  menu default
+  kernel memdisk
+  INITRD SMC-H1.iso
+  append iso
+  

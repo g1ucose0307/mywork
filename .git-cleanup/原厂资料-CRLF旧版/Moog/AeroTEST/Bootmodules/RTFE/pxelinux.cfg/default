@@ -1,0 +1,27 @@
+default vesamenu.c32
+prompt 0
+timeout 1000
+
+menu background moog.png
+menu title Test Systems B.V. RTFE Linux boot CD.
+
+menu color border 0 #ffffffff #00000000
+menu color sel 7 #ff87212e #ff000000
+menu color title 0 #ff87212e #00000000
+menu color tabmsg 0 #ff87212e #00000000
+menu color unsel 0 #ff87212e #00000000
+menu color hotsel 0 #ff000000 #ffffffff 
+menu color hotkey 7 #ffffffff #ff000000
+
+MENU VSHIFT 6
+MENU MARGIN 6
+MENU ROWS 8
+MENU TABMSGROW 16
+MENU TIMEOUTROW 18
+
+label Display SmarTESTRTFE
+  menu label SmarTESTRTFE
+  menu default
+  kernel memdisk
+  INITRD RTFE.iso
+  append iso
