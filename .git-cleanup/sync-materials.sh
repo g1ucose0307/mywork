@@ -24,6 +24,13 @@ DIRS=(
   'document/present'
 )
 
+# 可选：只同步指定目录，例如
+#   bash sync-materials.sh document/present
+# 不传参数则同步全部。用于补同步单个目录时，不必重传几百 MB 的原厂资料。
+if [ $# -gt 0 ]; then
+  DIRS=("$@")
+fi
+
 echo '=== 0) 测试机可达性 ==='
 # 走 Tailscale（ssh lab-test 在 ~/.ssh/config 里指向 tailnet MagicDNS），任何网络可用
 if ! timeout 40 ssh -o BatchMode=yes -o ConnectTimeout=15 "$LAB" "hostname" 2>/dev/null | grep -qi 'DESKTOP-QIGSGG1'; then
