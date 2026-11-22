@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SmarTEST — UI-P01 Mock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell" id="app" data-layout="A" data-band="L">
+    <header class="titlebar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">S</span><span data-i18n="app.title">SmarTEST</span></div>
+      <div class="title-context" data-i18n="app.window">桌面交互演示</div>
+      <div class="title-flags"><span class="pill pill-mock" data-i18n="badge.mock">演示数据（Mock）</span><span class="pill pill-caution" data-i18n="badge.kylin">麒麟未验证</span></div>
+    </header>
+
+    <nav class="menubar" aria-label="主菜单">
+      <div class="menu-group" data-menu="component"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.component">Component</button><div class="menu-popover" role="menu"></div></div>
+      <div class="menu-group" data-menu="view"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.view">View</button><div class="menu-popover" role="menu"></div></div>
+      <div class="menu-group" data-menu="tools"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.tools">Tools</button><div class="menu-popover" role="menu"></div></div>
+      <div class="menu-group" data-menu="window"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.window">Window</button><div class="menu-popover" role="menu"></div></div>
+      <div class="menu-group" data-menu="network"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.network">Network</button><div class="menu-popover" role="menu"></div></div>
+      <div class="menu-group" data-menu="help"><button class="menu-trigger" type="button" aria-expanded="false" data-i18n="menu.help">Help</button><div class="menu-popover" role="menu"></div></div>
+      <span class="menubar-spacer"></span>
+      <button class="menu-language" id="locale-toggle" type="button" aria-label="切换语言" data-i18n-aria="locale.toggle">EN</button>
+    </nav>
+
+    <section class="toolbar" aria-label="工具栏">
+      <div class="toolbar-actions">
+        <button class="tool-button" data-menu-action="properties" type="button"><span class="tool-glyph" aria-hidden="true">▤</span><span data-i18n="action.properties">属性</span></button>
+        <button class="tool-button" data-menu-action="import" type="button"><span class="tool-glyph" aria-hidden="true">⇧</span><span data-i18n="action.import">导入</span></button>
+        <button class="tool-button" data-menu-action="export" type="button"><span class="tool-glyph" aria-hidden="true">⇩</span><span data-i18n="action.export">导出</span></button>
+      </div>
+      <div class="toolbar-divider" aria-hidden="true"></div>
+      <div class="danger-actions">
+        <button class="danger-button" aria-disabled="true" data-reason="reason.noDevice" type="button" data-i18n-title="reason.noDevice" title="演示未连接设备，不能执行。"><span data-i18n="action.stop">Stop</span><span class="disabled-tag" data-i18n="label.disabled">不可用</span></button>
+        <button class="danger-button" aria-disabled="true" data-reason="reason.noDevice" type="button" data-i18n-title="reason.noDevice" title="演示未连接设备，不能执行。"><span data-i18n="action.shutdown">Shutdown</span><span class="disabled-tag" data-i18n="label.disabled">不可用</span></button>
+      </div>
+      <span class="toolbar-spacer"></span>
+      <span class="toolbar-note" data-i18n="toolbar.note">业务动作仅作禁用示意</span>
+    </section>
+
+    <section class="contextbar" aria-label="浏览上下文">
+      <div class="context-title"><span class="eyebrow" data-i18n="context.label">浏览上下文 · 模拟</span><strong id="context-path" data-i18n="empty.selection">未选择对象</strong></div>
+      <div class="context-chip"><span data-i18n="context.loaded">已加载测试</span><strong data-i18n="context.notLoaded">未加载（演示）</strong></div>
+      <div class="context-chip selected-chip"><span data-i18n="context.selected">浏览选中</span><strong id="selected-object">—</strong></div>
+    </section>
+
+    <section class="review-controls" aria-label="演示控制区">
+      <div class="review-heading"><span class="control-mark" aria-hidden="true">◇</span><div><strong data-i18n="controls.title">演示控制区</strong><small data-i18n="controls.note">仅切换固定样本，不连接真实服务或设备</small></div></div>
+      <label class="control-field"><span data-i18n="controls.scenario">固定场景</span><select id="scenario-select" aria-label="固定演示场景" data-i18n-aria="controls.scenario"></select></label>
+      <label class="control-field layout-field"><span data-i18n="controls.layout">布局方案</span><select id="layout-select" aria-label="布局方案" data-i18n-aria="controls.layout"><option value="A">A · §7.7</option><option value="B">B · §7.13.2</option></select></label>
+      <label class="long-toggle"><input id="long-copy-toggle" type="checkbox"><span data-i18n="controls.longCopy">长文案诊断 +30%</span></label>
+      <span class="review-pending" data-i18n="controls.pending">A/B待裁决</span>
+    </section>
+
+    <main class="workspace">
+      <aside class="object-panel" aria-labelledby="object-heading">
+        <div class="panel-heading"><div><span class="eyebrow" data-i18n="object.eyebrow">对象浏览</span><h2 id="object-heading" data-i18n="object.title">试验对象</h2></div><span class="readonly-badge" data-i18n="label.readOnly">只读演示</span></div>
+        <div class="object-tree-wrap">
+          <div class="empty-tree" id="empty-tree" hidden><span class="empty-icon" aria-hidden="true">□</span><strong data-i18n="object.emptyTitle">当前场景没有对象</strong><p data-i18n="object.emptyBody">没有可浏览的模拟对象。</p></div>
+          <ul class="object-tree" id="object-tree" role="tree" aria-label="Rig、Configuration 和 Test 模拟对象"></ul>
+        </div>
+        <div class="tree-footnote" data-i18n="object.treeNote">浏览选择不会加载测试或连接设备</div>
+      </aside>
+
+      <section class="flow-panel" aria-label="工作流与页面内容" data-i18n-aria="aria.workspace">
+        <div class="flow-heading"><div><span class="eyebrow" data-i18n="flow.eyebrow">工作流导航 · 10步</span><h1 id="page-title">选择测试</h1></div><span class="page-id" id="page-id">UIV-201</span></div>
+        <div class="flow-content">
+          <nav class="step-list" id="step-list" aria-label="十步工作流"></nav>
+          <section class="page-canvas" aria-live="polite" aria-atomic="false">
+            <div class="canvas-topline"><div><span class="eyebrow" data-i18n="canvas.current">当前页面 · 模拟骨架</span><h2 id="canvas-title">选择测试</h2></div><span class="status-code" id="page-status">DEMO · UIV-201</span></div>
+            <div class="scenario-banner" id="scenario-banner" role="status"></div>
+            <div class="page-body" id="page-body"></div>
+            <div class="page-actions" id="page-actions"></div>
+          </section>
+        </div>
+      </section>
+
+      <aside class="status-panel" id="details-panel" aria-labelledby="status-heading">
+        <div class="panel-heading"><div><span class="eyebrow" data-i18n="status.eyebrow">固定快照 · 模拟</span><h2 id="status-heading" data-i18n="status.title">全局状态</h2></div><span class="snapshot-dot" aria-hidden="true"></span><button class="detail-close" id="details-close" type="button" data-i18n="details.close" hidden>关闭详情</button></div>
+        <button class="detail-toggle" id="details-open" type="button" data-i18n="details.open">展开详情</button>
+        <div class="status-rows" id="status-rows"></div>
+        <div class="alert-launcher-wrap"><button class="alert-launcher" id="alert-open" type="button" data-i18n-aria="alert.open"><span class="alert-symbol" aria-hidden="true">!</span><span><strong data-i18n="alert.open">查看严重告警</strong><small id="alert-count">无未读模拟告警</small></span><span class="alert-chevron" aria-hidden="true">›</span></button></div>
+        <div class="availability-box"><span class="eyebrow" data-i18n="availability.title">当前步骤可用性 · 模拟</span><strong id="availability-label"></strong><p id="availability-reason"></p></div>
+        <div class="status-footnote" data-i18n="status.footer">状态由固定场景夹具提供；在线不代表授权或可执行。</div>
+      </aside>
+      <button class="details-backdrop" type="button" data-i18n-aria="details.close" aria-label="关闭详情" tabindex="-1" hidden></button>
+    </main>
+
+    <section class="message-strip" aria-label="当前模拟消息"><div class="message-heading"><span class="message-icon" aria-hidden="true">i</span><span data-i18n="message.title">消息</span></div><div id="message-content" role="status" aria-live="polite"></div><button class="text-link" id="messages-open" type="button" data-i18n="message.details">查看消息</button></section>
+    <footer class="statusbar"><span data-i18n="footer.help">帮助：按 F1</span><span class="statusbar-middle" data-i18n="footer.mock">本地固定Mock · 无业务写入</span><span data-i18n="footer.scope">界面评审演示</span></footer>
+  </div>
+
+  <dialog class="alert-dialog" id="alert-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading"><div><span class="eyebrow" data-i18n="alert.dialogEyebrow">固定告警事实 · 模拟</span><h2 id="dialog-title" data-i18n="alert.dialogTitle">告警详情</h2></div><button class="icon-close" id="dialog-close" type="button" aria-label="关闭告警详情" data-i18n-aria="alert.close">×</button></div>
+    <div class="alert-facts" id="alert-facts"></div>
+    <div class="dialog-actions"><span class="dialog-note" data-i18n="alert.readNote">标为已读只改变本地未读标志，不解除告警或恢复状态。</span><button class="primary-button" id="mark-read" type="button" data-i18n="alert.markRead">标为已读</button></div>
+  </dialog>
+
+  <dialog class="alert-dialog" id="result-dialog" aria-labelledby="result-title" aria-describedby="result-sample result-next">
+    <div class="dialog-heading"><h2 id="result-title" data-i18n="result.title">模拟结果说明</h2><button class="icon-close" id="result-close" type="button" data-i18n-aria="result.close" aria-label="关闭模拟结果说明">×</button></div>
+    <div class="alert-facts"><p id="result-sample" data-i18n="result.sample">这是固定 unknown（结果未知）样本，不是实际请求的反馈；没有发送真实请求或设备命令。</p><p id="result-next" data-i18n="result.next">可以继续浏览、切换语言或固定场景，也可以重置到离线样本。不会自动推断成功或失败、自动完成或重放请求。</p></div>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="resources.js"></script>
+  <script src="fixtures.js"></script>
+  <script src="state.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
