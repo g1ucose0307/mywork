@@ -1,0 +1,20 @@
+{
+  "ui.c02.title": "SmarTEST UI-C02 Minimal Window",
+  "ui.c02.mock": "Demo Data (Mock)",
+  "ui.c02.sample.label": "Mock sample",
+  "ui.c02.sample.connected": "Mock connected",
+  "ui.c02.sample.disconnected": "Mock disconnected",
+  "ui.c02.sample.unknown": "Mock state unknown",
+  "ui.c02.state": "Connection status  %1",
+  "ui.c02.state.connected": "Mock connected",
+  "ui.c02.state.disconnected": "Mock disconnected",
+  "ui.c02.state.unknown": "Mock state unknown",
+  "ui.c02.reason": "Reason  %1",
+  "ui.c02.reason.connected": "The simulated link is available",
+  "ui.c02.reason.disconnected": "The simulated link was interrupted",
+  "ui.c02.reason.unknown": "The mock snapshot lacks a connection state",
+  "ui.c02.input.label": "Test text",
+  "ui.c02.language.switch": "Switch to Chinese (%1)",
+  "ui.c02.note": "Samples are stored locally.",
+  "ui.c02.metrics": "Logical client area %1 × %2 · DPR %3"
+}

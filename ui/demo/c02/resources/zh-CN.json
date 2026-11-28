@@ -1,0 +1,20 @@
+{
+  "ui.c02.title": "SmarTEST UI-C02 最小窗口",
+  "ui.c02.mock": "演示数据（Mock）",
+  "ui.c02.sample.label": "模拟样本",
+  "ui.c02.sample.connected": "模拟已连接",
+  "ui.c02.sample.disconnected": "模拟断连",
+  "ui.c02.sample.unknown": "模拟状态未知",
+  "ui.c02.state": "连接状态　%1",
+  "ui.c02.state.connected": "模拟已连接",
+  "ui.c02.state.disconnected": "模拟断连",
+  "ui.c02.state.unknown": "模拟状态未知",
+  "ui.c02.reason": "原因　%1",
+  "ui.c02.reason.connected": "模拟链路可用",
+  "ui.c02.reason.disconnected": "模拟链路中断",
+  "ui.c02.reason.unknown": "模拟快照缺少连接状态",
+  "ui.c02.input.label": "测试文本",
+  "ui.c02.language.switch": "切换到英文（%1）",
+  "ui.c02.note": "样本保存在本地。",
+  "ui.c02.metrics": "逻辑客户区 %1 × %2 · DPR %3"
+}

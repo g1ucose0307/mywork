@@ -1,0 +1,23 @@
+{
+  "defaultId": "connected",
+  "samples": [
+    {
+      "id": "connected",
+      "label": "ui.c02.sample.connected",
+      "state": "ui.c02.state.connected",
+      "reason": "ui.c02.reason.connected"
+    },
+    {
+      "id": "disconnected",
+      "label": "ui.c02.sample.disconnected",
+      "state": "ui.c02.state.disconnected",
+      "reason": "ui.c02.reason.disconnected"
+    },
+    {
+      "id": "unknown",
+      "label": "ui.c02.sample.unknown",
+      "state": "ui.c02.state.unknown",
+      "reason": "ui.c02.reason.unknown"
+    }
+  ]
+}

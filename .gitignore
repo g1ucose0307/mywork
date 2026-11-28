@@ -113,3 +113,6 @@ qa_*.py
 /output/
 /debug.log
 /交接/
+
+# Local UI previews, screenshots and build outputs
+/output/

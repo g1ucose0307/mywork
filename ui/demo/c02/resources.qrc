@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/c02">
+        <file>resources/zh-CN.json</file>
+        <file>resources/en-US.json</file>
+        <file>resources/mock-samples.json</file>
+        <file>resources/missing-key-case.json</file>
+    </qresource>
+</RCC>

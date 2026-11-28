@@ -1,0 +1,38 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 27, "patch": 9 },
+  "configurePresets": [
+    {
+      "name": "local-tools",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/../../../output/ui-c02/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": { "type": "FILEPATH", "value": "$env{C02_CXX}" },
+        "CMAKE_MAKE_PROGRAM": { "type": "FILEPATH", "value": "$env{C02_BUILD_TOOL}" },
+        "CMAKE_PREFIX_PATH": { "type": "PATH", "value": "$env{C02_QT_PREFIX}" }
+      }
+    },
+    {
+      "name": "windows-ucrt64",
+      "inherits": "local-tools",
+      "generator": "MinGW Makefiles",
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" }
+    },
+    {
+      "name": "kylin-x11",
+      "inherits": "local-tools",
+      "generator": "Ninja",
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Linux" },
+      "cacheVariables": {
+        "CMAKE_SYSROOT": { "type": "PATH", "value": "$env{C02_SYSROOT}" },
+        "CMAKE_CXX_FLAGS": "$env{C02_CXX_FLAGS}",
+        "CMAKE_EXE_LINKER_FLAGS": "$env{C02_EXE_LINKER_FLAGS}"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "windows-ucrt64", "configurePreset": "windows-ucrt64" },
+    { "name": "kylin-x11", "configurePreset": "kylin-x11" }
+  ]
+}
